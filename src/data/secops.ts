@@ -36,7 +36,7 @@ export const secopsData = {
     { year: "2030", value: 54.0 },
   ],
   vendors: [
-    { name: "CrowdStrike", type: "leader" as const, marketCap: "$205B", revenue: "$5.84B ARR", growth: "+25% YoY", highlight: "Falcon Platform", description: "Unified AI-native cybersecurity from endpoint to SIEM and SOAR", recentEvent: "Nov 2026: Agreed to buy Fiddler AI + Dreadnode (~$495M reported) for AI agent security" },
+    { name: "CrowdStrike", type: "leader" as const, marketCap: "$205B", revenue: "$5.84B ARR", growth: "+25% YoY", highlight: "Falcon Platform", description: "Unified AI-native cybersecurity from endpoint to SIEM and SOAR", recentEvent: "Nov 2026: To buy Zscaler in $43.9B all-stock deal; combined ARR >$10B; close in 2027" },
     { name: "Palo Alto Networks (XSOAR)", type: "leader" as const, marketCap: "$285B", revenue: "$9.73B NGS ARR", growth: "+66% YoY", highlight: "SOAR + XDR Leader", description: "Most deployed SOAR platform with XDR and AI-native SOC capabilities", recentEvent: "Nov 2026: Q1 FY27 rev $3.44B +39%; NGS ARR $9.73B +66%; to buy Applied Compute" },
     { name: "Microsoft Sentinel", type: "leader" as const, marketCap: "Div. of $3.6T", revenue: "—", growth: "+52% YoY", highlight: "Fastest Cloud SIEM", description: "Cloud-native SIEM with Copilot for Security and deep M365 integration", recentEvent: "Nov 2026: Ignite — Perception agent stack GA; Sentinel SIEM bundled into Defender/E5" },
     { name: "Splunk SOAR (Cisco)", type: "leader" as const, marketCap: "Div. of Cisco", revenue: "—", growth: "+7% YoY", highlight: "Playbook Leader", description: "Market-leading SOAR playbook automation with 300+ integrations", recentEvent: "Nov 2026: Cisco closed WideField buy; Q1 FY27 Security rev $2.12B +7% YoY" },
