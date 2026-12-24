@@ -1240,6 +1240,51 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "No public pricing: modular enterprise agreements quoted by sales.",
   },
 
+  "itom/ibm-maximo-it": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "on-prem", "hybrid"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "AppPoints licensing across Maximo Application Suite",
+      "Red Hat OpenShift infrastructure",
+      "Migration and integration work from Control Desk",
+    ],
+    bottomLine: "Makes sense mainly for organisations already committed to Maximo.",
+  },
+
+  "itom/jumpcloud": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "$9/user/month (devices, billed annually)",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Package: devices $9, SSO $11, both $13 per user/month",
+      "Add-ons such as lifecycle management",
+      "Monthly billing costs about $2 more per user",
+    ],
+    bottomLine: "Clear per-user pricing; choose the package before adding modules.",
+  },
+
+  "itom/pointfive": {
+    pricingModel: "platform-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Cloud, data and AI spend under management",
+      "Number of connected platforms",
+    ],
+    bottomLine: "No public pricing: quoted against cloud and AI spend.",
+  },
+
   "itom/tanium": {
     pricingModel: "module-based",
     transparency: "limited-public",
@@ -1497,6 +1542,140 @@ export const pricingData: Record<string, PricingInfo> = {
 
 
 
+
+  "rpa/scribe": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "$13/seat/month (Pro Team, 5 seats)",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "low",
+    keyPricingDrivers: [
+      "Seat count: single-user Pro Personal is $25/month",
+      "Annual billing is cheaper than monthly",
+      "Enterprise controls are quoted separately",
+    ],
+    bottomLine: "Free Basic plan and low seat prices; enterprise features need a quote.",
+  },
+
+  "rpa/happyrobot": {
+    pricingModel: "consumption",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Base platform subscription",
+      "Usage credits charged per agent action",
+    ],
+    bottomLine: "Platform fee plus usage; no public rates, so model call volumes first.",
+  },
+
+  "rpa/skan-ai": {
+    pricingModel: "module-based",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Products chosen: Blueprint, Intelligence or Agents",
+      "Use cases and teams in scope",
+    ],
+    bottomLine: "Quoted per use case and product; no list price.",
+  },
+
+  "rpa/distyl-ai": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Scope of each custom deployment",
+      "Forward-deployed engineering involved",
+    ],
+    bottomLine: "Built for Fortune 500 programmes; expect project-style contracts.",
+  },
+
+  "rpa/basis": {
+    pricingModel: "platform-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Size of the accounting firm or finance team",
+      "Workflows automated",
+    ],
+    bottomLine: "Sold through demos to accounting firms and finance teams; no list price.",
+  },
+
+  "rpa/gumloop": {
+    pricingModel: "consumption",
+    transparency: "public-list",
+    startingPrice: "$37/month (Pro)",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "low",
+    keyPricingDrivers: [
+      "Credits used beyond the 20,000 monthly allowance",
+      "Unused credits do not roll over",
+      "Enterprise security features are custom-priced",
+    ],
+    bottomLine: "Low entry price with unlimited seats; heavy AI steps burn credits fast.",
+  },
+
+  "rpa/oro-labs": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Procurement workflows and modules in scope",
+      "Integrations with ERP and source-to-pay systems",
+    ],
+    bottomLine: "Enterprise procurement orchestration, quoted after a demo.",
+  },
+
+  "rpa/reducto": {
+    pricingModel: "consumption",
+    transparency: "limited-public",
+    startingPrice: "Free $150 usage, then pay as you go",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Pages parsed, extracted and split",
+      "Growth plan adds volume discounts by quote",
+      "Zero data retention is a Growth feature",
+    ],
+    bottomLine: "Easy to trial on credits; high page volumes need a negotiated rate.",
+  },
+
+  "rpa/dify-ai": {
+    pricingModel: "open-source-plus",
+    transparency: "public-list",
+    startingPrice: "Free; Professional $590/workspace/year",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: true,
+    tcoBadge: "low",
+    keyPricingDrivers: [
+      "Workspaces and AI credits (5,000 to 10,000 a month)",
+      "Team plan at $1,590/workspace/year",
+      "Self-hosting shifts cost to your own infrastructure",
+    ],
+    bottomLine: "Free to self-host; cloud plans are cheap per workspace, credits cap usage.",
+  },
 
   // ── AgentOps Established ─────────────────────────────────────────────────
 
@@ -1994,22 +2173,6 @@ export const pricingData: Record<string, PricingInfo> = {
      ITOM — Tier 1 Expansion: Challengers
   ══════════════════════════════════════════════════════════════════════════ */
 
-  "itom/ibm-smartcloud-control-desk": {
-    pricingModel: "enterprise-license",
-    transparency: "contact-sales",
-    typicalACV: "$200K–$1.5M",
-    marketSegment: ["enterprise", "fortune500"],
-    deploymentModel: ["on-prem", "hybrid"],
-    freeTrialOrTier: false,
-    tcoBadge: "very-high",
-    keyPricingDrivers: [
-      "Per-user licensing; authorised user vs concurrent user tiers add complexity",
-      "IBM Software Subscription and Support fees add 20-25% annually on top of license",
-      "Maximo integration and advanced modules require separate licensing",
-    ],
-    bottomLine: "Highest TCO in ITSM market — only justified for IBM mainframe-dependent enterprises with no alternative CMDB strategy.",
-  },
-
   "itom/broadcom": {
     pricingModel: "enterprise-license",
     transparency: "contact-sales",
@@ -2024,22 +2187,6 @@ export const pricingData: Record<string, PricingInfo> = {
       "Support tier changes mean reduced access to Broadcom engineers without premium tier",
     ],
     bottomLine: "Post-Broadcom pricing makes CA Service Desk uncompetitive for new deals — mostly retained by locked-in customers.",
-  },
-
-  "itom/cherwell": {
-    pricingModel: "per-seat",
-    transparency: "limited-public",
-    typicalACV: "$40K–$300K",
-    marketSegment: ["mid-market", "enterprise"],
-    deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: true,
-    tcoBadge: "medium",
-    keyPricingDrivers: [
-      "Named technician licensing; concurrent user licensing available at premium",
-      "Modules (ITAM, project management, ESM) priced separately",
-      "Ivanti consolidation may change pricing model — check current terms",
-    ],
-    bottomLine: "Strong mid-market value with lower implementation cost than ServiceNow — Ivanti deal clouds pricing for new buyers.",
   },
 
   "itom/topdesk": {

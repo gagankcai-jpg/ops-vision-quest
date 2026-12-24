@@ -8055,59 +8055,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Build on-call and incident management features to compete with Datadog for operations teams."
     ]
   },
-  "itom/assetsonar": {
-    "competitiveEdge": "Lightweight barcode/QR-driven IT asset discovery tailored for mid-market teams integrating with ServiceNow and MDM platforms.",
-    "swot": {
-      "strengths": [
-        "Specialized asset tracking with barcode/QR scanning reduces manual discovery overhead",
-        "Direct ServiceNow and MDM platform integrations lower IT deployment friction",
-        "Rapid growth (+40% YoY) signals product-market fit in mid-market segment"
-      ],
-      "weaknesses": [
-        "Early-stage revenue ($10M ARR) limits R&D and feature velocity vs larger competitors",
-        "Narrow positioning on asset tracking lacks adjacent capabilities in full ITSM workflows",
-        "Limited market visibility compared to established ITAM players like Flexera and Lansweeper"
-      ],
-      "opportunities": [
-        "Expand into SaaS license tracking to compete with Zylo, Zluri in spend governance",
-        "Build AI-powered anomaly detection on asset lifecycle to upsell to compliance-driven verticals",
-        "Partner with MSPs to embed asset management in their service delivery stack"
-      ],
-      "threats": [
-        "Larger ITSM incumbents (ServiceNow, Atlassian) adding built-in asset discovery capabilities",
-        "Specialized asset players (Lansweeper, Tanium) moving downmarket into mid-market segment",
-        "Cloud-native IT management platforms (Electric, 1E) bundling lightweight asset tracking"
-      ]
-    },
-    "userLikes": [
-      "Simple barcode scanning interface reduces IT technician time spent on manual inventory",
-      "Jira and ServiceNow integrations fit naturally into existing IT toolchains",
-      "Cost-effective for small-to-mid IT teams without enterprise license complexity"
-    ],
-    "userComplaints": [
-      "Asset discovery limited to manual scan workflows; lacks agentless continuous discovery",
-      "Maintenance scheduling lacks AI-driven predictive capabilities for hardware lifecycle",
-      "Pricing not transparent; unclear tiering for growing teams"
-    ],
-    "customerProfile": {
-      "segments": [
-        "Mid-market IT teams (50–500 staff) with 500–5K devices",
-        "Geographically distributed companies needing mobile asset tracking",
-        "ServiceNow-native shops seeking lightweight asset add-on"
-      ],
-      "typicalBuyer": "IT Operations Manager or IT Asset Manager at mid-market enterprise",
-      "topUseCases": [
-        "Hardware asset tracking and lifecycle management with barcode scanning",
-        "Software license discovery and compliance reporting integration",
-        "Maintenance scheduling and warranty/support contract tracking"
-      ]
-    },
-    "futureAreas": [
-      "AI-powered supply chain and procurement integration to optimize IT hardware refresh cycles",
-      "Cross-platform asset visibility into cloud infrastructure (AWS/Azure) and on-premises hardware in single view",
-      "Predictive maintenance and hardware failure forecasting using anomaly detection"
-    ]
-  },
   "itom/cimpl": {
     "competitiveEdge": "Unified telecom and IT spend visibility helping enterprises optimize mobile, voice, and cloud expenses under Tangoe's $30B+ managed customer base.",
     "swot": {
@@ -8420,57 +8367,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "AI-powered asset recommendations and automated cloud cost optimization actions",
       "Extended software bill of materials (SBOM) and supply chain security visibility",
       "Real-time asset-based IT financial reporting and business unit chargeback automation"
-    ]
-  },
-  "itom/ezofficeinventory": {
-    "competitiveEdge": "Barcode-driven asset tracking with lifecycle automation for SMB/mid-market IT teams, eliminating spreadsheet-based inventory management.",
-    "swot": {
-      "strengths": [
-        "Straightforward barcode scanning lowers adoption friction vs. complex IT asset management platforms",
-        "Solid growth (+35% YoY) and ARR scale ($10M estimated) show sustainable product-market fit",
-        "Affordable SMB-focused positioning captures mid-market IT teams priced out of enterprise ITAM"
-      ],
-      "weaknesses": [
-        "Limited to asset tracking and lifecycle; lacks broader IT management and compliance features",
-        "Smaller product scope and brand awareness vs. traditional ITAM players like Flexera",
-        "Vendor ecosystem less mature than category leaders, limiting integration depth"
-      ],
-      "opportunities": [
-        "Expand into mobile-first IT field service integration (technician dispatch, work order closure)",
-        "Build SaaS and cloud cost visibility to capture modern IT asset management workflows",
-        "Integrate IT asset data with ITSM ticketing and inventory systems for IT operations teams"
-      ],
-      "threats": [
-        "Larger IT management suites (ManageEngine, ServiceNow) bundling asset tracking as standard module",
-        "Lower-cost asset discovery and CMDB tools eroding SMB TAM with automated alternatives"
-      ]
-    },
-    "userLikes": [
-      "Barcode scanning and mobile apps make physical asset tracking intuitive and efficient",
-      "Automated lifecycle reminders reduce manual tracking and ensure timely hardware refreshes",
-      "Affordable pricing and quick implementation appeal to resource-constrained IT teams"
-    ],
-    "userComplaints": [
-      "Limited software asset management and SaaS cost visibility compared to broader ITAM platforms",
-      "Reporting and analytics lack depth for IT financial management and chargeback scenarios",
-      "Mobile app user experience lags desktop, making field-based inventory cycles challenging"
-    ],
-    "customerProfile": {
-      "segments": [
-        "Small and mid-market organizations with 100-2000 employee IT operations teams",
-        "Distributed and multi-location companies managing hardware across multiple sites"
-      ],
-      "typicalBuyer": "IT Manager or Facilities Coordinator responsible for office and hardware asset tracking",
-      "topUseCases": [
-        "Barcode-based hardware asset tracking and inventory audits across multiple locations",
-        "Equipment lifecycle management with automated reminders for refresh and decommission",
-        "Mobile asset check-in/check-out for employee equipment and IT field service"
-      ]
-    },
-    "futureAreas": [
-      "AI-driven asset health and usage analytics to predict refresh needs and optimize spending",
-      "Mobile-first field service integration for IT technician dispatch and on-site asset updates",
-      "Integration with procurement and vendor management for end-to-end asset lifecycle automation"
     ]
   },
   "itom/supportlogic": {
@@ -16395,62 +16291,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
      ITOM — Tier 1 Expansion: Challengers
   ══════════════════════════════════════════════════════════════════════════ */
 
-  "itom/ibm-smartcloud-control-desk": {
-    competitiveEdge: "IBM SCCD is the only ITSM platform with native mainframe asset management, making it the default choice for large enterprises running mixed z/OS and distributed estates where no other vendor can bridge both worlds.",
-    swot: {
-      strengths: [
-        "Native mainframe and distributed hybrid asset management in a single CMDB",
-        "Deep ITIL compliance for regulated industries with full audit trail",
-        "Tight integration with IBM Maximo for facilities and field service management",
-        "Strong in manufacturing, utilities, and asset-intensive industries",
-        "Proven at Fortune 500 scale with millions of managed configuration items",
-      ],
-      weaknesses: [
-        "Dated UI and user experience compared to modern ITSM platforms",
-        "Slow innovation cadence; AI features significantly behind ServiceNow or Freshservice",
-        "High implementation cost; requires IBM partners and significant professional services",
-        "Declining market share as enterprises modernise to cloud-native ITSM",
-      ],
-      opportunities: [
-        "Maximo + SCCD convergence for asset-intensive industries seeking unified ITSM + EAM",
-        "IBM Watson integration to deliver AI-powered change impact analysis",
-        "Displacement opportunity from HP Service Manager end-of-life customers",
-        "Regulated industry growth where IBM trust and compliance history matters",
-      ],
-      threats: [
-        "ServiceNow and BMC Helix displacing SCCD in enterprise transformation programs",
-        "Freshservice and Jira SM winning mid-market segments IBM cannot serve cost-effectively",
-        "IBM cloud strategy conflicts diluting SCCD product investment",
-        "Talent scarcity for IBM SCCD administrators as skills shift to cloud-native tools",
-      ],
-    },
-    userLikes: [
-      "Most complete hybrid mainframe + distributed ITIL process coverage available",
-      "Robust CMDB with automatic discovery across IBM and non-IBM infrastructure",
-      "Strong financial management and chargeback capabilities for IT cost allocation",
-      "Proven reliability at very large enterprise scale",
-    ],
-    userComplaints: [
-      "UI is dated and requires significant training for new users",
-      "Slow release cadence means missing modern features competitors ship quarterly",
-      "High cost of ownership — software, hardware, and IBM support all premium-priced",
-    ],
-    customerProfile: {
-      segments: ["Fortune 500 Enterprise", "Asset-Intensive Industries", "Government & Defence"],
-      typicalBuyer: "ITSM Platform Director / VP IT Infrastructure / Enterprise Architect",
-      topUseCases: [
-        "Hybrid mainframe and distributed IT service management",
-        "Asset lifecycle management for hardware and software",
-        "ITIL process automation for change, incident, and problem management",
-      ],
-    },
-    futureAreas: [
-      "IBM watsonx integration for AI-powered change risk and incident prediction",
-      "Maximo Application Suite convergence for unified IT + OT asset management",
-      "Container-based deployment modernisation to reduce on-prem overhead",
-      "Low-code process customisation to compete with ServiceNow's App Engine",
-    ],
-  },
 
   "itom/broadcom": {
     competitiveEdge: "Broadcom CA Service Desk Manager is the battle-tested ITSM backbone for organisations that need proven, high-volume ticket management at the lowest per-transaction cost — its automation engine handles millions of requests with minimal human intervention.",
@@ -16509,62 +16349,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
-  "itom/cherwell": {
-    competitiveEdge: "Cherwell's codeless configuration model allows IT teams to customise every ITSM workflow without writing a single line of code — dramatically reducing the consultant dependency that makes ServiceNow TCO so high.",
-    swot: {
-      strengths: [
-        "Fully codeless customisation engine — any workflow change via drag-and-drop",
-        "Flexible deployment: SaaS, on-prem, and private cloud all supported",
-        "One-Click apps marketplace for rapid capability extension without coding",
-        "Strong mid-market positioning with lower implementation cost than ServiceNow",
-        "Visual mApp (Mergeable Application) packaging for portable workflow components",
-      ],
-      weaknesses: [
-        "Ivanti acquisition created product consolidation uncertainty for customers",
-        "Smaller partner ecosystem than ServiceNow or BMC",
-        "AI and ML capabilities still in early stages",
-        "Brand dilution as Ivanti renames and repositions the product",
-      ],
-      opportunities: [
-        "ServiceNow price-outs creating demand for mid-market ITSM alternatives",
-        "Ivanti Neurons AI integration could differentiate with proactive IT capabilities",
-        "Education sector and state/local government where budget limits ServiceNow access",
-        "Cross-sell to Ivanti endpoint management installed base",
-      ],
-      threats: [
-        "Ivanti product rationalisation may sunset or significantly change Cherwell",
-        "Freshservice and Jira SM winning mid-market with modern UX and lower cost",
-        "Customers deferring investment until Ivanti integration roadmap is clear",
-        "SolarWinds Service Desk and Zendesk competing on price in the same mid-market",
-      ],
-    },
-    userLikes: [
-      "Codeless customisation is genuinely powerful — complex workflows built without development",
-      "mApps allow importing pre-built processes from community without coding",
-      "Flexible deployment options including on-prem for regulated environments",
-      "Intuitive admin interface reduces dependency on expensive consultants",
-    ],
-    userComplaints: [
-      "Ivanti acquisition has slowed feature delivery and created roadmap uncertainty",
-      "Reporting and analytics module is weak compared to enterprise ITSM alternatives",
-      "Mobile experience is behind modern alternatives like Freshservice",
-    ],
-    customerProfile: {
-      segments: ["Mid-Market Enterprise", "Education & Non-Profit", "Regional Government"],
-      typicalBuyer: "IT Service Desk Manager / ITSM Administrator / Director of IT",
-      topUseCases: [
-        "Codeless ITSM customisation for unique business process requirements",
-        "Incident, change, and problem management without development resources",
-        "IT asset management and software licence compliance",
-      ],
-    },
-    futureAreas: [
-      "Ivanti Neurons AI integration: predictive service desk and proactive device healing",
-      "Consolidated Ivanti + Cherwell platform under single Neurons ITSM brand",
-      "Enhanced mobile app for modern analyst and end-user experience",
-      "Low-code app development extending ITSM to non-IT business workflows",
-    ],
-  },
 
   "itom/topdesk": {
     competitiveEdge: "TOPdesk's fixed-fee implementation model eliminates the runaway professional services costs that plague ServiceNow deployments, making it the most predictable total-cost ITSM option for European mid-market and public sector organisations.",
@@ -19929,6 +19713,200 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
+  "itom/ibm-maximo-it": {
+    "competitiveEdge": "ITSM that shares one platform with Maximo asset management, for organisations running IT and physical assets.",
+    "swot": {
+      "strengths": [
+        "IBM's named successor to Control Desk, so existing data carries over",
+        "Runs as SaaS, hybrid, on-premises or in the customer's cloud",
+        "Shares the Maximo Application Suite with asset management",
+        "9.2 adds AI incident summaries and knowledge creation"
+      ],
+      "weaknesses": [
+        "Requires Maximo Application Suite and Red Hat OpenShift",
+        "AppPoints licensing differs from Control Desk licences",
+        "Integrations must be reconfigured when moving from Control Desk"
+      ],
+      "opportunities": [
+        "Control Desk customers whose support ended in December 2026",
+        "Asset-heavy industries that want IT and OT service in one place"
+      ],
+      "threats": [
+        "ServiceNow and Jira Service Management courting Control Desk users",
+        "Cloud-native ITSM tools with simpler deployment"
+      ]
+    },
+    "userLikes": [
+      "Keeps existing Control Desk data in the upgrade",
+      "Modernised interface compared with Control Desk"
+    ],
+    "userComplaints": [
+      "OpenShift adds operational complexity",
+      "Licensing model takes time to understand"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Large enterprises",
+        "Utilities, manufacturing and transport",
+        "Existing IBM Maximo customers"
+      ],
+      "typicalBuyer": "IT service or asset management director",
+      "topUseCases": [
+        "Incident, change and problem management",
+        "IT and physical asset tracking",
+        "Replacing IBM Control Desk"
+      ]
+    },
+    "futureAreas": [
+      "Wider agentic AI in service workflows",
+      "Closer IT and OT service support"
+    ]
+  },
+  "itom/jumpcloud": {
+    "competitiveEdge": "Combines cloud directory, single sign-on and Mac, Windows and Linux device management in one platform.",
+    "swot": {
+      "strengths": [
+        "Covers identity, access and devices in one product",
+        "Published per-user pricing",
+        "Raised more than $400M in venture funding",
+        "Expanded through VaultOne, Stack Identity, Breez and MacSolution deals"
+      ],
+      "weaknesses": [
+        "Not a full ITSM suite: ticketing needs another tool",
+        "Competes with bundled Microsoft Entra and Intune",
+        "No recent public revenue figures"
+      ],
+      "opportunities": [
+        "Mixed Mac, Windows and Linux fleets leaving Active Directory",
+        "MSPs managing identity for many small clients",
+        "Governing AI agents alongside human identities"
+      ],
+      "threats": [
+        "Microsoft bundling identity and device management",
+        "Okta, Iru and NinjaOne expanding into the same space"
+      ]
+    },
+    "userLikes": [
+      "One console for users and devices",
+      "Works across operating systems"
+    ],
+    "userComplaints": [
+      "Costs add up as modules are added",
+      "Advanced policies take time to set up"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Small and mid-size companies",
+        "Managed service providers",
+        "Mixed-device IT teams"
+      ],
+      "typicalBuyer": "IT manager or MSP owner",
+      "topUseCases": [
+        "Cloud directory replacing Active Directory",
+        "Single sign-on and MFA",
+        "Cross-platform device management"
+      ]
+    },
+    "futureAreas": [
+      "AI usage control and agent identity",
+      "Identity security and privileged access"
+    ]
+  },
+  "itom/pointfive": {
+    "competitiveEdge": "Detects cloud and AI waste in depth and hands engineers ready-to-apply fixes, not only cost reports.",
+    "swot": {
+      "strengths": [
+        "$60M Series B led by Accel in June 2026",
+        "Salesforce Ventures and Index Ventures among investors",
+        "Covers AWS, Azure, Google Cloud, Kubernetes, Databricks and Snowflake",
+        "ARR grew sixfold between 2024 and 2025, by its own account"
+      ],
+      "weaknesses": [
+        "Young company with a shorter track record than Flexera or Apptio",
+        "No public pricing",
+        "Savings depend on engineers acting on findings"
+      ],
+      "opportunities": [
+        "Rising AI and GPU spend that needs its own cost controls",
+        "Enterprises moving from cost reporting to automated fixes"
+      ],
+      "threats": [
+        "Crowded FinOps market with well-funded rivals",
+        "Cloud providers improving free cost tools"
+      ]
+    },
+    "userLikes": [
+      "Findings point to specific fixes",
+      "Broad coverage across cloud and data platforms"
+    ],
+    "userComplaints": [
+      "Few independent reviews yet",
+      "Pricing only on request"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Large cloud spenders",
+        "Data and AI-heavy companies"
+      ],
+      "typicalBuyer": "FinOps lead or VP of engineering",
+      "topUseCases": [
+        "Cloud waste detection",
+        "AI and token spend control",
+        "Automated cost remediation"
+      ]
+    },
+    "futureAreas": [
+      "Controls for AI agent spending",
+      "More automated remediation"
+    ]
+  },
+  "itom/ezo": {
+    "competitiveEdge": "Ties hardware, software licences and renewals together for mid-market IT teams through its AssetSonar product.",
+    "swot": {
+      "strengths": [
+        "AssetSonar covers hardware, software and licence tracking",
+        "EZO EAM adds physical asset management",
+        "Published monthly pricing for EZO EAM",
+        "Integrates with ticketing and device management tools"
+      ],
+      "weaknesses": [
+        "Best known for asset tracking, not full ITSM",
+        "Smaller brand than Flexera or Lansweeper"
+      ],
+      "opportunities": [
+        "Mid-market teams replacing asset spreadsheets",
+        "Tracking AI tools as managed assets"
+      ],
+      "threats": [
+        "ITSM suites adding built-in asset management",
+        "Discovery specialists moving into the mid-market"
+      ]
+    },
+    "userLikes": [
+      "Barcode and QR scanning speeds up audits",
+      "Straightforward setup"
+    ],
+    "userComplaints": [
+      "Reporting can be limited for complex needs",
+      "Asset tiers raise cost as inventory grows"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Mid-market IT teams",
+        "Education and field operations"
+      ],
+      "typicalBuyer": "IT operations or asset manager",
+      "topUseCases": [
+        "IT asset lifecycle tracking",
+        "Software licence and renewal management",
+        "Equipment audits"
+      ]
+    },
+    "futureAreas": [
+      "Service desk features inside AssetSonar",
+      "AI tool inventory"
+    ]
+  },
   "itom/tanium": {
     competitiveEdge: "Tanium is the only enterprise endpoint platform that delivers real-time visibility and control across the entire IT estate — hardware inventory, software discovery, vulnerability status, and remediation — in under 15 seconds at any scale. Where conventional ITAM tools rely on scheduled scans and stale data, Tanium's linear-chain architecture delivers ground-truth asset intelligence that feeds CMDB, patch compliance, and audit defense simultaneously.",
     swot: {
