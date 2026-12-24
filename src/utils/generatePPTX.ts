@@ -1,440 +1,152 @@
-import { aiopsData, itomData, rpaData, type MarketData } from "@/data/marketData";
-import { marketSummaryRows } from "@/utils/marketSummaryRows";
+import type PptxGenJS from "pptxgenjs";
+import type { MarketData } from "@/data/marketData";
+import { COPYRIGHT_YEAR, DATA_SOURCES, LAST_UPDATED, REPORT_PERIOD } from "@/data/lastUpdated";
+import { COVER_MARKETS, marketSummaryRows, reportInsights, reportMarkets, topCompanies } from "@/utils/reportContent";
 
 const COLORS = {
   background: "0D0D0E",
   cardBg: "1A1A1C",
+  headBg: "1E1E22",
   primary: "0EA5E9",
-  accent: "8B5CF6",
   green: "22C55E",
-  amber: "F59E0B",
   text: "FFFFFF",
   muted: "A1A1AA",
   border: "27272A",
 };
 
-// Helper to convert string arrays to TableRow format
-const toTableRows = (data: string[][]) => {
-  return data.map((row) =>
-    row.map((cell) => ({ text: cell }))
-  );
-};
+const FONT = "Arial";
+const MASTER = "EXECUTIVE_MASTER";
+type Cell = PptxGenJS.TableCell;
 
 export const generatePPTX = async () => {
   const { default: pptxgen } = await import("pptxgenjs");
   const pptx = new pptxgen();
 
-  pptx.author = "Enterprise Market Intelligence";
-  pptx.title = "AIOps, ITOM & RPA Market Analysis 2024-2030";
+  pptx.author = "AI Enterprise IT";
+  pptx.title = `Autonomous IT Market Intelligence ${REPORT_PERIOD}`;
   pptx.subject = "Executive Market Intelligence Report";
-  pptx.company = "Market Intelligence Division";
+  pptx.company = "AI Enterprise IT";
+  // Slides are 10in × 5.625in.
+  pptx.defineSlideMaster({ title: MASTER, background: { color: COLORS.background } });
 
-  pptx.defineSlideMaster({
-    title: "EXECUTIVE_MASTER",
-    background: { color: COLORS.background },
-  });
+  const newSlide = (title: string, color = COLORS.text) => {
+    const slide = pptx.addSlide({ masterName: MASTER });
+    // Long market names must stay on one line.
+    const fontSize = Math.min(28, Math.floor(1150 / title.length));
+    slide.addText(title, { x: 0.5, y: 0.25, w: 9, h: 0.55, fontSize, bold: true, color, fontFace: FONT, margin: 0 });
+    return slide;
+  };
 
-  // Slide 1: Title Slide
-  const titleSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-  titleSlide.addText("Enterprise Technology\nMarket Intelligence", {
-    x: 0.5,
-    y: 1.5,
-    w: 9,
-    h: 2,
-    fontSize: 44,
-    bold: true,
-    color: COLORS.text,
-    fontFace: "Arial",
-  });
-  titleSlide.addText("AIOps • IT Operations • Intelligent Automation", {
-    x: 0.5,
-    y: 3.6,
-    w: 9,
-    h: 0.5,
-    fontSize: 24,
-    color: COLORS.primary,
-    fontFace: "Arial",
-  });
-  titleSlide.addText("2024 - 2030 Strategic Analysis", {
-    x: 0.5,
-    y: 4.2,
-    w: 9,
-    h: 0.4,
-    fontSize: 18,
-    color: COLORS.muted,
-    fontFace: "Arial",
-  });
-  titleSlide.addText("Confidential • Executive Summary", {
-    x: 0.5,
-    y: 5,
-    w: 9,
-    h: 0.3,
-    fontSize: 12,
-    color: COLORS.muted,
-    fontFace: "Arial",
-  });
+  const heading = (slide: PptxGenJS.Slide, text: string, x: number, y: number, color = COLORS.text) =>
+    slide.addText(text, { x, y, w: 4.4, h: 0.3, fontSize: 14, bold: true, color, fontFace: FONT, margin: 0 });
 
-  // Slide 2: Executive Summary
-  const summarySlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-  summarySlide.addText("Executive Summary", {
-    x: 0.5,
-    y: 0.3,
-    w: 9,
-    h: 0.6,
-    fontSize: 32,
-    bold: true,
-    color: COLORS.text,
-    fontFace: "Arial",
-  });
+  const headerRow = (cells: string[], color: string): Cell[] =>
+    cells.map((text) => ({ text, options: { bold: true, color, fill: { color: COLORS.headBg } } }));
 
-  const summaryData = [["Category", "TAM 2025", "TAM 2030", "CAGR"], ...marketSummaryRows()];
-
-  summarySlide.addTable(toTableRows(summaryData), {
-    x: 0.5,
-    y: 1.2,
-    w: 9,
-    colW: [3, 2, 2, 2],
-    fontFace: "Arial",
-    fontSize: 14,
+  const tableBase = {
+    fontFace: FONT,
     color: COLORS.text,
     fill: { color: COLORS.cardBg },
-    border: { type: "solid", color: COLORS.border, pt: 1 },
+    border: { type: "solid" as const, color: COLORS.border, pt: 1 },
+    valign: "middle" as const,
+  };
+
+  // Title slide
+  const titleSlide = pptx.addSlide({ masterName: MASTER });
+  titleSlide.addText("Autonomous IT\nMarket Intelligence", { x: 0.5, y: 1.2, w: 9, h: 1.6, fontSize: 44, bold: true, color: COLORS.text, fontFace: FONT, margin: 0 });
+  titleSlide.addText(COVER_MARKETS.join("  •  "), { x: 0.5, y: 3.1, w: 9, h: 0.4, fontSize: 15, color: COLORS.primary, fontFace: FONT, margin: 0 });
+  titleSlide.addText(`${REPORT_PERIOD} Strategic Analysis`, { x: 0.5, y: 3.6, w: 9, h: 0.4, fontSize: 18, color: COLORS.muted, fontFace: FONT, margin: 0 });
+  titleSlide.addText(`Data as of ${LAST_UPDATED}  •  aienterpriseit.com/market-intelligence`, { x: 0.5, y: 4.6, w: 9, h: 0.3, fontSize: 12, color: COLORS.muted, fontFace: FONT, margin: 0 });
+
+  // Executive summary
+  const summarySlide = newSlide("Executive Summary");
+  const summaryRows = marketSummaryRows();
+  summarySlide.addTable(
+    [
+      headerRow(["Category", "TAM 2025", "TAM 2030", "CAGR"], COLORS.primary),
+      ...summaryRows.map((row, i): Cell[] => row.map((text) => ({ text, options: { bold: i === summaryRows.length - 1 } }))),
+    ],
+    { ...tableBase, x: 0.5, y: 0.95, w: 9, colW: [4.8, 1.4, 1.4, 1.4], fontSize: 12, rowH: 0.36 },
+  );
+  reportInsights().forEach((insight, idx) => {
+    summarySlide.addText(`•  ${insight}`, { x: 0.5, y: 3.75 + idx * 0.36, w: 9, h: 0.34, fontSize: 13, color: COLORS.muted, fontFace: FONT, margin: 0 });
   });
 
-  const insights = [
-    "Combined TAM grows from $69.3B to $149.6B by 2030",
-    "AIOps shows highest growth trajectory at 20.4% CAGR",
-    "ServiceNow dominates ITOM with 44% market share",
-    "Generative AI integration accelerating across all segments",
-  ];
+  const addCompanies = (data: MarketData, list: "vendors" | "startups", label: string, color: string) => {
+    const slide = newSlide(`${data.title} — ${label}`, color);
+    slide.addTable(
+      [
+        headerRow(["#", "Company", "Mkt cap / val", "Highlight", "Description"], color),
+        ...topCompanies(data, list).map((c): Cell[] => [
+          { text: c.rank },
+          { text: c.name, options: { bold: true } },
+          { text: c.cap },
+          { text: c.highlight },
+          { text: c.description, options: { color: COLORS.muted } },
+        ]),
+      ],
+      { ...tableBase, x: 0.5, y: 0.95, w: 9, colW: [0.35, 1.9, 1.35, 1.4, 4], fontSize: 8, rowH: 0.36, margin: [0.03, 0.07, 0.03, 0.07] },
+    );
+  };
 
-  insights.forEach((insight, idx) => {
-    summarySlide.addText(`• ${insight}`, {
-      x: 0.5,
-      y: 3.5 + idx * 0.4,
-      w: 9,
-      h: 0.4,
-      fontSize: 14,
-      color: COLORS.muted,
-      fontFace: "Arial",
-    });
-  });
+  /** One column of title + description pairs, as a table so rows grow with their text. */
+  const addTopics = (slide: PptxGenJS.Slide, title: string, items: { title: string; description: string }[], x: number, color: string) => {
+    heading(slide, title, x, 0.9, color);
+    slide.addTable(
+      items.map((item): Cell[] => [
+        {
+          text: [
+            { text: item.title, options: { bold: true, fontSize: 10, color: COLORS.text, breakLine: true } },
+            { text: item.description, options: { fontSize: 8, color: COLORS.muted } },
+          ] as unknown as string,
+        },
+      ]),
+      { ...tableBase, x, y: 1.25, w: 4.4, colW: [4.4], margin: [0.05, 0.08, 0.05, 0.08] },
+    );
+  };
 
-  // Function to create category slide
-  const createCategorySlide = (data: MarketData, color: string) => {
-    // Overview slide
-    const overviewSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-    overviewSlide.addText(data.title, {
-      x: 0.5,
-      y: 0.3,
-      w: 9,
-      h: 0.6,
-      fontSize: 32,
-      bold: true,
-      color: color,
-      fontFace: "Arial",
-    });
-    overviewSlide.addText(data.subtitle, {
-      x: 0.5,
-      y: 0.9,
-      w: 9,
-      h: 0.4,
-      fontSize: 16,
-      color: COLORS.muted,
-      fontFace: "Arial",
-    });
-
-    // Metrics
-    const metrics = [
+  const createCategorySlides = (data: MarketData, color: string) => {
+    // Overview
+    const overview = newSlide(data.title, color);
+    overview.addText(data.subtitle, { x: 0.5, y: 0.8, w: 9, h: 0.35, fontSize: 14, color: COLORS.muted, fontFace: FONT, margin: 0 });
+    [
       { label: "TAM 2025", value: data.tam2025 },
       { label: "TAM 2030", value: data.tam2030 },
       { label: "CAGR", value: data.cagr },
-    ];
-
-    metrics.forEach((metric, idx) => {
-      overviewSlide.addShape("rect", {
-        x: 0.5 + idx * 3,
-        y: 1.5,
-        w: 2.8,
-        h: 1,
-        fill: { color: COLORS.cardBg },
-        line: { color: COLORS.border, pt: 1 },
-      });
-      overviewSlide.addText(metric.value, {
-        x: 0.5 + idx * 3,
-        y: 1.6,
-        w: 2.8,
-        h: 0.5,
-        fontSize: 24,
-        bold: true,
-        color: color,
-        fontFace: "Arial",
-        align: "center",
-      });
-      overviewSlide.addText(metric.label, {
-        x: 0.5 + idx * 3,
-        y: 2.1,
-        w: 2.8,
-        h: 0.3,
-        fontSize: 12,
-        color: COLORS.muted,
-        fontFace: "Arial",
-        align: "center",
-      });
+    ].forEach((metric, idx) => {
+      const x = 0.5 + idx * 3.1;
+      overview.addShape("rect", { x, y: 1.3, w: 2.8, h: 0.95, fill: { color: COLORS.cardBg }, line: { color: COLORS.border, width: 1 } });
+      overview.addText(metric.value, { x, y: 1.36, w: 2.8, h: 0.5, fontSize: 24, bold: true, color, fontFace: FONT, align: "center" });
+      overview.addText(metric.label, { x, y: 1.86, w: 2.8, h: 0.3, fontSize: 12, color: COLORS.muted, fontFace: FONT, align: "center" });
     });
-
-    // Chart data as table
-    overviewSlide.addText("Market Growth Trajectory", {
-      x: 0.5,
-      y: 2.8,
-      w: 9,
-      h: 0.4,
-      fontSize: 16,
-      bold: true,
-      color: COLORS.text,
-      fontFace: "Arial",
-    });
-
-    const chartTableData = [
-      data.chartData.map((d) => d.year),
-      data.chartData.map((d) => `$${d.value}B`),
-    ];
-
-    overviewSlide.addTable(toTableRows(chartTableData), {
-      x: 0.5,
-      y: 3.3,
-      w: 9,
-      fontFace: "Arial",
-      fontSize: 11,
-      color: COLORS.text,
-      fill: { color: COLORS.cardBg },
-      border: { type: "solid", color: COLORS.border, pt: 1 },
-    });
-
-    // Vendors slide
-    const vendorsSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-    vendorsSlide.addText(`${data.title} - Top Vendors`, {
-      x: 0.5,
-      y: 0.3,
-      w: 9,
-      h: 0.5,
-      fontSize: 28,
-      bold: true,
-      color: color,
-      fontFace: "Arial",
-    });
-
-    // Use actual data structure: vendors[] for established, startups[] for emerging
-    const establishedVendors: any[] = (data as any).vendors ?? [];
-    const startupVendors: any[] = (data as any).startups ?? [];
-
-    // Top established vendors table (first 10)
-    const topVendorRows = establishedVendors.slice(0, 10).map((v: any, idx: number) => [
-      String(idx + 1),
-      v.name,
-      v.highlight ?? v.type,
-      v.marketCap ?? "—",
-      v.description,
-    ]);
-
-    if (topVendorRows.length > 0) {
-      const vendorTableData = [
-        ["#", "Vendor", "Highlight", "Mkt Cap", "Description"],
-        ...topVendorRows,
-      ];
-      vendorsSlide.addTable(toTableRows(vendorTableData), {
-        x: 0.5,
-        y: 1,
-        w: 9,
-        colW: [0.4, 2, 1.5, 1.3, 3.8],
-        fontFace: "Arial",
-        fontSize: 9,
-        color: COLORS.text,
-        fill: { color: COLORS.cardBg },
-        border: { type: "solid", color: COLORS.border, pt: 1 },
-      });
-    }
-
-    // Emerging / startup players (first 8, two columns)
-    if (startupVendors.length > 0) {
-      vendorsSlide.addText("Emerging Players", {
-        x: 0.5,
-        y: 4.2,
-        w: 9,
-        h: 0.4,
-        fontSize: 14,
-        bold: true,
-        color: COLORS.amber,
-        fontFace: "Arial",
-      });
-
-      startupVendors.slice(0, 8).forEach((v: any, idx: number) => {
-        const label = v.highlight ? `${v.name} · ${v.highlight}` : v.name;
-        vendorsSlide.addText(label, {
-          x: 0.5 + (idx % 2) * 4.5,
-          y: 4.65 + Math.floor(idx / 2) * 0.32,
-          w: 4.3,
-          h: 0.3,
-          fontSize: 10,
-          color: COLORS.muted,
-          fontFace: "Arial",
-        });
-      });
-    }
-
-    // Use Cases & Trends slide
-    const trendsSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-    trendsSlide.addText(`${data.title} - Use Cases & Trends`, {
-      x: 0.5,
-      y: 0.3,
-      w: 9,
-      h: 0.5,
-      fontSize: 28,
-      bold: true,
-      color: color,
-      fontFace: "Arial",
-    });
-
-    trendsSlide.addText("Key Use Cases", {
-      x: 0.5,
-      y: 0.9,
-      w: 4,
-      h: 0.4,
-      fontSize: 16,
-      bold: true,
-      color: COLORS.text,
-      fontFace: "Arial",
-    });
-
-    data.useCases.slice(0, 5).forEach((uc, idx) => {
-      trendsSlide.addText(`• ${uc.title}`, {
-        x: 0.5,
-        y: 1.4 + idx * 0.5,
-        w: 4.5,
-        h: 0.3,
-        fontSize: 11,
-        bold: true,
-        color: COLORS.text,
-        fontFace: "Arial",
-      });
-      trendsSlide.addText(uc.description, {
-        x: 0.7,
-        y: 1.65 + idx * 0.5,
-        w: 4.3,
-        h: 0.25,
-        fontSize: 9,
-        color: COLORS.muted,
-        fontFace: "Arial",
-      });
-    });
-
-    trendsSlide.addText("Latest Trends", {
-      x: 5.2,
-      y: 0.9,
-      w: 4,
-      h: 0.4,
-      fontSize: 16,
-      bold: true,
-      color: COLORS.text,
-      fontFace: "Arial",
-    });
-
-    data.trends.forEach((trend, idx) => {
-      trendsSlide.addText(`• ${trend.title}`, {
-        x: 5.2,
-        y: 1.4 + idx * 0.6,
-        w: 4.3,
-        h: 0.3,
-        fontSize: 11,
-        bold: true,
-        color: COLORS.text,
-        fontFace: "Arial",
-      });
-      trendsSlide.addText(trend.description, {
-        x: 5.4,
-        y: 1.65 + idx * 0.6,
-        w: 4.1,
-        h: 0.35,
-        fontSize: 9,
-        color: COLORS.muted,
-        fontFace: "Arial",
-      });
-    });
-
-    // Opportunities
-    trendsSlide.addText("Growth Opportunities", {
-      x: 0.5,
-      y: 4,
-      w: 9,
-      h: 0.35,
-      fontSize: 14,
-      bold: true,
-      color: COLORS.green,
-      fontFace: "Arial",
-    });
-
+    heading(overview, "Market Growth Trajectory", 0.5, 2.45);
+    overview.addTable(
+      [headerRow(data.chartData.map((d) => d.year), color), data.chartData.map((d): Cell => ({ text: `$${d.value}B` }))],
+      { ...tableBase, x: 0.5, y: 2.8, w: 9, h: 0.6, fontSize: 11, rowH: 0.3, margin: [0.03, 0.08, 0.03, 0.08] },
+    );
+    heading(overview, "Growth Opportunities", 0.5, 3.75, COLORS.green);
     data.opportunities.forEach((opp, idx) => {
-      trendsSlide.addText(`✓ ${opp}`, {
-        x: 0.5 + (idx % 3) * 3,
-        y: 4.4 + Math.floor(idx / 3) * 0.35,
-        w: 3,
-        h: 0.35,
-        fontSize: 10,
-        color: COLORS.muted,
-        fontFace: "Arial",
+      overview.addText(`✓  ${opp}`, {
+        x: 0.5 + (idx % 2) * 4.55, y: 4.08 + Math.floor(idx / 2) * 0.37, w: 4.4, h: 0.36, fontSize: 10, color: COLORS.muted, fontFace: FONT, margin: 0,
       });
     });
+
+    addCompanies(data, "vendors", "Top 10 Established", color);
+    addCompanies(data, "startups", "Top 10 Startups", color);
+
+    const insights = newSlide(`${data.title} — Use Cases & Trends`, color);
+    addTopics(insights, "Key Use Cases", data.useCases, 0.5, color);
+    addTopics(insights, "Latest Trends", data.trends, 5.1, color);
   };
 
-  // Create slides for each category
-  createCategorySlide(aiopsData, COLORS.primary);
-  createCategorySlide(itomData, COLORS.accent);
-  createCategorySlide(rpaData, COLORS.green);
+  reportMarkets.forEach(({ data, accent }) => createCategorySlides(data, accent));
 
-  // Final slide: Sources
-  const sourcesSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
-  sourcesSlide.addText("Data Sources & Methodology", {
-    x: 0.5,
-    y: 0.3,
-    w: 9,
-    h: 0.6,
-    fontSize: 32,
-    bold: true,
-    color: COLORS.text,
-    fontFace: "Arial",
+  // Sources
+  const sourcesSlide = newSlide("Data Sources & Methodology");
+  DATA_SOURCES.forEach((source, idx) => {
+    sourcesSlide.addText(`•  ${source}`, { x: 0.5, y: 1.05 + idx * 0.4, w: 9, h: 0.4, fontSize: 14, color: COLORS.muted, fontFace: FONT, margin: 0 });
   });
+  sourcesSlide.addText(`© ${COPYRIGHT_YEAR} AI Enterprise IT`, { x: 0.5, y: 4.9, w: 9, h: 0.3, fontSize: 12, color: COLORS.muted, fontFace: FONT, margin: 0 });
 
-  const sources = [
-    "Gartner Magic Quadrant Reports (2024)",
-    "Mordor Intelligence Market Analysis",
-    "Fortune Business Insights",
-    "QKS Group SPARK Matrix",
-    "Company Financial Reports & SEC Filings",
-    "Industry Press Releases & Announcements",
-  ];
-
-  sources.forEach((source, idx) => {
-    sourcesSlide.addText(`• ${source}`, {
-      x: 0.5,
-      y: 1.2 + idx * 0.4,
-      w: 9,
-      h: 0.4,
-      fontSize: 14,
-      color: COLORS.muted,
-      fontFace: "Arial",
-    });
-  });
-
-  sourcesSlide.addText("© 2025 Enterprise Technology Market Analysis", {
-    x: 0.5,
-    y: 4.5,
-    w: 9,
-    h: 0.3,
-    fontSize: 12,
-    color: COLORS.muted,
-    fontFace: "Arial",
-  });
-
-  // Save the file
-  await pptx.writeFile({ fileName: "Market_Intelligence_Report_2024-2030.pptx" });
+  await pptx.writeFile({ fileName: "Market_Intelligence_Report_2025-2030.pptx" });
 };
