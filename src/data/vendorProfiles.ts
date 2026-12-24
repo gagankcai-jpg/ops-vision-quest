@@ -7452,13 +7452,13 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Addresses production profiling gap: many teams avoid continuous profiling due to overhead; eBPF removes that barrier"
       ],
       "weaknesses": [
-        "Early stage with minimal revenue; market validation limited relative to established observability vendors",
+        "Now part of Dash0 (Aug 2026); standalone roadmap depends on integration plans",
         "eBPF complexity and Linux-only support limit deployment breadth in heterogeneous infrastructure",
         "Positioning overlap with Parca creates messaging confusion; unclear value differentiation for users"
       ],
       "opportunities": [
         "Enterprise profiling demand: expanding cloud cost optimization and resource management initiatives",
-        "Acquisition target for Datadog, Dynatrace, or Grafana Labs seeking eBPF profiling specialization",
+        "Dash0 ownership puts CPU and GPU profiling inside a wider OpenTelemetry observability platform",
         "Managed service positioning: SaaS profiling platform for enterprises avoiding self-hosted ops"
       ],
       "threats": [
@@ -21920,7 +21920,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       weaknesses: [
         "Kubernetes focus narrows fit for non-containerized estates",
-        "Early-stage YC company with limited enterprise track record",
+        "AI SRE product site is offline; YC now lists the company as CreativeMode (Dec 2026)",
         "Smaller funding and team versus better-capitalized AI-SRE rivals",
         "Suggested-remediation model still keeps humans in the loop",
       ],

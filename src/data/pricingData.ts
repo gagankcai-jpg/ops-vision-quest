@@ -1007,6 +1007,85 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "OpenTelemetry-native observability priced for developer teams — minimal vendor lock-in at competitive TCO.",
   },
 
+  "aiops/traversal": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "hybrid"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Contract scope and term — sold on 12-month private offers",
+      "Bring-your-own-cloud or own-model deployment",
+      "Breadth of telemetry sources connected",
+    ],
+    bottomLine: "No public pricing: enterprise contracts negotiated through private offers.",
+  },
+
+  "aiops/braintrust": {
+    pricingModel: "freemium",
+    transparency: "public-list",
+    startingPrice: "Free Starter; Pro $249/month",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas", "hybrid"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Processed data beyond 5 GB/month on Pro ($3/GB)",
+      "Scores beyond 50K/month on Pro ($1.50 per 1,000)",
+      "On-prem or hosted deployment is Enterprise only",
+    ],
+    bottomLine: "Flat monthly fee with unlimited users; heavy tracing and scoring drive the overage.",
+  },
+
+  "aiops/port": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "Free (5 seats); Basic $30/seat/month",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Seat count: Standard starts at $40–48/seat/month",
+      "Entity and workflow-run limits on each tier",
+      "Enterprise adds a platform fee on top of seats",
+    ],
+    bottomLine: "Clear per-seat entry pricing; SSO needs Standard and Enterprise is custom-quoted.",
+  },
+
+  "aiops/neubird": {
+    pricingModel: "consumption",
+    transparency: "limited-public",
+    startingPrice: "$15/investigation (AWS Marketplace)",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas", "hybrid"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Number of agent investigations (one credit per run)",
+      "Grouped-alert investigations use two credits",
+      "Alert volume: about 1,000 credits/month at 10,000 alerts",
+    ],
+    bottomLine: "Pay per investigation, not per GB ingested; cost tracks incident volume.",
+  },
+
+  "aiops/lightrun": {
+    pricingModel: "freemium",
+    transparency: "limited-public",
+    startingPrice: "Free plan; Pro and Enterprise custom",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Automatic alert investigations need the Pro plan",
+      "On-prem deployment and unlimited integrations are Enterprise only",
+      "Premium support and SLA package",
+    ],
+    bottomLine: "Free tier to try the AI SRE; production use means a sales-quoted plan.",
+  },
+
   // ── ITOM Established ─────────────────────────────────────────────────────
 
   "itom/ivanti": {

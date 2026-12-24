@@ -96,7 +96,7 @@ routes['overview'] = {
 };
 routes['pricing'] = {
   title: 'Vendor Pricing & TCO Comparison | AI Enterprise IT',
-  description: 'Compare pricing models and total cost of ownership for nearly 200 AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence.',
+  description: 'Compare pricing models and total cost of ownership for 200+ AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence.',
   canonical: `${BASE_URL}/pricing`,
 };
 routes['signals'] = {

@@ -422,7 +422,7 @@ const PricingPage = () => {
     <PageShell dataDate={LAST_UPDATED} footerLogoId="pricing-footer">
       <PageMeta
         title="Vendor Pricing & TCO Comparison"
-        description="Compare pricing models and total cost of ownership for nearly 200 AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence."
+        description="Compare pricing models and total cost of ownership for 200+ AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence."
         canonical="https://aienterpriseit.com/market-intelligence/pricing"
       />
       <div className="pt-4">
