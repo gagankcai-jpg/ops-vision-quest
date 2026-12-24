@@ -3576,6 +3576,106 @@ export const pricingData: Record<string, PricingInfo> = {
     ],
     bottomLine: "Priced 20-30% below Wiz for comparable CNAPP coverage — strong value for cost-conscious cloud security buyers.",
   },
+  "secops/armadin": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Size of the attack surface tested",
+      "How often agents run against live systems",
+    ],
+    bottomLine: "Sold direct to large enterprises; no public pricing.",
+  },
+
+  "secops/horizon3-ai": {
+    pricingModel: "consumption",
+    transparency: "limited-public",
+    startingPrice: "$25K/year for 500 assets (AWS list)",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Unique assets tested in 12 months; 500 minimum",
+      "Tier: Core $25K, Pro $32.5K or Elite $42.5K per 500 assets",
+    ],
+    bottomLine: "Rare list price for autonomous pentesting: about $50 per asset a year.",
+  },
+
+  "secops/exaforce": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Data sources and log volume covered",
+      "Software only or managed detection and response",
+    ],
+    bottomLine: "Demo first, then a custom quote.",
+  },
+
+  "secops/daylight": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Size of the environment monitored",
+      "Scope of the managed service",
+    ],
+    bottomLine: "A managed service sold by quote; no public pricing.",
+  },
+
+  "secops/pentera": {
+    pricingModel: "enterprise-license",
+    transparency: "limited-public",
+    startingPrice: "$120K/year (AWS list)",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number of endpoints or IPs in scope",
+      "Modules chosen beyond the core platform",
+    ],
+    bottomLine: "AWS listing says to ask for a private offer, so treat $120K as a guide.",
+  },
+
+  "secops/halcyon": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Number of protected endpoints and servers",
+      "Recovery and operations center services",
+    ],
+    bottomLine: "Quote only; usually bought alongside existing endpoint protection.",
+  },
+
+  "secops/zafran": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Assets and vulnerability sources connected",
+      "Security tools integrated for mitigation",
+    ],
+    bottomLine: "Demo only; no public pricing.",
+  },
+
   "secops/lacework": {
     pricingModel: "consumption",
     transparency: "contact-sales",
