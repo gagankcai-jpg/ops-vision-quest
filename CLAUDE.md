@@ -13,7 +13,7 @@ Covers 5 market categories: AIOps, ITOM, RPA, Agentic Operations, SecOps — eac
 ```bash
 npm run dev          # local dev server
 npm run build        # production build → dist/
-npx tsc --noEmit     # type-check only (no build)
+npx tsc -p tsconfig.app.json --noEmit   # type-check only. Keep the -p: plain `npx tsc --noEmit` checks NO files
 ```
 
 ---

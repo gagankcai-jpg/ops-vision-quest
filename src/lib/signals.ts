@@ -77,7 +77,7 @@ export function buildSignals(categories: readonly SignalSourceCategory[]): Signa
       ];
       return entries
         .filter((v) => !!v.recentEvent)
-        .map((v) => {
+        .map((v): SignalEntry | null => {
           const slug = toVendorSlug(v.name);
           const key = `${cat.id}/${slug}`;
           if (seen.has(key)) return null;

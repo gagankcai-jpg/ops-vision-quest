@@ -1,6 +1,6 @@
 import type jsPDFType from "jspdf";
 import autoTable from "jspdf-autotable";
-import { aiopsData, itomData, rpaData } from "@/data/marketData";
+import { aiopsData, itomData, rpaData, type MarketData } from "@/data/marketData";
 import { marketSummaryRows } from "@/utils/marketSummaryRows";
 
 const COLORS = {
@@ -67,7 +67,7 @@ const addMetricBoxes = (doc: jsPDFType, metrics: { label: string; value: string 
   return y + 32;
 };
 
-const createCategoryPages = (doc: jsPDFType, data: typeof aiopsData, color: [number, number, number]) => {
+const createCategoryPages = (doc: jsPDFType, data: MarketData, color: [number, number, number]) => {
   // Page 1: Overview
   doc.addPage();
   addPageBackground(doc);
@@ -75,7 +75,7 @@ const createCategoryPages = (doc: jsPDFType, data: typeof aiopsData, color: [num
   addSubheader(doc, data.subtitle, 40);
 
   let y = addMetricBoxes(doc, [
-    { label: "TAM 2025", value: (data.tam2025 ?? data.tam2024) as string },
+    { label: "TAM 2025", value: data.tam2025 },
     { label: "TAM 2030", value: data.tam2030 },
     { label: "CAGR", value: data.cagr },
   ], 50, color);

@@ -584,9 +584,7 @@ function MarketMap({
                 data={visiblePoints}
                 /* compact dots below the md breakpoint; animation off — recharts animating
                    350+ SVG nodes on every mode/filter switch is the main interaction jank */
-                shape={((props: Record<string, unknown>) => (
-                  <MapDot {...(props as object)} compact={isMobile} />
-                )) as unknown as React.ComponentType<unknown>}
+                shape={(props: unknown) => <MapDot {...(props as object)} compact={isMobile} />}
                 isAnimationActive={false}
                 onClick={(p) => handleClick(p as unknown as MarketMapPoint)}
               >

@@ -1,4 +1,4 @@
-import { aiopsData, itomData, rpaData } from "@/data/marketData";
+import { aiopsData, itomData, rpaData, type MarketData } from "@/data/marketData";
 import { marketSummaryRows } from "@/utils/marketSummaryRows";
 
 const COLORS = {
@@ -121,7 +121,7 @@ export const generatePPTX = async () => {
   });
 
   // Function to create category slide
-  const createCategorySlide = (data: typeof aiopsData, color: string) => {
+  const createCategorySlide = (data: MarketData, color: string) => {
     // Overview slide
     const overviewSlide = pptx.addSlide({ masterName: "EXECUTIVE_MASTER" });
     overviewSlide.addText(data.title, {
@@ -146,7 +146,7 @@ export const generatePPTX = async () => {
 
     // Metrics
     const metrics = [
-      { label: "TAM 2025", value: (data.tam2025 ?? data.tam2024) as string },
+      { label: "TAM 2025", value: data.tam2025 },
       { label: "TAM 2030", value: data.tam2030 },
       { label: "CAGR", value: data.cagr },
     ];

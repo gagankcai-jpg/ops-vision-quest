@@ -88,6 +88,19 @@ if (
 }
 
 /*
+ * ── Homepage browser caching ──────────────────────────────────────────────────
+ * .htaccess has a site-wide "ExpiresDefault: 1 week". WordPress already sends no-cache
+ * headers on the sub-routes, but not on the homepage (a real WP page), so browsers and the
+ * CDN kept it for 7 days and returning visitors missed the weekly refresh. "no-cache" still
+ * allows storing + a cheap ETag revalidation. Expires must be set too, or mod_expires adds
+ * its own max-age. LiteSpeed's server-side page cache is unaffected.
+ */
+if ( $ait_route_key === 'overview' && ! headers_sent() ) {
+	header( 'Cache-Control: no-cache, must-revalidate, max-age=0' );
+	header( 'Expires: Wed, 11 Jan 1984 05:00:00 GMT' );
+}
+
+/*
  * ── Phase 2 SSR: serve the prerendered (SSG) page if one exists for this route ──
  * vite-react-ssg emits a fully-rendered app/<route>/index.html per route (real content
  * baked in + per-route <head> from react-helmet-async + the hydration script). If present,
