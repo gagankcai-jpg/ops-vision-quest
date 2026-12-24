@@ -21908,61 +21908,57 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Tighter code-to-telemetry correlation",
     ],
   },
-  "aiops/parity": {
-    competitiveEdge: "AI SRE first-responder for Kubernetes that triages, root-causes, and suggests remediation before engineers log on.",
-    swot: {
-      strengths: [
-        "Purpose-built for Kubernetes on-call incident response",
-        "Investigates and proposes remediation before an engineer opens a laptop",
-        "Read-only VPC access and existing-alert integration ease security review",
-        "Executes established runbooks for consistent recurring-incident handling",
-        "Conversational interface for ad-hoc cluster status and config queries",
+  "aiops/wild-moose": {
+    "competitiveEdge": "Investigates every production alert, not only major incidents, using read-only access to existing tools.",
+    "swot": {
+      "strengths": [
+        "Named customers include Wix, Redis, GoFundMe and Lemonade",
+        "SOC 2 Type II certified with read-only integrations",
+        "Can run inside the customer's own infrastructure",
+        "Backed by iAngels, Y Combinator, F2 and Maverick Ventures"
       ],
-      weaknesses: [
-        "Kubernetes focus narrows fit for non-containerized estates",
-        "AI SRE product site is offline; YC now lists the company as CreativeMode (Dec 2026)",
-        "Smaller funding and team versus better-capitalized AI-SRE rivals",
-        "Suggested-remediation model still keeps humans in the loop",
+      "weaknesses": [
+        "$7M seed is small next to unicorn AI SRE rivals",
+        "Published MTTR and accuracy figures are company-reported",
+        "Depends on existing observability tools for its data"
       ],
-      opportunities: [
-        "Ride continued Kubernetes adoption and on-call pain",
-        "Expand from suggestions toward trusted autonomous remediation",
-        "Land bottom-up with on-call engineers, then expand",
-        "General Catalyst and YC networks for distribution",
+      "opportunities": [
+        "Teams that want alert triage without replacing observability tools",
+        "Regulated buyers that need self-hosted AI investigation",
+        "Cross-incident analysis across large alert volumes"
       ],
-      threats: [
-        "NeuBird, Cleric, Traversal and incumbents targeting same teams",
-        "Cloud and observability vendors adding K8s AI triage",
-        "Buyer caution toward agents touching production clusters",
-        "Commoditization as foundation models improve at ops reasoning",
-      ],
+      "threats": [
+        "Resolve.AI and Traversal have raised far more capital",
+        "Observability vendors are building or buying AI SRE agents",
+        "Buyers stay cautious about AI access to production systems"
+      ]
     },
-    userLikes: [
-      "Fast triage and root-cause before humans engage",
-      "Read-only access lowers the security adoption barrier",
-      "Conversational cluster Q&A speeds investigation",
-      "Runbook automation for repetitive incidents",
+    "userLikes": [
+      "Customers cite faster incident resolution",
+      "Read-only access eases security review",
+      "Works with existing logs, metrics and dashboards"
     ],
-    userComplaints: [
-      "Scope centered on Kubernetes limits broader infra coverage",
-      "Maturity and depth still developing as an early product",
-      "Remediation stays advisory, requiring engineer follow-through",
+    "userComplaints": [
+      "Few independent reviews available",
+      "No public pricing"
     ],
-    customerProfile: {
-      segments: ["Startups", "Cloud-native scale-ups", "Kubernetes-heavy teams"],
-      typicalBuyer: "On-call engineer / DevOps or platform lead",
-      topUseCases: [
-        "Kubernetes alert triage and root-cause",
-        "On-call first-response automation",
-        "Conversational cluster troubleshooting",
+    "customerProfile": {
+      "segments": [
+        "Software companies with high alert volumes",
+        "Engineering teams running production services"
       ],
+      "typicalBuyer": "Head of SRE, platform or server engineering",
+      "topUseCases": [
+        "Automated alert investigation",
+        "Root cause analysis",
+        "Cross-incident pattern analysis"
+      ]
     },
-    futureAreas: [
-      "Trusted autonomous remediation",
-      "Coverage beyond Kubernetes workloads",
-      "Deeper runbook and workflow automation",
-      "Proactive cluster reliability checks",
-    ],
+    "futureAreas": [
+      "Wider coverage of routine alerts",
+      "Cross-incident analysis",
+      "Micro-agent investigation at scale"
+    ]
   },
   "aiops/cleric": {
     competitiveEdge: "Self-learning AI SRE that tests hypotheses in parallel and compounds tribal knowledge from every incident.",

@@ -400,7 +400,7 @@ export const profiledVendorKeys: ReadonlySet<string> = new Set([
   "aiops/edge-delta",
   "aiops/neubird",
   "aiops/traversal",
-  "aiops/parity",
+  "aiops/wild-moose",
   "aiops/cleric",
   "agentops/onyx",
   "agentops/serval",

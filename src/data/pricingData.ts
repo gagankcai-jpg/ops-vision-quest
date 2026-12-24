@@ -1225,6 +1225,189 @@ export const pricingData: Record<string, PricingInfo> = {
   },
 
 
+  "itom/flexera": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "hybrid"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Number of managed assets and cloud spend in scope",
+      "Modules: SAM, SaaS management, FinOps, discovery",
+      "Implementation and data-normalisation services",
+    ],
+    bottomLine: "No public pricing: modular enterprise agreements quoted by sales.",
+  },
+
+  "itom/tanium": {
+    pricingModel: "module-based",
+    transparency: "limited-public",
+    startingPrice: "$5,250/month for 1,500 endpoints (AWS)",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: true,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Endpoint count and contract length",
+      "Add-on modules: endpoint management, risk and compliance, incident response",
+      "Private offers for larger estates",
+    ],
+    bottomLine: "Core is the entry point; each add-on module raises the per-endpoint cost.",
+  },
+
+  "itom/jamf": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "Mac $13.25/device/month; Jamf Now $4",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Device mix: Mac costs about twice mobile ($6.08)",
+      "25-device minimum, billed annually",
+      "Education and enterprise terms differ",
+    ],
+    bottomLine: "Clear per-device pricing; small teams can start on Jamf Now.",
+  },
+
+  "itom/omnissa": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "$1.67/device/month (Employee Essentials)",
+    marketSegment: ["mid-market", "enterprise", "fortune500"],
+    deploymentModel: ["saas", "hybrid"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Edition: Mobile $3 and Desktop $4 per device/month",
+      "Per-user pricing instead of per-device",
+      "Higher editions add DEX and automation",
+    ],
+    bottomLine: "Low per-device entry point; the full suite sits in higher editions.",
+  },
+
+  "itom/cast-ai": {
+    pricingModel: "freemium",
+    transparency: "limited-public",
+    startingPrice: "Free monitoring; Growth $1,000/month (AWS)",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "CPUs under management, charged on usage",
+      "Number of managed clusters (Growth covers four)",
+      "Enterprise from $5,000/month on AWS Marketplace",
+    ],
+    bottomLine: "Free cost monitoring; paid automation scales with CPUs managed.",
+  },
+
+  "itom/port": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "Free (5 seats); Basic $30/seat/month",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Seat count: Standard starts at $40–48/seat/month",
+      "Entity and workflow-run limits on each tier",
+      "Enterprise adds a platform fee on top of seats",
+    ],
+    bottomLine: "Clear per-seat entry pricing; SSO needs Standard and Enterprise is custom-quoted.",
+  },
+
+  "itom/inforcer": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["smb", "mid-market"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Number of Microsoft 365 tenants managed",
+      "Users across client tenants",
+    ],
+    bottomLine: "Built for MSPs managing many Microsoft 365 tenants; pricing by quote.",
+  },
+
+  "itom/controlup": {
+    pricingModel: "module-based",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Desktops, VDI sessions and apps in scope",
+      "Essential versus Advanced feature tier",
+      "Compliance and VDI add-ons",
+    ],
+    bottomLine: "Free trial, then a sales quote based on endpoints and modules.",
+  },
+
+  "itom/iru": {
+    pricingModel: "module-based",
+    transparency: "contact-sales",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Computers managed and mobile devices enrolled",
+      "Users who need single sign-on",
+      "Modules such as endpoint detection and response",
+    ],
+    bottomLine: "Modular licensing: pay for the products and devices you choose, by quote.",
+  },
+
+  "itom/action1": {
+    pricingModel: "freemium",
+    transparency: "limited-public",
+    startingPrice: "Free tier; Enterprise by quote",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "low",
+    keyPricingDrivers: [
+      "Endpoints beyond the free allowance",
+      "Contract length and volume",
+    ],
+    bottomLine: "Free tier suits small estates; larger ones need a quote.",
+  },
+
+  "itom/cloudzero": {
+    pricingModel: "platform-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Cloud and AI spend under management",
+      "Number of data sources and connectors",
+    ],
+    bottomLine: "No list price: quoted on request for cloud and AI cost allocation.",
+  },
+
+  "itom/finout": {
+    pricingModel: "platform-license",
+    transparency: "limited-public",
+    startingPrice: "Fixed annual fee by spend tier",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Forecast cloud and AI spend tier",
+      "Moving to a higher tier at renewal",
+    ],
+    bottomLine: "Fixed yearly fee, not per seat and not a percentage of the cloud bill.",
+  },
+
   // ── RPA Established ──────────────────────────────────────────────────────
 
   "rpa/pega": {
