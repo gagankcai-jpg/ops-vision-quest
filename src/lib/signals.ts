@@ -49,13 +49,14 @@ export function formatSignalGroup(s: Pick<SignalEntry, "parsedDate" | "datePreci
   return d.toLocaleDateString("en-US", { month: "long", year: "numeric" });
 }
 
+/* Order matters: "acquires X after raising $50M" is M&A. A bare dollar amount is never enough
+   to call something funding — earnings and deal prices contain "$126M" too. */
 export function inferSignalType(event: string): SignalType {
-  const lower = event.toLowerCase();
-  if (lower.includes("ipo") || lower.includes("went public") || lower.includes("nasdaq") || lower.includes("nyse")) return "ipo";
-  if (lower.includes("acq.") || lower.includes("acquired") || lower.includes("acquisition") || lower.includes("acqui-hire") || lower.includes("merger")) return "acquisition";
-  if (/series [a-f]/i.test(event) || lower.includes("raise") || lower.includes("raised") || lower.includes("funding") || /\$\d+m\b/i.test(event)) return "funding";
-  if (lower.includes("partner") || lower.includes("partnership") || lower.includes("alliance") || lower.includes("integration")) return "partnership";
-  if (lower.includes("launch") || lower.includes("launched") || lower.includes("released") || lower.includes("introduced") || lower.includes("announced") || lower.includes("unveil")) return "launch";
+  if (/\bipo\b|went public|\bnasdaq\b|\bnyse\b/i.test(event)) return "ipo";
+  if (/\bacq\.|\bacquir(e|ed|es|ing)\b|\bacquisitions?\b|acqui-hire|\bmerge[rd]?\b|\b(to|will) buy\b|\bbuys\b|\bbought\b|\bbuyout\b/i.test(event)) return "acquisition";
+  if (/\bseries (pre-)?[a-h]\b|\b(pre-)?seed\b|\brais(e|ed|es|ing)\b|\bfunding\b|\bround\b|\bled by\b|\b(strategic |growth )?investment\b/i.test(event)) return "funding";
+  if (/\bpartner(s|ed|ship)?\b|\balliance\b|\bintegration\b/i.test(event)) return "partnership";
+  if (/\blaunch(ed|es)?\b|\breleased?\b|\bintroduced\b|\bannounced\b|\bunveil(ed|s)?\b/i.test(event)) return "launch";
   return "update";
 }
 
@@ -99,4 +100,13 @@ export function buildSignals(categories: readonly SignalSourceCategory[]): Signa
         .filter((x): x is SignalEntry => x !== null);
     })
     .sort((a, b) => b.parsedDate - a.parsedDate || a.vendorName.localeCompare(b.vendorName));
+}
+
+/** Start of the 12-month window ending at the newest dated signal. Anchored to the data, not
+    the clock, so prerendered HTML and the hydrated page always agree. */
+export function recentCutoff(signals: Pick<SignalEntry, "parsedDate">[]): number {
+  const newest = signals.reduce((m, s) => Math.max(m, s.parsedDate), 0);
+  if (!newest) return 0;
+  const d = new Date(newest);
+  return new Date(d.getFullYear() - 1, d.getMonth(), 1).getTime();
 }

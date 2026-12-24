@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link, useSearchParams, useNavigate } from "react-router-dom";
 import { PageMeta } from "@/components/seo/PageMeta";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   ChevronLeft, TrendingUp, DollarSign, BarChart2,
   ThumbsUp, AlertCircle, Users, Target, Zap, Quote,
@@ -199,7 +199,7 @@ function RelatedVendors({
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-sm font-semibold leading-tight text-foreground transition-colors group-hover:text-primary">{v.name}</span>
                   <span
-                    className="shrink-0 rounded-full border px-1.5 py-0.5 text-[9px] font-semibold"
+                    className="shrink-0 rounded-full border px-1.5 py-0.5 text-[11px] font-semibold"
                     style={{ color: categoryColor, borderColor: `${categoryColor}40`, backgroundColor: `${categoryColor}15` }}
                   >
                     {v.type.charAt(0).toUpperCase() + v.type.slice(1)}
@@ -207,7 +207,7 @@ function RelatedVendors({
                 </div>
                 <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">{v.description}</p>
                 <div className="mt-auto flex items-center gap-1 text-primary transition-colors group-hover:text-primary/80">
-                  <span className="text-[10px] font-medium">View profile</span>
+                  <span className="text-[11px] font-medium">View profile</span>
                   <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
                 </div>
               </Link>
@@ -244,7 +244,7 @@ function VendorTOC({ entries }: { entries: TOCEntry[] }) {
 
   return (
     <aside className="sticky top-24 hidden w-52 shrink-0 lg:block">
-      <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+      <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
         On this page
       </p>
       <nav className="flex flex-col">
@@ -280,7 +280,6 @@ const VendorDetailPage = () => {
   const { categorySlug, vendorSlug } = useParams<{ categorySlug: string; vendorSlug: string }>();
   const [compareParams] = useSearchParams();
   const navigate = useNavigate();
-  const reduceMotion = useReducedMotion();
 
   const category = allCategories.find((c) => c.id === categorySlug);
   const vendorList: VendorEntry[] = [
@@ -366,7 +365,7 @@ const VendorDetailPage = () => {
             {/* ── Hero / overview ─────────────────────────────── */}
             <section id="overview" className="scroll-mt-32 py-10">
               <motion.div
-                initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
               >
@@ -568,7 +567,7 @@ const VendorDetailPage = () => {
                       {profile.customerProfile.topUseCases.map((uc, i) => (
                         <li key={i} className="flex items-start gap-3 text-sm leading-snug">
                           <span
-                            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold tabular-nums text-white"
+                            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold tabular-nums text-background"
                             style={{ backgroundColor: categoryColor }}
                           >
                             {i + 1}
@@ -595,7 +594,7 @@ const VendorDetailPage = () => {
                       className="flex items-start gap-3"
                     >
                       <span
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold tabular-nums text-white"
+                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold tabular-nums text-background"
                         style={{ backgroundColor: categoryColor }}
                       >
                         {i + 1}

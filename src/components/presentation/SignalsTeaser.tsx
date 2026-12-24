@@ -44,13 +44,13 @@ const SignalsTeaser = () => {
         <div className="mb-6 flex items-end justify-between gap-4">
           <div>
             <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
-              Live signals
+              Refreshed weekly
             </p>
             <div className="flex items-center gap-3">
               <h2 className="font-display text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
                 Latest Market Signals
               </h2>
-              <span className="rounded-full border border-border bg-muted/40 px-2 py-0.5 text-[10px] font-medium tabular-nums text-muted-foreground">
+              <span className="rounded-full border border-border bg-muted/40 px-2 py-0.5 text-[11px] font-medium tabular-nums text-muted-foreground">
                 {total} tracked
               </span>
             </div>
@@ -92,7 +92,7 @@ const SignalsTeaser = () => {
                   >
                     {CATEGORY_ICONS[s.categoryId] ?? <Radio className="h-3.5 w-3.5" />}
                   </div>
-                  <span className={cn("rounded-full border px-1.5 py-0.5 text-[9px] font-semibold", sig.className)}>
+                  <span className={cn("rounded-full border px-1.5 py-0.5 text-[11px] font-semibold", sig.className)}>
                     {sig.label}
                   </span>
                 </div>
@@ -110,7 +110,7 @@ const SignalsTeaser = () => {
                 </p>
 
                 <span
-                  className="self-start rounded-full border px-1.5 py-0.5 text-[9px] font-medium"
+                  className="self-start rounded-full border px-1.5 py-0.5 text-[11px] font-medium"
                   style={{
                     color: s.categoryColor,
                     borderColor: `${s.categoryColor}40`,

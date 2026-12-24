@@ -116,7 +116,7 @@ const Navigation = () => {
   return (
     <>
       <motion.header
-        initial={reduceMotion ? false : { y: -64 }}
+        initial={false}
         animate={{ y: 0 }}
         transition={{ duration: 0.4, ease: "easeOut" }}
         className={cn(
@@ -137,7 +137,7 @@ const Navigation = () => {
           </a>
 
           {/* Desktop nav */}
-          <div className="hidden items-center gap-1 md:flex">
+          <div className="hidden items-center gap-1 xl:flex">
             {SCROLL_ITEMS.map((item) => (
               <button
                 key={item.label}
@@ -191,8 +191,8 @@ const Navigation = () => {
               title="Search vendors (⌘K)"
             >
               <Search className="h-3.5 w-3.5" />
-              <span className="hidden lg:inline">Search vendors</span>
-              <kbd className="ml-1 hidden rounded border border-border/70 bg-background/60 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground/70 lg:inline">
+              <span className="whitespace-nowrap">Search</span>
+              <kbd className="ml-1 hidden rounded border border-border/70 bg-background/60 px-1.5 py-0.5 font-mono text-[11px] text-muted-foreground lg:inline">
                 ⌘K
               </kbd>
             </button>
@@ -227,7 +227,7 @@ const Navigation = () => {
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
               <button
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md text-foreground transition-colors hover:bg-secondary/40 md:hidden"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md text-foreground transition-colors hover:bg-secondary/40 xl:hidden"
                 aria-label="Open menu"
               >
                 <Menu className="h-5 w-5" />
@@ -240,7 +240,7 @@ const Navigation = () => {
               </div>
 
               <div className="flex flex-col gap-1 p-4">
-                <p className="px-2 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   On this page
                 </p>
                 {SCROLL_ITEMS.map((item) => (
@@ -254,7 +254,7 @@ const Navigation = () => {
                   </button>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Markets
                 </p>
                 {MARKETS.map((m) => (
@@ -266,13 +266,13 @@ const Navigation = () => {
                   >
                     <m.icon className="h-4 w-4 text-muted-foreground" />
                     {m.short}
-                    <span className="ml-auto text-[11px] text-muted-foreground/70">
+                    <span className="ml-auto text-[11px] text-muted-foreground">
                       {m.label}
                     </span>
                   </Link>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Resources
                 </p>
                 {RESOURCES.map((r) => (
@@ -287,7 +287,7 @@ const Navigation = () => {
                   </Link>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Tools
                 </p>
                 <button

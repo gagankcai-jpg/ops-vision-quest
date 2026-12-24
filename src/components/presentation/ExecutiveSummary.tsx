@@ -3,31 +3,15 @@ import { ComparisonChart } from "./MarketChart";
 import { Lightbulb, Globe, Zap, Shield } from "lucide-react";
 import { allCategories } from "@/data/marketData";
 import type { MarketData } from "@/data/marketData";
+import { parseBillions, formatBillions, cagrPct, topPrivateValuations } from "@/lib/marketSizing";
 
 interface ExecutiveSummaryProps {
   markets?: Record<string, MarketData>;
 }
 
-function parseTAM(v: string | number | undefined): number {
-  if (!v) return 0;
-  if (typeof v === "number") return v;
-  return parseFloat(v.replace(/[$B,]/g, "")) || 0;
-}
-
-function parseCAGR(v: string | number | undefined): number {
-  if (!v) return 0;
-  if (typeof v === "number") return v;
-  return parseFloat(v.replace("%", "")) || 0;
-}
-
 function getChartValue(market: MarketData | undefined, year: string): number {
   const entry = market?.chartData?.find((c) => c.year === year);
   return entry?.value ?? 0;
-}
-
-function formatBillions(n: number): string {
-  if (n >= 1000) return `$${(n / 1000).toFixed(1)}T`;
-  return `$${n % 1 === 0 ? n.toFixed(0) : n.toFixed(1)}B`;
 }
 
 // Static data is the fallback when no live `markets` prop is supplied — same
@@ -42,9 +26,11 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
   const source: Record<string, MarketData> =
     markets && Object.keys(markets).length > 0 ? markets : STATIC_MARKETS;
 
-  const combined2025 = SLUGS.reduce((sum, s) => sum + parseTAM(source[s]?.tam2025 as string), 0);
-  const combined2030 = SLUGS.reduce((sum, s) => sum + parseTAM(source[s]?.tam2030), 0);
-  const avgCAGR = SLUGS.reduce((sum, s) => sum + parseCAGR(source[s]?.cagr), 0) / SLUGS.length;
+  const combined2025 = SLUGS.reduce((sum, s) => sum + parseBillions(source[s]?.tam2025 as string), 0);
+  const combined2030 = SLUGS.reduce((sum, s) => sum + parseBillions(source[s]?.tam2030), 0);
+  // Growth of the combined total — not a mean of the five category rates, which would let the
+  // smallest (fastest-growing) market skew the headline.
+  const combinedCAGR = cagrPct(combined2025, combined2030);
 
   const growthPct = combined2025 > 0
     ? Math.round(((combined2030 - combined2025) / combined2025) * 100)
@@ -61,6 +47,10 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
 
   const tam2030Str = formatBillions(combined2030);
 
+  const topValuations = topPrivateValuations(5)
+    .map((v) => `${v.name} (${v.valuation})`)
+    .join(", ");
+
   const keyInsights = [
     {
       icon: <Zap className="w-6 h-6" />,
@@ -72,7 +62,7 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
       icon: <Globe className="w-6 h-6" />,
       title: "Cloud & SaaS Dominance",
       description: "Cloud deployments capture 54.5%+ market share across ITSM and RPA. SaaS models enable SME market penetration with 20%+ CAGR in the mid-market segment.",
-      color: "hsl(262 83% 58%)",
+      color: "hsl(262 83% 74%)",
     },
     {
       icon: <Shield className="w-6 h-6" />,
@@ -82,8 +72,8 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
     },
     {
       icon: <Lightbulb className="w-6 h-6" />,
-      title: "Record Investment Wave",
-      description: "2024–2025 funding surge: CrowdStrike ($3.1B ARR), Celonis ($13B valuation), Torq ($70M Series C), Leena AI Series C — agentic and SecOps segments attract most capital.",
+      title: "Where Private Capital Sits",
+      description: `Highest private valuations we track: ${topValuations}. M&A is moving too — CrowdStrike agreed in November 2026 to buy Zscaler for $43.9B.`,
       color: "hsl(38 92% 50%)",
     },
   ];
@@ -99,9 +89,9 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-foreground mb-4">Executive Summary</h2>
+          <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">Executive Summary</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            The Autonomous IT Ops stack is converging — AIOps, ITOM, RPA, Agentic Operations, and Security Ops are merging into unified, self-healing enterprise platforms.
+            The Autonomous IT Ops stack is converging — AIOps, ITOM, intelligent automation, Agentic Operations, and Security Ops are merging into unified, self-healing enterprise platforms.
           </p>
         </motion.div>
 
@@ -130,9 +120,9 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
               <div className="text-xs text-muted-foreground mt-1">2025–2030</div>
             </div>
             <div>
-              <div className="text-sm text-muted-foreground mb-2">Avg. CAGR</div>
-              <div className="text-4xl font-bold text-executive-amber">{avgCAGR.toFixed(1)}%</div>
-              <div className="text-xs text-muted-foreground mt-1">across all markets</div>
+              <div className="text-sm text-muted-foreground mb-2">Combined CAGR</div>
+              <div className="text-4xl font-bold text-executive-amber">{combinedCAGR.toFixed(1)}%</div>
+              <div className="text-xs text-muted-foreground mt-1">2025–2030, all markets</div>
             </div>
           </div>
         </motion.div>

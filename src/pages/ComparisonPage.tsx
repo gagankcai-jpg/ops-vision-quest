@@ -128,9 +128,9 @@ function AddVendorSearch({
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search profiled vendors…"
-          className="flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground/50 outline-none"
+          className="flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground outline-none"
         />
-        <button onClick={onClose} className="text-muted-foreground hover:text-foreground">
+        <button onClick={onClose} aria-label="Close vendor search" className="text-muted-foreground hover:text-foreground">
           <X className="w-4 h-4" />
         </button>
       </div>
@@ -146,9 +146,9 @@ function AddVendorSearch({
               >
                 <div className="flex-1 min-w-0">
                   <span className="text-sm font-medium text-foreground block truncate">{v.vendorName}</span>
-                  <span className="text-[10px] text-muted-foreground/60">{v.categoryTitle}</span>
+                  <span className="text-[11px] text-muted-foreground">{v.categoryTitle}</span>
                 </div>
-                <span className={`text-[9px] font-semibold px-1.5 py-0.5 rounded-full border shrink-0 ${TYPE_BADGE[v.type] ?? ""}`}>
+                <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border shrink-0 ${TYPE_BADGE[v.type] ?? ""}`}>
                   {TYPE_LABEL[v.type] ?? v.type}
                 </span>
               </button>
@@ -169,6 +169,12 @@ function RowLabel({ icon, label }: { icon: React.ReactNode; label: string }) {
       <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">{label}</span>
     </div>
   );
+}
+
+/** Vendor name inside each cell — only on phones, where columns stack and the header cards scroll away. */
+function CellVendor({ name, show }: { name: string; show: boolean }) {
+  if (!show) return null;
+  return <p className="mb-2 text-xs font-semibold text-primary md:hidden">{name}</p>;
 }
 
 /* ─── Empty-state picker — lets users start a comparison from /compare ─── */
@@ -231,7 +237,7 @@ function EmptyComparePicker({ onSelect }: { onSelect: (key: string) => void }) {
                       <span className="truncate text-sm font-semibold text-foreground transition-colors group-hover:text-primary">
                         {v.vendorName}
                       </span>
-                      <span className={`shrink-0 rounded-full border px-1.5 py-0.5 text-[9px] font-semibold ${TYPE_BADGE[v.type] ?? ""}`}>
+                      <span className={`shrink-0 rounded-full border px-1.5 py-0.5 text-[11px] font-semibold ${TYPE_BADGE[v.type] ?? ""}`}>
                         {TYPE_LABEL[v.type] ?? v.type}
                       </span>
                     </div>
@@ -316,7 +322,7 @@ const ComparisonPage = () => {
         {/* ── Header ─────────────────────────────────────────────────────── */}
         <section className="container px-6 py-8 border-b border-border">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             className="flex flex-wrap items-center justify-between gap-4"
@@ -324,7 +330,7 @@ const ComparisonPage = () => {
             <div className="flex items-center gap-3">
               <GitCompare className="w-6 h-6 text-primary" />
               <div>
-                <h1 className="text-xl font-bold text-foreground">Vendor Comparison</h1>
+                <h1 className="font-display text-xl font-bold text-foreground">Vendor Comparison</h1>
                 <p className="text-xs text-muted-foreground">
                   Comparing {vendors.length} vendor{vendors.length !== 1 ? "s" : ""} · Side-by-side SWOT, pricing & sentiment
                 </p>
@@ -373,7 +379,7 @@ const ComparisonPage = () => {
         {/* ── Comparison grid ────────────────────────────────────────────── */}
         <section className="container px-6 py-8">
           <motion.div
-            initial={{ opacity: 0 }}
+            initial={false}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.4, delay: 0.1 }}
           >
@@ -389,15 +395,16 @@ const ComparisonPage = () => {
                 >
                   <button
                     onClick={() => removeVendor(v.key)}
-                    className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity text-muted-foreground hover:text-foreground p-1"
+                    className="absolute right-2 top-2 rounded-md p-2 text-muted-foreground transition-colors hover:bg-secondary/50 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     title="Remove"
+                    aria-label={`Remove ${v.entry.name} from comparison`}
                   >
                     <X className="w-3.5 h-3.5" />
                   </button>
 
-                  <div className="flex flex-wrap gap-1.5 mb-3">
+                  <div className="mb-3 flex flex-wrap gap-1.5 pr-8">
                     <span
-                      className="text-[9px] font-semibold px-1.5 py-0.5 rounded-full border"
+                      className="text-[11px] font-semibold px-1.5 py-0.5 rounded-full border"
                       style={{
                         color: v.categoryColor,
                         borderColor: `${v.categoryColor}40`,
@@ -406,7 +413,7 @@ const ComparisonPage = () => {
                     >
                       {v.categoryTitle}
                     </span>
-                    <span className={`text-[9px] font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[v.entry.type] ?? ""}`}>
+                    <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[v.entry.type] ?? ""}`}>
                       {TYPE_LABEL[v.entry.type] ?? v.entry.type}
                     </span>
                   </div>
@@ -423,14 +430,14 @@ const ComparisonPage = () => {
                     {v.entry.marketCap && v.entry.marketCap !== "—" && (
                       <div className="flex items-center gap-1.5 rounded-md border border-border bg-muted/40 px-2 py-1">
                         <DollarSign className="h-3 w-3 text-muted-foreground" />
-                        <span className="text-[10px] text-muted-foreground">Val</span>
-                        <span className="text-[10px] font-semibold tabular-nums text-foreground">{v.entry.marketCap}</span>
+                        <span className="text-[11px] text-muted-foreground">Val</span>
+                        <span className="text-[11px] font-semibold tabular-nums text-foreground">{v.entry.marketCap}</span>
                       </div>
                     )}
                     {v.entry.revenue && v.entry.revenue !== "—" && (
                       <div className="flex items-center gap-1.5 rounded-md border border-border bg-muted/40 px-2 py-1">
                         <BarChart2 className="h-3 w-3 text-muted-foreground" />
-                        <span className="text-[10px] font-semibold tabular-nums text-foreground">{v.entry.revenue}</span>
+                        <span className="text-[11px] font-semibold tabular-nums text-foreground">{v.entry.revenue}</span>
                       </div>
                     )}
                     {v.entry.growth && v.entry.growth !== "—" && (
@@ -449,47 +456,48 @@ const ComparisonPage = () => {
 
               {/* Pricing */}
               <RowLabel icon={<CreditCard className="w-4 h-4" />} label="Pricing & TCO" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     {v.pricing ? (
                       <div className="space-y-2.5">
                         <div className="flex flex-wrap gap-1.5">
-                          <span className={`text-[9px] font-semibold px-1.5 py-0.5 rounded-full border ${MODEL_COLORS[v.pricing.pricingModel]}`}>
+                          <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${MODEL_COLORS[v.pricing.pricingModel]}`}>
                             {MODEL_LABELS[v.pricing.pricingModel]}
                           </span>
-                          <span className={`text-[9px] font-semibold px-1.5 py-0.5 rounded-full border ${TCO_COLORS[v.pricing.tcoBadge]}`}>
+                          <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${TCO_COLORS[v.pricing.tcoBadge]}`}>
                             {TCO_LABELS[v.pricing.tcoBadge]}
                           </span>
-                          <span className={`text-[9px] font-medium px-1.5 py-0.5 rounded-full border flex items-center gap-0.5 ${v.pricing.freeTrialOrTier ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400" : "border-border bg-muted/40 text-muted-foreground"}`}>
+                          <span className={`text-[11px] font-medium px-1.5 py-0.5 rounded-full border flex items-center gap-0.5 ${v.pricing.freeTrialOrTier ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400" : "border-border bg-muted/40 text-muted-foreground"}`}>
                             {v.pricing.freeTrialOrTier ? <CheckCircle2 className="w-2.5 h-2.5" /> : <XCircle className="w-2.5 h-2.5" />}
                             {v.pricing.freeTrialOrTier ? "Free Trial" : "No Free Tier"}
                           </span>
                         </div>
                         {v.pricing.startingPrice && (
                           <div>
-                            <p className="text-[10px] text-muted-foreground uppercase tracking-wide">Starting</p>
+                            <p className="text-[11px] text-muted-foreground uppercase tracking-wide">Starting</p>
                             <p className="text-xs font-semibold text-foreground">{v.pricing.startingPrice}</p>
                           </div>
                         )}
                         {v.pricing.typicalACV && (
                           <div>
-                            <p className="text-[10px] text-muted-foreground uppercase tracking-wide">Typical ACV</p>
+                            <p className="text-[11px] text-muted-foreground uppercase tracking-wide">Typical ACV</p>
                             <p className="text-xs font-semibold text-foreground">{v.pricing.typicalACV}</p>
                           </div>
                         )}
                         <div className="flex flex-wrap gap-1">
                           {v.pricing.deploymentModel.map((d) => (
-                            <span key={d} className="text-[9px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground flex items-center gap-0.5">
+                            <span key={d} className="text-[11px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground flex items-center gap-0.5">
                               {d === "saas" ? <Cloud className="w-2.5 h-2.5" /> : d === "on-prem" ? <Server className="w-2.5 h-2.5" /> : <Layers className="w-2.5 h-2.5" />}
                               {DEPLOY_LABELS[d]}
                             </span>
                           ))}
                         </div>
-                        <p className="text-[10px] text-muted-foreground italic">{v.pricing.bottomLine}</p>
+                        <p className="text-[11px] text-muted-foreground italic">{v.pricing.bottomLine}</p>
                       </div>
                     ) : (
-                      <span className="text-xs text-muted-foreground/40">No pricing data</span>
+                      <span className="text-xs text-muted-foreground">No pricing data</span>
                     )}
                   </div>
                 ))}
@@ -497,9 +505,10 @@ const ComparisonPage = () => {
 
               {/* Competitive Edge */}
               <RowLabel icon={<ShieldCheck className="w-4 h-4" />} label="Competitive Edge" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <p className="text-xs text-muted-foreground italic leading-snug">"{v.profile.competitiveEdge}"</p>
                   </div>
                 ))}
@@ -507,9 +516,10 @@ const ComparisonPage = () => {
 
               {/* Strengths */}
               <RowLabel icon={<ShieldCheck className="w-4 h-4 text-emerald-400" />} label="Strengths (Top 3)" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.swot.strengths.slice(0, 3).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -524,9 +534,10 @@ const ComparisonPage = () => {
 
               {/* Weaknesses */}
               <RowLabel icon={<TrendingDown className="w-4 h-4 text-rose-400" />} label="Weaknesses (Top 3)" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.swot.weaknesses.slice(0, 3).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -541,9 +552,10 @@ const ComparisonPage = () => {
 
               {/* Opportunities */}
               <RowLabel icon={<Lightbulb className="w-4 h-4 text-sky-400" />} label="Opportunities" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.swot.opportunities.slice(0, 3).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -558,9 +570,10 @@ const ComparisonPage = () => {
 
               {/* Threats */}
               <RowLabel icon={<AlertTriangle className="w-4 h-4 text-amber-400" />} label="Threats" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.swot.threats.slice(0, 3).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -575,9 +588,10 @@ const ComparisonPage = () => {
 
               {/* User Likes */}
               <RowLabel icon={<ThumbsUp className="w-4 h-4 text-emerald-400" />} label="What Users Love" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.userLikes.slice(0, 3).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -592,9 +606,10 @@ const ComparisonPage = () => {
 
               {/* Complaints */}
               <RowLabel icon={<AlertCircle className="w-4 h-4 text-rose-400" />} label="Common Complaints" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <ul className="space-y-1.5">
                       {v.profile.userComplaints.slice(0, 2).map((s, i) => (
                         <li key={i} className="flex items-start gap-2 text-xs leading-snug">
@@ -609,27 +624,28 @@ const ComparisonPage = () => {
 
               {/* Customer Profile */}
               <RowLabel icon={<Users className="w-4 h-4" />} label="Ideal Customer Profile" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4 space-y-2.5">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <div>
-                      <p className="text-[10px] text-muted-foreground uppercase tracking-wide mb-1">Typical Buyer</p>
+                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Typical Buyer</p>
                       <p className="text-xs font-medium text-foreground">{v.profile.customerProfile.typicalBuyer}</p>
                     </div>
                     <div>
-                      <p className="text-[10px] text-muted-foreground uppercase tracking-wide mb-1">Segments</p>
+                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Segments</p>
                       <div className="flex flex-wrap gap-1">
                         {v.profile.customerProfile.segments.slice(0, 3).map((seg, i) => (
-                          <span key={i} className="text-[9px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground">{seg}</span>
+                          <span key={i} className="text-[11px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground">{seg}</span>
                         ))}
                       </div>
                     </div>
                     <div>
-                      <p className="text-[10px] text-muted-foreground uppercase tracking-wide mb-1">Top Use Cases</p>
+                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Top Use Cases</p>
                       <ol className="space-y-1">
                         {v.profile.customerProfile.topUseCases.slice(0, 3).map((uc, i) => (
                           <li key={i} className="flex items-start gap-1.5 text-xs leading-snug">
-                            <span className="shrink-0 w-4 h-4 rounded-full bg-primary/20 text-primary flex items-center justify-center text-[9px] font-bold">{i + 1}</span>
+                            <span className="shrink-0 w-4 h-4 rounded-full bg-primary/20 text-primary flex items-center justify-center text-[11px] font-bold">{i + 1}</span>
                             <span className="text-muted-foreground">{uc}</span>
                           </li>
                         ))}
@@ -641,9 +657,10 @@ const ComparisonPage = () => {
 
               {/* Full profile links */}
               <RowLabel icon={<Target className="w-4 h-4" />} label="Full Profiles" />
-              <div className={`grid ${colClass} divide-x divide-border`}>
+              <div className={`grid ${colClass} divide-y divide-border md:divide-x md:divide-y-0`}>
                 {vendors.map((v) => (
                   <div key={v.key} className="p-4">
+                    <CellVendor name={v.entry.name} show={nCols > 1} />
                     <Link
                       to={`/vendor/${v.categoryId}/${v.vendorSlug}`}
                       className="inline-flex items-center gap-1.5 text-xs font-medium text-sky-400 hover:text-sky-300 transition-colors"

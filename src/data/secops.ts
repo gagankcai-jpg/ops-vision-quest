@@ -14,7 +14,7 @@ export const secopsData = {
   title: "Security Operations (SecOps)",
   subtitle: "Autonomous Threat Detection, Investigation & Response",
   icon: ShieldCheck,
-  color: "hsl(346 77% 49%)",
+  color: "hsl(346 85% 66%)",
   colorClass: "text-executive-rose",
   tam2025: "$21.0B",
   tam2030: "$54B",
@@ -37,7 +37,7 @@ export const secopsData = {
   ],
   vendors: [
     { name: "CrowdStrike", type: "leader" as const, marketCap: "$205B", revenue: "$6.26B ARR", growth: "+27% YoY", highlight: "Falcon Platform", description: "Unified AI-native cybersecurity from endpoint to SIEM and SOAR", recentEvent: "Nov 2026: To buy Zscaler in $43.9B all-stock deal; combined ARR >$10B; close in 2027" },
-    { name: "Palo Alto Networks (XSOAR)", type: "leader" as const, marketCap: "$400B", revenue: "$9.73B NGS ARR", growth: "+66% YoY", highlight: "SOAR + XDR Leader", description: "Most deployed SOAR platform with XDR and AI-native SOC capabilities", recentEvent: "Dec 2026: Agreed to buy Clutch Security (AI agent identity); reported ~$500M" },
+    { name: "Palo Alto Networks (XSOAR)", type: "leader" as const, marketCap: "$375B", revenue: "$9.73B NGS ARR", growth: "+66% YoY", highlight: "SOAR + XDR Leader", description: "Most deployed SOAR platform with XDR and AI-native SOC capabilities", recentEvent: "Dec 2026: Agreed to buy Clutch Security (AI agent identity); reported ~$500M" },
     { name: "Microsoft Sentinel", type: "leader" as const, marketCap: "Div. of $3.6T", revenue: "—", growth: "+52% YoY", highlight: "Fastest Cloud SIEM", description: "Cloud-native SIEM with Copilot for Security and deep M365 integration", recentEvent: "Nov 2026: Ignite — Perception agent stack GA; Sentinel SIEM bundled into Defender/E5" },
     { name: "Splunk SOAR (Cisco)", type: "leader" as const, marketCap: "Div. of Cisco", revenue: "—", growth: "+7% YoY", highlight: "Playbook Leader", description: "Market-leading SOAR playbook automation with 300+ integrations", recentEvent: "Nov 2026: Cisco closed WideField buy; Q1 FY27 Security rev $2.12B +7% YoY" },
     { name: "Google Chronicle (SIEM)", type: "leader" as const, marketCap: "Div. of $3.5T", revenue: "—", growth: "+55% YoY", highlight: "Petabyte-Scale", description: "Cloud-native SIEM on Google infrastructure with Chronicle Security Ops", recentEvent: "Apr 2026: Next '26 — new Google SecOps agents incl. Threat Hunting agent; remote MCP GA" },

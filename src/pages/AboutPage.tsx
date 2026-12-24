@@ -40,7 +40,7 @@ const AboutPage = () => {
         <AmbientBackground variant="hero" />
         <div className="container relative z-10 px-6">
           <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="mx-auto max-w-3xl text-center"

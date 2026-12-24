@@ -27,10 +27,10 @@ interface CategorySpec {
 
 const CATEGORIES: CategorySpec[] = [
   { slug: "aiops",    short: "AIOps",     title: "AIOps & Observability",   icon: BarChart3,   accent: "text-executive-cyan",   hex: "hsl(199 89% 60%)" },
-  { slug: "itom",     short: "ITOM",      title: "IT Service & Ops Mgmt",   icon: Cpu,         accent: "text-executive-purple", hex: "hsl(262 83% 64%)" },
+  { slug: "itom",     short: "ITOM",      title: "IT Service & Ops Mgmt",   icon: Cpu,         accent: "text-executive-purple", hex: "hsl(262 83% 74%)" },
   { slug: "rpa",      short: "IA & PI",   title: "Automation & Process Intel.", icon: Bot,         accent: "text-executive-green",  hex: "hsl(152 76% 50%)" },
   { slug: "agentops", short: "AgentOps",  title: "Agentic Operations",      icon: Sparkles,    accent: "text-executive-amber",  hex: "hsl(38 95% 58%)" },
-  { slug: "secops",   short: "SecOps",    title: "Security Operations",     icon: ShieldCheck, accent: "text-executive-rose",   hex: "hsl(350 89% 62%)" },
+  { slug: "secops",   short: "SecOps",    title: "Security Operations",     icon: ShieldCheck, accent: "text-executive-rose",   hex: "hsl(350 89% 66%)" },
 ];
 
 // Static data is the fallback when no live `markets` prop is supplied — same
@@ -62,7 +62,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
       <div className="container relative z-10 px-6">
         {/* Eyebrow */}
         <motion.div
-          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="flex justify-center"
@@ -79,7 +79,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
 
         {/* Headline */}
         <motion.h1
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.05 }}
           className="mx-auto mt-6 max-w-4xl text-center font-display text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl"
@@ -93,7 +93,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
 
         {/* Subhead */}
         <motion.p
-          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.12 }}
           className="mx-auto mt-5 max-w-2xl text-center text-base leading-relaxed text-muted-foreground sm:text-lg"
@@ -105,7 +105,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
 
         {/* Primary actions */}
         <motion.div
-          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mt-8 flex flex-wrap items-center justify-center gap-3"
@@ -127,10 +127,10 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
 
         {/* Provenance */}
         <motion.div
-          initial={reduceMotion ? false : { opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.32 }}
-          className="mt-6 flex items-center justify-center gap-2 text-xs text-muted-foreground/70"
+          className="mt-6 flex items-center justify-center gap-2 text-xs text-muted-foreground"
         >
           <Brain className="h-3 w-3" />
           <span>
@@ -140,7 +140,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
 
         {/* Category cards with sparkline trajectories */}
         <motion.div
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5"
@@ -165,7 +165,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
                   <span className={cn("inline-flex h-9 w-9 items-center justify-center rounded-lg bg-card", cat.accent)}>
                     <cat.icon className="h-4 w-4" />
                   </span>
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                     {cat.short}
                   </span>
                 </div>

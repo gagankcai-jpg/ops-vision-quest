@@ -114,21 +114,19 @@ function SpotlightCard({
     >
       {/* rank chip */}
       <div
-        className="absolute -top-2.5 -left-2.5 flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold text-white shadow-md"
+        className="absolute -top-2.5 -left-2.5 flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold text-background shadow-md"
         style={{ backgroundColor: color }}
       >
         {rank}
       </div>
 
       {/* header */}
-      <div className="mt-1 flex items-start justify-between gap-2">
-        <div className="min-w-0">
-          <h4 className="text-base font-semibold leading-tight text-foreground">{vendor.name}</h4>
-          <p className="mt-0.5 line-clamp-2 text-xs leading-snug text-muted-foreground">{vendor.description}</p>
-        </div>
+      <div className="mt-1 flex flex-col items-start gap-1.5">
+        <h4 className="text-base font-semibold leading-tight text-foreground">{vendor.name}</h4>
+        <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">{vendor.description}</p>
         {vendor.highlight && (
           <span
-            className="shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-semibold"
+            className="rounded-full border px-2 py-0.5 text-[11px] font-semibold"
             style={{ color, borderColor: `${color}40`, backgroundColor: `${color}15` }}
           >
             {vendor.highlight}
@@ -136,41 +134,39 @@ function SpotlightCard({
         )}
       </div>
 
-      {/* metrics row */}
-      <div className="grid grid-cols-3 gap-1 border-t border-border/70 pt-3 text-center">
-        <div>
-          <div className="mb-0.5 text-[10px] uppercase tracking-wider text-muted-foreground">Mkt Cap</div>
-          <div className="truncate text-xs font-semibold text-foreground tabular-nums">{vendor.marketCap ?? vendor.metric ?? "—"}</div>
+      {/* metrics — one per line so long values ("$9.73B NGS ARR") are never cut off */}
+      <dl className="space-y-1 border-t border-border/70 pt-3 text-xs">
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="shrink-0 text-muted-foreground">Mkt cap</dt>
+          <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.marketCap ?? vendor.metric ?? "—"}</dd>
         </div>
-        <div>
-          <div className="mb-0.5 text-[10px] uppercase tracking-wider text-muted-foreground">Revenue</div>
-          <div className="truncate text-xs font-semibold text-foreground tabular-nums">{vendor.revenue ?? "—"}</div>
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="shrink-0 text-muted-foreground">Revenue</dt>
+          <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.revenue ?? "—"}</dd>
         </div>
-        <div>
-          <div className="mb-0.5 text-[10px] uppercase tracking-wider text-muted-foreground">Growth</div>
-          <div className="text-xs">
-            <GrowthPill value={vendor.growth} />
-          </div>
+        <div className="flex items-baseline justify-between gap-3">
+          <dt className="shrink-0 text-muted-foreground">Growth</dt>
+          <dd><GrowthPill value={vendor.growth} /></dd>
         </div>
-      </div>
+      </dl>
 
       {/* recent event strip */}
       {vendor.recentEvent && (
         <div className="flex items-center gap-1.5 border-t border-warning/20 pt-2">
           <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
-          <span className="line-clamp-2 text-[10px] font-medium leading-snug text-warning">{vendor.recentEvent}</span>
+          <span className="line-clamp-2 text-[11px] font-medium leading-snug text-warning">{vendor.recentEvent}</span>
         </div>
       )}
 
       {/* CTA */}
       {hasProfile ? (
         <div className="mt-auto flex items-center justify-end gap-1 pt-1 text-primary transition-colors group-hover:text-primary/80">
-          <span className="text-[10px] font-medium">View profile</span>
+          <span className="text-[11px] font-medium">View profile</span>
           <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
         </div>
       ) : (
-        <div className="mt-auto flex items-center justify-end gap-1 pt-1 text-muted-foreground/40">
-          <span className="text-[10px]">No profile</span>
+        <div className="mt-auto flex items-center justify-end gap-1 pt-1 text-muted-foreground">
+          <span className="text-[11px]">No profile</span>
         </div>
       )}
     </motion.div>
@@ -202,14 +198,14 @@ function VendorTable({
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-border bg-muted/30">
-              <th className="w-10 px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">#</th>
-              <th className="min-w-[170px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Company</th>
-              <th className="hidden w-[90px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground sm:table-cell">Type</th>
-              <th className="hidden w-[130px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Mkt Cap / Val</th>
-              <th className="hidden w-[120px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Revenue</th>
-              <th className="hidden w-[100px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground lg:table-cell">Growth</th>
-              <th className="hidden w-[150px] px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground xl:table-cell">Highlight</th>
-              <th className="px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Description</th>
+              <th className="w-10 px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">#</th>
+              <th className="min-w-[170px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Company</th>
+              <th className="hidden w-[90px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground sm:table-cell">Type</th>
+              <th className="hidden w-[130px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Mkt Cap / Val</th>
+              <th className="hidden w-[120px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Revenue</th>
+              <th className="hidden w-[100px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground lg:table-cell">Growth</th>
+              <th className="hidden w-[150px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground xl:table-cell">Highlight</th>
+              <th className="px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Description</th>
               <th className="w-10 px-4 py-3" aria-label="Profile" />
             </tr>
           </thead>
@@ -234,16 +230,16 @@ function VendorTable({
                     {v.recentEvent && (
                       <div className="mt-0.5 flex items-center gap-1">
                         <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
-                        <span className="text-[10px] font-medium leading-snug text-warning">{v.recentEvent}</span>
+                        <span className="text-[11px] font-medium leading-snug text-warning">{v.recentEvent}</span>
                       </div>
                     )}
                   </td>
                   <td className="hidden px-4 py-3 sm:table-cell">
-                    <span className={cn("rounded-full border px-2 py-0.5 text-[10px] font-medium", TYPE_BADGE[v.type] ?? TYPE_BADGE.niche)}>
+                    <span className={cn("rounded-full border px-2 py-0.5 text-[11px] font-medium", TYPE_BADGE[v.type] ?? TYPE_BADGE.niche)}>
                       {TYPE_LABEL[v.type] ?? v.type}
                     </span>
                     {v.segment && (
-                      <div className="mt-1 whitespace-nowrap text-[10px] text-muted-foreground">{v.segment}</div>
+                      <div className="mt-1 whitespace-nowrap text-[11px] text-muted-foreground">{v.segment}</div>
                     )}
                   </td>
                   <td className="hidden whitespace-nowrap px-4 py-3 text-xs text-muted-foreground tabular-nums md:table-cell">
@@ -258,7 +254,7 @@ function VendorTable({
                   <td className="hidden px-4 py-3 xl:table-cell">
                     {v.highlight ? (
                       <span
-                        className="whitespace-nowrap rounded-full border px-2 py-0.5 text-[10px] font-semibold"
+                        className="whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold"
                         style={{ color, borderColor: `${color}40`, backgroundColor: `${color}15` }}
                       >
                         {v.highlight}
@@ -278,7 +274,7 @@ function VendorTable({
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </Link>
                     ) : (
-                      <span className="inline-flex h-6 w-6 items-center justify-center text-muted-foreground/25" title="No profile available">
+                      <span className="inline-flex h-6 w-6 items-center justify-center text-muted-foreground" title="No profile available">
                         <span className="h-1.5 w-1.5 rounded-full bg-muted-foreground/20" />
                       </span>
                     )}
@@ -358,8 +354,6 @@ function SubNav({ items }: { items: SubNavItem[] }) {
 
 /* ─── Main component ─────────────────────────────────────────────────────── */
 const CategorySection = ({ data }: CategorySectionProps) => {
-  const reduceMotion = useReducedMotion();
-
   // Prefer new `vendors`/`startups` arrays; fall back to legacy topVendors/emergingVendors
   const vendors  = data.vendors  ?? data.topVendors     ?? [];
   const startups = data.startups ?? data.emergingVendors ?? [];
@@ -422,7 +416,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
             ].map((m, i) => (
               <motion.div
                 key={m.label}
-                initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.06 }}
               >
@@ -470,7 +464,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
                       )}
                       style={active ? { borderColor: data.color, backgroundColor: `${data.color}20` } : undefined}
                     >
-                      {seg} <span className="tabular-nums opacity-70">{count}</span>
+                      {seg} <span className="tabular-nums opacity-80">{count}</span>
                     </button>
                   );
                 })}
@@ -637,13 +631,13 @@ const CategorySection = ({ data }: CategorySectionProps) => {
         {(data.tamScope || (data.sources && data.sources.length > 0)) && (
           <div className="mt-20 border-t border-border/40 pt-6">
             <div className="mb-3 flex items-center gap-2">
-              <Info className="h-3.5 w-3.5 shrink-0 text-muted-foreground/50" />
-              <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground/60">
+              <Info className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
+              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Data sources &amp; market scope
               </span>
             </div>
             {data.tamScope && (
-              <p className="mb-3 max-w-4xl text-xs leading-relaxed text-muted-foreground/70">
+              <p className="mb-3 max-w-4xl text-xs leading-relaxed text-muted-foreground">
                 <span className="font-medium text-muted-foreground/80">Scope: </span>
                 {data.tamScope}
               </p>
@@ -653,7 +647,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
                 {(data.sources as string[]).map((s, i) => (
                   <span
                     key={i}
-                    className="rounded-md border border-border/40 bg-secondary/20 px-2.5 py-1 text-[10px] text-muted-foreground/60"
+                    className="rounded-md border border-border/40 bg-secondary/20 px-2.5 py-1 text-[11px] text-muted-foreground"
                   >
                     {s}
                   </span>

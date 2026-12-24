@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { PageMeta } from "@/components/seo/PageMeta";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { Radio, BarChart3, Cpu, Bot, Sparkles, ShieldCheck, TrendingUp, Search, X, User } from "lucide-react";
 import { PageShell } from "@/components/layout/PageShell";
 import { Surface } from "@/components/ui/surface";
@@ -10,7 +10,7 @@ import { useMarketData } from "@/hooks/useMarketData";
 import { TYPE_BADGE, TYPE_LABEL } from "@/lib/pricingHelpers";
 import { LAST_UPDATED } from "@/data/lastUpdated";
 import { cn } from "@/lib/utils";
-import { buildSignals, formatSignalGroup, type SignalEntry, type SignalType } from "@/lib/signals";
+import { buildSignals, formatSignalGroup, recentCutoff, type SignalEntry, type SignalType } from "@/lib/signals";
 
 const SIGNAL_TYPE_CONFIG: Record<SignalType, { label: string; className: string }> = {
   acquisition: { label: "M&A",         className: "bg-orange-500/15 text-orange-400 border-orange-500/30" },
@@ -44,14 +44,25 @@ const SignalsPage = () => {
   const [activeFilter, setActiveFilter]   = useState<string>("all");
   const [searchQuery, setSearchQuery]     = useState<string>("");
   const { data: liveData }                = useMarketData();
+  const [showOlder, setShowOlder]         = useState(false);
   const navigate                          = useNavigate();
 
   const allSignals = useMemo(() => buildSignals(Object.values(liveData)), [liveData]);
 
+  const cutoff = useMemo(() => recentCutoff(allSignals), [allSignals]);
+  // Search always covers the full history; browsing defaults to the last 12 months.
+  const includeOlder = showOlder || searchQuery.trim() !== "";
+  const pool = useMemo(
+    () => (includeOlder ? allSignals : allSignals.filter((s) => s.parsedDate >= cutoff)),
+    [allSignals, includeOlder, cutoff]
+  );
+  const recentCount = useMemo(() => allSignals.filter((s) => s.parsedDate >= cutoff).length, [allSignals, cutoff]);
+  const olderCount = allSignals.length - recentCount;
+
   const filtered = useMemo(() => {
     let results = activeFilter === "all"
-      ? allSignals
-      : allSignals.filter((s) => s.categoryId === activeFilter);
+      ? pool
+      : pool.filter((s) => s.categoryId === activeFilter);
 
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase();
@@ -60,7 +71,7 @@ const SignalsPage = () => {
       );
     }
     return results;
-  }, [activeFilter, searchQuery, allSignals]);
+  }, [activeFilter, searchQuery, pool]);
 
   // Group by month — "Undated" always last
   const grouped = useMemo(() => {
@@ -79,8 +90,6 @@ const SignalsPage = () => {
       });
   }, [filtered]);
 
-  const reduceMotion = useReducedMotion();
-
   return (
     <PageShell dataDate={LAST_UPDATED} footerLogoId="signals-footer">
       <PageMeta
@@ -92,12 +101,12 @@ const SignalsPage = () => {
         {/* ── Hero ───────────────────────────────────────────────────────── */}
         <section className="container px-6 pt-10 pb-8">
           <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
           >
             <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
-              Live signals
+              Refreshed weekly
             </p>
             <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
               <div>
@@ -109,7 +118,7 @@ const SignalsPage = () => {
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <Stat icon={<TrendingUp className="h-3.5 w-3.5" />} label="recent moves" value={allSignals.length} />
+                <Stat icon={<TrendingUp className="h-3.5 w-3.5" />} label="in the last 12 months" value={recentCount} />
                 <Stat icon={<Radio className="h-3.5 w-3.5" />} label="categories" value="5" />
               </div>
             </div>
@@ -123,11 +132,13 @@ const SignalsPage = () => {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search vendors or events…"
+                  aria-label="Search vendors or events"
                   className="w-full rounded-full border border-border bg-card py-1.5 pl-9 pr-8 text-xs text-foreground placeholder:text-muted-foreground transition-colors focus:border-primary/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 />
                 {searchQuery && (
                   <button
                     onClick={() => setSearchQuery("")}
+                    aria-label="Clear search"
                     className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground transition-colors hover:text-foreground"
                   >
                     <X className="h-3 w-3" />
@@ -138,12 +149,14 @@ const SignalsPage = () => {
               <div className="flex flex-wrap gap-2">
                 {FILTER_ITEMS.map((f) => {
                   const count = f.id === "all"
-                    ? allSignals.length
-                    : allSignals.filter((s) => s.categoryId === f.id).length;
+                    ? pool.length
+                    : pool.filter((s) => s.categoryId === f.id).length;
                   const active = activeFilter === f.id;
                   return (
                     <button
                       key={f.id}
+                      type="button"
+                      aria-pressed={active}
                       onClick={() => setActiveFilter(f.id)}
                       className={cn(
                         "rounded-full border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
@@ -153,7 +166,7 @@ const SignalsPage = () => {
                       )}
                     >
                       {f.label}
-                      <span className="ml-1.5 tabular-nums opacity-60">{count}</span>
+                      <span className="ml-1.5 tabular-nums opacity-80">{count}</span>
                     </button>
                   );
                 })}
@@ -184,7 +197,7 @@ const SignalsPage = () => {
                 {grouped.map(({ label, items }, gi) => (
                   <motion.div
                     key={label}
-                    initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+                    initial={false}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.4, delay: gi * 0.04 }}
                     className="relative pl-8"
@@ -202,7 +215,7 @@ const SignalsPage = () => {
                       <h2 className="font-display text-base font-semibold tracking-tight text-foreground">
                         {label}
                       </h2>
-                      <span className="rounded-full border border-border bg-muted/30 px-2 py-0.5 text-[10px] font-medium tabular-nums text-muted-foreground">
+                      <span className="rounded-full border border-border bg-muted/30 px-2 py-0.5 text-[11px] font-medium tabular-nums text-muted-foreground">
                         {items.length} event{items.length !== 1 ? "s" : ""}
                       </span>
                     </div>
@@ -242,14 +255,14 @@ const SignalsPage = () => {
                                 >
                                   {s.vendorName}
                                 </Link>
-                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[9px] font-semibold", sig.className)}>
+                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[11px] font-semibold", sig.className)}>
                                   {sig.label}
                                 </span>
-                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[9px] font-semibold", TYPE_BADGE[s.type] ?? "")}>
+                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[11px] font-semibold", TYPE_BADGE[s.type] ?? "")}>
                                   {TYPE_LABEL[s.type] ?? s.type}
                                 </span>
                                 <span
-                                  className="rounded-full border px-1.5 py-0.5 text-[9px] font-semibold"
+                                  className="rounded-full border px-1.5 py-0.5 text-[11px] font-semibold"
                                   style={{
                                     color: s.categoryColor,
                                     borderColor: `${s.categoryColor}40`,
@@ -263,7 +276,7 @@ const SignalsPage = () => {
                             </div>
 
                             {s.hasProfile && (
-                              <div className="mt-0.5 flex shrink-0 items-center gap-1 text-[10px] font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">
+                              <div className="mt-0.5 flex shrink-0 items-center gap-1 text-[11px] font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">
                                 <User className="h-3 w-3" />
                                 Profile
                               </div>
@@ -276,6 +289,16 @@ const SignalsPage = () => {
                 ))}
               </div>
             </div>
+          )}
+          {olderCount > 0 && !searchQuery.trim() && (
+            <button
+              type="button"
+              aria-expanded={showOlder}
+              onClick={() => setShowOlder((v) => !v)}
+              className="mx-auto mt-12 flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              {showOlder ? "Hide signals older than 12 months" : `Show ${olderCount} older signals`}
+            </button>
           )}
         </section>
       </div>

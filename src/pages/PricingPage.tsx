@@ -17,6 +17,7 @@ import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { Surface } from "@/components/ui/surface";
 import { cn } from "@/lib/utils";
+import { TYPE_LABEL } from "@/lib/pricingHelpers";
 import {
   DollarSign,
   TrendingUp,
@@ -37,6 +38,14 @@ import {
 } from "lucide-react";
 
 /* ── Constants ───────────────────────────────────────────────────────────── */
+
+const TAB_LABELS: Record<string, string> = {
+  aiops: "AIOps",
+  itom: "ITOM",
+  rpa: "Automation & PI",
+  agentops: "AgentOps",
+  secops: "SecOps",
+};
 
 const SLUG_ORDER = ["aiops", "itom", "rpa", "agentops", "secops"];
 
@@ -115,11 +124,11 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
   const navigate = useNavigate();
   const vendorSlug = toVendorSlug(vendorName);
 
-  const isLeader = vendorType === "leader" || vendorType === "challenger" || vendorType === "niche";
+  const isEstablished = vendorType === "leader" || vendorType === "challenger" || vendorType === "niche";
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 16 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.35, delay: index * 0.05 }}
@@ -135,14 +144,14 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
           {/* Row 1: type + TCO badge */}
           <div className="flex items-center justify-between gap-2">
             <span className={cn(
-              "rounded-full border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider",
-              isLeader
+              "rounded-full border px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider",
+              isEstablished
                 ? "border-primary/30 bg-primary/10 text-primary"
                 : "border-warning/30 bg-warning/10 text-warning"
             )}>
-              {isLeader ? "Leader" : "To Watch"}
+              {TYPE_LABEL[vendorType] ?? vendorType}
             </span>
-            <span className={cn("rounded-full border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider", TCO_COLORS[pricing.tcoBadge])}>
+            <span className={cn("rounded-full border px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider", TCO_COLORS[pricing.tcoBadge])}>
               {TCO_LABELS[pricing.tcoBadge]}
             </span>
           </div>
@@ -153,10 +162,10 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
               {vendorName}
             </h3>
             <div className="flex items-center gap-2 flex-wrap">
-              <span className={`text-[10px] font-medium px-2 py-0.5 rounded-full border ${MODEL_COLORS[pricing.pricingModel]}`}>
+              <span className={`text-[11px] font-medium px-2 py-0.5 rounded-full border ${MODEL_COLORS[pricing.pricingModel]}`}>
                 {MODEL_LABELS[pricing.pricingModel]}
               </span>
-              <span className={`text-[10px] font-medium ${TRANSPARENCY_COLORS[pricing.transparency]}`}>
+              <span className={`text-[11px] font-medium ${TRANSPARENCY_COLORS[pricing.transparency]}`}>
                 {TRANSPARENCY_LABELS[pricing.transparency]}
               </span>
             </div>
@@ -169,7 +178,7 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
                 <div className="flex items-start gap-1.5">
                   <DollarSign className="w-3 h-3 text-muted-foreground mt-0.5 shrink-0" />
                   <div>
-                    <span className="text-[10px] text-muted-foreground uppercase tracking-wider">Starting</span>
+                    <span className="text-[11px] text-muted-foreground uppercase tracking-wider">Starting</span>
                     <p className="text-xs text-foreground leading-snug">{pricing.startingPrice}</p>
                   </div>
                 </div>
@@ -178,7 +187,7 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
                 <div className="flex items-start gap-1.5">
                   <TrendingUp className="w-3 h-3 text-muted-foreground mt-0.5 shrink-0" />
                   <div>
-                    <span className="text-[10px] text-muted-foreground uppercase tracking-wider">Typical ACV</span>
+                    <span className="text-[11px] text-muted-foreground uppercase tracking-wider">Typical ACV</span>
                     <p className="text-xs text-foreground leading-snug">{pricing.typicalACV}</p>
                   </div>
                 </div>
@@ -191,31 +200,31 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
             <div className="flex items-center gap-1.5 flex-wrap">
               <Building2 className="w-3 h-3 text-muted-foreground shrink-0" />
               {pricing.marketSegment.map((seg) => (
-                <span key={seg} className="text-[10px] bg-secondary/60 text-muted-foreground px-1.5 py-0.5 rounded">
+                <span key={seg} className="text-[11px] bg-secondary/60 text-muted-foreground px-1.5 py-0.5 rounded">
                   {SEGMENT_LABELS[seg]}
                 </span>
               ))}
             </div>
             <div className="flex items-center gap-1.5 flex-wrap">
               {pricing.deploymentModel.includes("saas") && (
-                <span className="flex items-center gap-1 text-[10px] text-muted-foreground">
+                <span className="flex items-center gap-1 text-[11px] text-muted-foreground">
                   <Cloud className="w-3 h-3" /> SaaS
                 </span>
               )}
               {pricing.deploymentModel.includes("on-prem") && (
-                <span className="flex items-center gap-1 text-[10px] text-muted-foreground">
+                <span className="flex items-center gap-1 text-[11px] text-muted-foreground">
                   <Server className="w-3 h-3" /> On-Prem
                 </span>
               )}
               {pricing.deploymentModel.includes("hybrid") && (
-                <span className="flex items-center gap-1 text-[10px] text-muted-foreground">
+                <span className="flex items-center gap-1 text-[11px] text-muted-foreground">
                   <Layers className="w-3 h-3" /> Hybrid
                 </span>
               )}
-              <span className="ml-auto flex items-center gap-1 text-[10px]">
+              <span className="ml-auto flex items-center gap-1 text-[11px]">
                 {pricing.freeTrialOrTier
                   ? <><CheckCircle2 className="h-3 w-3 text-success" /><span className="text-success">Free Trial</span></>
-                  : <><XCircle className="h-3 w-3 text-muted-foreground/50" /><span className="text-muted-foreground/50">No Trial</span></>
+                  : <><XCircle className="h-3 w-3 text-muted-foreground" /><span className="text-muted-foreground">No Trial</span></>
                 }
               </span>
             </div>
@@ -223,7 +232,7 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
 
           {/* Row 5: key pricing drivers */}
           <div className="border-t border-border/50 pt-2.5 flex-1">
-            <p className="text-[10px] text-muted-foreground uppercase tracking-wider mb-1.5">Key cost drivers</p>
+            <p className="text-[11px] text-muted-foreground uppercase tracking-wider mb-1.5">Key cost drivers</p>
             <ul className="flex flex-col gap-1">
               {pricing.keyPricingDrivers.map((driver, i) => (
                 <li key={i} className="flex items-start gap-1.5 text-xs text-muted-foreground leading-snug">
@@ -240,7 +249,7 @@ function PricingCard({ vendorName, vendorType, pricing, categoryId, index }: Pri
               {pricing.bottomLine}
             </p>
             <div className="flex items-center justify-end gap-1 text-primary transition-colors group-hover:text-primary/80">
-              <span className="text-[10px] font-medium">View profile</span>
+              <span className="text-[11px] font-medium">View profile</span>
               <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
             </div>
           </div>
@@ -300,6 +309,8 @@ function FilterChip({
 }) {
   return (
     <button
+      type="button"
+      aria-pressed={active}
       onClick={onClick}
       className={`text-[11px] font-medium px-2.5 py-1 rounded-full border transition-all duration-150 ${
         active
@@ -312,27 +323,73 @@ function FilterChip({
   );
 }
 
+/* ── PricingGroup ────────────────────────────────────────────────────────── */
+
+const PRICED_VENDOR_COUNT = Object.keys(pricingData).length;
+const INITIAL_CARDS = 10;
+
+function PricingGroup({ title, rows, categoryId, emptyText }: {
+  title: string;
+  rows: { vendor: { name: string; type: string }; pricing: PricingInfo }[];
+  categoryId: string;
+  emptyText: string;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const visible = expanded ? rows : rows.slice(0, INITIAL_CARDS);
+  return (
+    <div className="mb-10">
+      <div className="mb-4 flex items-center gap-2">
+        <h2 className="text-sm font-semibold uppercase tracking-wider text-foreground">{title}</h2>
+        <span className="text-xs tabular-nums text-muted-foreground">
+          {visible.length < rows.length ? `${visible.length} of ${rows.length}` : rows.length}
+        </span>
+      </div>
+      {rows.length === 0 ? (
+        <p className="py-6 text-center text-sm text-muted-foreground">{emptyText}</p>
+      ) : (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
+          {visible.map(({ vendor, pricing }, i) => (
+            <PricingCard
+              key={vendor.name}
+              vendorName={vendor.name}
+              vendorType={vendor.type}
+              pricing={pricing}
+              categoryId={categoryId}
+              index={i % INITIAL_CARDS}
+            />
+          ))}
+        </div>
+      )}
+      {rows.length > INITIAL_CARDS && (
+        <button
+          type="button"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((v) => !v)}
+          className="mx-auto mt-5 flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          {expanded ? "Show fewer" : `Show all ${rows.length} ${title.toLowerCase()}`}
+        </button>
+      )}
+    </div>
+  );
+}
+
 /* ── PricingPage ─────────────────────────────────────────────────────────── */
 
 const PricingPage = () => {
   const [activeTab, setActiveTab] = useState(SLUG_ORDER[0]);
   const [filters, setFilters] = useState<FilterState>(emptyFilters());
 
-  // Build per-category vendor+pricing pairs (leaders and to-watch) upfront
+  // Every vendor we hold pricing for, in catalogue rank order.
   const categoryData = useMemo(() => {
     return SLUG_ORDER.map((slug) => {
       const cat = allCategories.find((c) => c.id === slug)!;
-      const leaders = cat.vendors.slice(0, 5).flatMap((v) => {
-        const key = `${slug}/${toVendorSlug(v.name)}`;
-        const p = pricingData[key];
-        return p ? [{ vendor: v, pricing: p }] : [];
-      });
-      const toWatch = cat.startups.slice(0, 5).flatMap((v) => {
-        const key = `${slug}/${toVendorSlug(v.name)}`;
-        const p = pricingData[key];
-        return p ? [{ vendor: v, pricing: p }] : [];
-      });
-      return { cat, leaders, toWatch };
+      const withPricing = (list: readonly { name: string; type: string }[]) =>
+        list.flatMap((v) => {
+          const p = pricingData[`${slug}/${toVendorSlug(v.name)}`];
+          return p ? [{ vendor: v, pricing: p }] : [];
+        });
+      return { cat, established: withPricing(cat.vendors), startups: withPricing(cat.startups) };
     });
   }, []);
 
@@ -342,16 +399,16 @@ const PricingPage = () => {
     if (!found) return null;
     return {
       ...found,
-      leaders: found.leaders.filter(({ pricing }) => vendorPassesFilter(pricing, filters)),
-      toWatch: found.toWatch.filter(({ pricing }) => vendorPassesFilter(pricing, filters)),
+      established: found.established.filter(({ pricing }) => vendorPassesFilter(pricing, filters)),
+      startups: found.startups.filter(({ pricing }) => vendorPassesFilter(pricing, filters)),
     };
   }, [categoryData, activeTab, filters]);
 
   // Count vendors per tab (for badge)
   const tabCounts = useMemo(() => {
     const counts: Record<string, number> = {};
-    for (const { cat, leaders, toWatch } of categoryData) {
-      const filtered = [...leaders, ...toWatch].filter(({ pricing }) =>
+    for (const { cat, established, startups } of categoryData) {
+      const filtered = [...established, ...startups].filter(({ pricing }) =>
         vendorPassesFilter(pricing, filters)
       );
       counts[cat.id] = filtered.length;
@@ -365,14 +422,14 @@ const PricingPage = () => {
     <PageShell dataDate={LAST_UPDATED} footerLogoId="pricing-footer">
       <PageMeta
         title="Vendor Pricing & TCO Comparison"
-        description="Compare pricing models and total cost of ownership across 200+ AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence."
+        description="Compare pricing models and total cost of ownership for nearly 200 AIOps, ITOM, RPA, AgentOps, and SecOps vendors. Free analyst-grade pricing intelligence."
         canonical="https://aienterpriseit.com/market-intelligence/pricing"
       />
       <div className="pt-4">
         {/* ── Hero ───────────────────────────────────────────────────────── */}
         <section className="container px-6 pt-10 pb-6">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
           >
@@ -382,12 +439,12 @@ const PricingPage = () => {
                 Pricing Intelligence
               </Badge>
             </div>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-3">
+            <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-4xl mb-3">
               Pricing & TCO Intelligence
             </h1>
             <p className="text-muted-foreground max-w-2xl leading-relaxed mb-4">
-              Understand how 200+ leading vendors charge — pricing models, TCO signals, and market
-              segment fit across AIOps, ITOM, RPA, AgentOps, and SecOps.
+              Understand how {PRICED_VENDOR_COUNT} vendors charge — pricing models, TCO signals, and market
+              segment fit across AIOps, ITOM, Automation & Process Intelligence, AgentOps, and SecOps.
             </p>
             {/* Disclaimer */}
             <div className="flex items-start gap-2 bg-amber-500/8 border border-amber-500/20 rounded-lg px-4 py-3 max-w-2xl">
@@ -402,11 +459,11 @@ const PricingPage = () => {
         </section>
 
         {/* ── Sticky Filter Bar ──────────────────────────────────────────── */}
-        <div className="sticky top-[64px] z-40 bg-background/95 backdrop-blur-md border-b border-border">
+        <div className="z-40 border-b border-border bg-background/95 backdrop-blur-md md:sticky md:top-16">
           <div className="container px-6 py-3 flex flex-wrap items-center gap-3">
             {/* Pricing Model filters */}
             <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="text-[10px] text-muted-foreground uppercase tracking-wider mr-0.5">Model</span>
+              <span className="text-[11px] text-muted-foreground uppercase tracking-wider mr-0.5">Model</span>
               {(Object.entries(MODEL_LABELS) as [PricingModel, string][]).map(([model, label]) => (
                 <FilterChip
                   key={model}
@@ -422,7 +479,7 @@ const PricingPage = () => {
 
             {/* TCO filters */}
             <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="text-[10px] text-muted-foreground uppercase tracking-wider mr-0.5">TCO</span>
+              <span className="text-[11px] text-muted-foreground uppercase tracking-wider mr-0.5">TCO</span>
               {(["low", "medium", "high", "very-high"] as TCOBadge[]).map((tco) => (
                 <FilterChip
                   key={tco}
@@ -438,7 +495,7 @@ const PricingPage = () => {
 
             {/* Segment filters */}
             <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="text-[10px] text-muted-foreground uppercase tracking-wider mr-0.5">Segment</span>
+              <span className="text-[11px] text-muted-foreground uppercase tracking-wider mr-0.5">Segment</span>
               {(["smb", "mid-market", "enterprise", "fortune500"] as MarketSegment[]).map((seg) => (
                 <FilterChip
                   key={seg}
@@ -479,9 +536,9 @@ const PricingPage = () => {
                   className="flex items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-2 text-xs font-medium text-muted-foreground transition-colors data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md"
                 >
                   {categoryIcons[cat.id]}
-                  <span>{cat.id === "agentops" ? "AgentOps" : cat.id === "aiops" ? "AIOps" : cat.id === "secops" ? "SecOps" : cat.id.toUpperCase()}</span>
+                  <span>{TAB_LABELS[cat.id]}</span>
                   {active && (
-                    <span className="ml-0.5 rounded-full bg-primary-foreground/20 px-1.5 py-0 text-[10px] tabular-nums">
+                    <span className="ml-0.5 rounded-full bg-primary-foreground/20 px-1.5 py-0 text-[11px] tabular-nums">
                       {tabCounts[cat.id]}
                     </span>
                   )}
@@ -493,63 +550,20 @@ const PricingPage = () => {
               <TabsContent key={cat.id} value={cat.id} className="mt-6">
                 {activeCatData && (
                   <>
-                    {/* Leaders section */}
-                    <div className="mb-8">
-                      <div className="flex items-center gap-2 mb-4">
-                        <h2 className="text-sm font-semibold text-foreground uppercase tracking-wider">Leaders</h2>
-                        <span className="text-[10px] text-muted-foreground">
-                          {activeCatData.leaders.length} of 5
-                          {active && activeCatData.leaders.length < 5 && " matched filters"}
-                        </span>
-                      </div>
-                      {activeCatData.leaders.length === 0 ? (
-                        <p className="text-sm text-muted-foreground py-6 text-center">
-                          No leaders match your current filters.
-                        </p>
-                      ) : (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-4">
-                          {activeCatData.leaders.map(({ vendor, pricing }, i) => (
-                            <PricingCard
-                              key={vendor.name}
-                              vendorName={vendor.name}
-                              vendorType={vendor.type}
-                              pricing={pricing}
-                              categoryId={cat.id}
-                              index={i}
-                            />
-                          ))}
-                        </div>
-                      )}
-                    </div>
-
-                    {/* To Watch section */}
-                    <div>
-                      <div className="flex items-center gap-2 mb-4">
-                        <h2 className="text-sm font-semibold text-foreground uppercase tracking-wider">To Watch</h2>
-                        <span className="text-[10px] text-muted-foreground">
-                          {activeCatData.toWatch.length} of 5
-                          {active && activeCatData.toWatch.length < 5 && " matched filters"}
-                        </span>
-                      </div>
-                      {activeCatData.toWatch.length === 0 ? (
-                        <p className="text-sm text-muted-foreground py-6 text-center">
-                          No startups match your current filters.
-                        </p>
-                      ) : (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-4">
-                          {activeCatData.toWatch.map(({ vendor, pricing }, i) => (
-                            <PricingCard
-                              key={vendor.name}
-                              vendorName={vendor.name}
-                              vendorType={vendor.type}
-                              pricing={pricing}
-                              categoryId={cat.id}
-                              index={i}
-                            />
-                          ))}
-                        </div>
-                      )}
-                    </div>
+                    <PricingGroup
+                      key={`${cat.id}-established`}
+                      title="Established vendors"
+                      rows={activeCatData.established}
+                      categoryId={cat.id}
+                      emptyText={active ? "No established vendors match your current filters." : "No pricing collected yet."}
+                    />
+                    <PricingGroup
+                      key={`${cat.id}-startups`}
+                      title="Startups"
+                      rows={activeCatData.startups}
+                      categoryId={cat.id}
+                      emptyText={active ? "No startups match your current filters." : "No pricing collected yet."}
+                    />
                   </>
                 )}
               </TabsContent>

@@ -61,7 +61,7 @@ const MarketChart = ({ data, title, color, gradientId }: MarketChartProps) => {
       <Surface variant="default" padding="lg">
         <div className="mb-4 flex items-baseline justify-between gap-3">
           <h3 className="font-display text-base font-semibold text-foreground sm:text-lg">{title}</h3>
-          <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+          <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
             $B / year
           </span>
         </div>
@@ -124,10 +124,10 @@ interface ComparisonChartProps {
 
 const COMPARISON_BARS = [
   { key: "aiops",    label: "AIOps",       fill: "hsl(199 89% 60%)" },
-  { key: "itom",     label: "ITOM",        fill: "hsl(262 83% 64%)" },
+  { key: "itom",     label: "ITOM",        fill: "hsl(262 83% 74%)" },
   { key: "rpa",      label: "IA & PI",     fill: "hsl(152 76% 50%)" },
   { key: "agentops", label: "Agentic Ops", fill: "hsl(38 95% 58%)"  },
-  { key: "secops",   label: "SecOps",      fill: "hsl(350 89% 62%)" },
+  { key: "secops",   label: "SecOps",      fill: "hsl(350 89% 66%)" },
 ] as const;
 
 export const ComparisonChart = ({ data }: ComparisonChartProps) => {
@@ -144,7 +144,7 @@ export const ComparisonChart = ({ data }: ComparisonChartProps) => {
           <h3 className="font-display text-base font-semibold text-foreground sm:text-lg">
             5-Market TAM Comparison
           </h3>
-          <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+          <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
             $B / year
           </span>
         </div>

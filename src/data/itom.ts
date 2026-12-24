@@ -19,7 +19,7 @@ export const itomData = {
   title: "IT Service, Operations & Asset Management",
   subtitle: "ITSM · ITAM · Cloud FinOps · IT Automation Platforms",
   icon: Cpu,
-  color: "hsl(262 83% 58%)",
+  color: "hsl(262 83% 74%)",
   colorClass: "text-accent",
   tam2025: "$52.0B",
   tam2030: "$94B",
