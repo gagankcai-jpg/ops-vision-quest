@@ -1844,6 +1844,108 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "Transparent tiered pricing makes budgeting easy — strong entry point for SMB IT teams automating common requests.",
   },
 
+  "agentops/norm-ai": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Regulations and policies in scope",
+      "Teams and document volumes covered",
+    ],
+    bottomLine: "Sold to large regulated firms; no public pricing.",
+  },
+
+  "agentops/ema": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Number of AI employees and use cases",
+      "Integrations with business systems",
+    ],
+    bottomLine: "Demo first, then a custom quote.",
+  },
+
+  "agentops/sycamore": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Early access: scope agreed with the vendor",
+      "Agents built and governed on the platform",
+    ],
+    bottomLine: "Still on a waitlist, so expect terms to be set case by case.",
+  },
+
+  "agentops/dust-tt": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "Free; Pro €24/seat/month (yearly)",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Seat type: Pro €24 or Max €120 per month",
+      "AI credits per seat: 8,000 or 40,000 a month",
+      "Programmatic use billed at $0.01 per credit",
+    ],
+    bottomLine: "Clear seat prices, but heavy users need the Max tier.",
+  },
+
+  "agentops/airia": {
+    pricingModel: "consumption",
+    transparency: "limited-public",
+    startingPrice: "Free; Individual $50/month; Team $250",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Agent executions per month (10,000 on Team)",
+      "Enterprise governance and deployment options are quoted",
+    ],
+    bottomLine: "Billed on agent runs, not seats; Enterprise is custom.",
+  },
+
+  "agentops/resolve-systems": {
+    pricingModel: "platform-license",
+    transparency: "limited-public",
+    startingPrice: "Flat subscription by quote",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Size of the IT estate covered",
+      "Workflows deployed in the first phase",
+    ],
+    bottomLine: "One flat fee with no token or credit charges, quoted per customer.",
+  },
+
+  "agentops/hebbia": {
+    pricingModel: "per-seat",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number of analyst seats",
+      "Premium data connections",
+    ],
+    bottomLine: "Priced for investment, legal and consulting firms; demo only.",
+  },
+
   // ── SecOps Established ───────────────────────────────────────────────────
 
   "secops/sentinelone": {
