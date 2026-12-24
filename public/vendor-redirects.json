@@ -12,5 +12,14 @@
   "vendor/itom/ibm-smartcloud-control-desk": "vendor/itom/ibm-maximo-it",
   "vendor/itom/cherwell": "vendor/itom/ivanti",
   "vendor/itom/assetsonar": "vendor/itom/ezo",
-  "vendor/itom/ezofficeinventory": "vendor/itom/ezo"
+  "vendor/itom/ezofficeinventory": "vendor/itom/ezo",
+  "vendor/agentops/superagi": "market/agentops",
+  "vendor/agentops/adept-ai": "market/agentops",
+  "vendor/agentops/codelogic-ai": "market/agentops",
+  "vendor/agentops/ariglad": "vendor/itom/zendesk",
+  "vendor/agentops/twig": "market/agentops",
+  "vendor/agentops/tektonic-ai": "market/agentops",
+  "vendor/secops/armorblox": "market/secops",
+  "vendor/secops/revelstoke": "vendor/secops/arctic-wolf",
+  "vendor/secops/oort": "market/secops"
 }

@@ -349,58 +349,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Proactive issue detection and employee notification before IT tickets are filed"
     ]
   },
-  "agentops/superagi": {
-    "competitiveEdge": "Open-source autonomous AI agent framework designed for IT operations, enabling enterprises to build custom agentic automation without proprietary vendor lock-in.",
-    "swot": {
-      "strengths": [
-        "Open-source model avoids vendor lock-in and enables community-driven tool development",
-        "Flexible framework supports custom IT automation use cases versus purpose-built products",
-        "Zero licensing cost appeals to cost-conscious IT organizations"
-      ],
-      "weaknesses": [
-        "Immature framework requires significant engineering effort to operationalize",
-        "Community-driven development offers no guaranteed support or SLA commitments",
-        "Enterprise security, governance, and compliance features are minimal or missing"
-      ],
-      "opportunities": [
-        "Rapid adoption among DevOps and platform engineering teams valuing open-source culture",
-        "SaaS commercial offering built atop SuperAGI framework (similar to Langchain → LangSmith)",
-        "Integration with enterprise IT tooling as reference implementations within the framework"
-      ],
-      "threats": [
-        "Established frameworks (LangChain, Temporal) already dominating AI agent and workflow space",
-        "Commercial AI agent platforms offering support and compliance that open-source cannot",
-        "Enterprise IT aversion to relying on community-maintained automation in production"
-      ]
-    },
-    "userLikes": [
-      "No vendor lock-in allows IT teams to modify and extend without proprietary constraints",
-      "Active open-source community provides ideas and tool integrations",
-      "Zero licensing cost appeals to cost-conscious organizations and startups"
-    ],
-    "userComplaints": [
-      "Steep learning curve and significant engineering effort required to deploy in production",
-      "Limited enterprise support, SLAs, and security features for regulated operations",
-      "Community documentation and stability lag behind commercial platforms"
-    ],
-    "customerProfile": {
-      "segments": [
-        "Tech-forward startups and organizations with strong internal engineering teams",
-        "DevOps and SRE organizations comfortable maintaining open-source infrastructure"
-      ],
-      "typicalBuyer": "VP Engineering or Staff Engineer specializing in DevOps/Platform tooling",
-      "topUseCases": [
-        "Custom agentic automation for internal IT operations and workflow orchestration",
-        "Research and prototyping of autonomous AI agents for specific IT domains",
-        "Foundation for building proprietary AI agent products on top of the framework"
-      ]
-    },
-    "futureAreas": [
-      "Enterprise-ready SaaS offering providing managed hosting and compliance certifications",
-      "Reference implementations and pre-built agents for common IT scenarios",
-      "Integration ecosystem enabling seamless connection to enterprise IT tools and APIs"
-    ]
-  },
   "agentops/autogpt": {
     "competitiveEdge": "Open-source autonomy without vendor lock-in — enterprises can audit and fork the agent framework.",
     "swot": {
@@ -656,57 +604,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Multimodal agent combining browser automation with APIs and integrations for hybrid workflows",
       "Event-driven browser agents that automatically trigger based on IT ticket creation or incident alerts",
       "Robustness improvements (visual element recognition, UI change detection) for enterprise reliability"
-    ]
-  },
-  "agentops/adept-ai": {
-    "competitiveEdge": "GUI-based agent that automates enterprise software workflows through visual interaction, differentiating from API-first RPA platforms.",
-    "swot": {
-      "strengths": [
-        "Backed by Salesforce ecosystem and enterprise distribution channels.",
-        "GUI automation captures workflows difficult to automate via APIs.",
-        "Visual agent training method familiar to business users versus coding."
-      ],
-      "weaknesses": [
-        "Nascent Salesforce integration may limit non-Salesforce software compatibility.",
-        "GUI-based approach slower than direct API automation for simple tasks.",
-        "Dependency on parent company roadmap versus independent R&D velocity."
-      ],
-      "opportunities": [
-        "Expand beyond Salesforce to other enterprise SaaS platforms (ServiceNow, Workday).",
-        "Position as bridge between RPA teams and modern agentic AI workflows.",
-        "Enterprise knowledge work automation as AI agent market matures."
-      ],
-      "threats": [
-        "OpenAI's GPT-based agents and native browser automation plugins commoditizing GUI agents.",
-        "Salesforce's own Copilot and Einstein Agent reducing standalone agent demand."
-      ]
-    },
-    "userLikes": [
-      "Visual workflow builder reduces technical barrier for citizen developers.",
-      "Enterprise credibility and support infrastructure from Salesforce.",
-      "Handles complex UI workflows other automation tools cannot capture."
-    ],
-    "userComplaints": [
-      "Limited integration breadth outside Salesforce ecosystem initially.",
-      "Slower execution compared to native API-based automation.",
-      "Requires visual training data that scales poorly across app variations."
-    ],
-    "customerProfile": {
-      "segments": [
-        "Salesforce-heavy enterprises automating internal workflows",
-        "Digital transformation teams building citizen-developer automation"
-      ],
-      "typicalBuyer": "Enterprise process automation lead or Salesforce operations manager",
-      "topUseCases": [
-        "Automating multi-step Salesforce record creation and updates",
-        "Legacy system data migration and reconciliation",
-        "Complex UI workflows lacking native API access"
-      ]
-    },
-    "futureAreas": [
-      "Cross-platform GUI agent orchestration beyond Salesforce.",
-      "Integration with Salesforce's agentic AI strategy for unified copilot.",
-      "Horizontal expansion into multi-cloud workflow automation."
     ]
   },
   "agentops/openadapt-ai": {
@@ -966,56 +863,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Predictive analytics and proactive issue resolution based on conversation patterns"
     ]
   },
-  "agentops/twig": {
-    "competitiveEdge": "AI agent specializes in technical reasoning over documentation, runbooks, and ticket history—resolving complex queries without hand-offs to human experts.",
-    "swot": {
-      "strengths": [
-        "Focused positioning (technical support + IT knowledge) enables deep specialization",
-        "Knowledge-reasoning approach differentiates from generic chatbots lacking domain context",
-        "Strong growth (+a significant share YoY) indicates market demand for specialized technical agents"
-      ],
-      "weaknesses": [
-        "Early-stage revenue limits customer base and market visibility",
-        "Single-use-case focus (technical support) constrains addressable market vs. multi-domain platforms",
-        "Dependency on quality and recency of ingested documentation and runbooks"
-      ],
-      "opportunities": [
-        "Expansion into internal IT operations (incident resolution, runbook automation)",
-        "Integration with enterprise knowledge management and documentation platforms",
-        "Licensing to SaaS vendors and managed service providers for product support automation"
-      ],
-      "threats": [
-        "Incumbent support platforms (Zendesk, Intercom) and ITSM vendors adding AI reasoning capabilities",
-        "Large language models commoditizing technical knowledge retrieval and reasoning"
-      ]
-    },
-    "userLikes": [
-      "Specialized agent reasoning reduces escalations and improves first-contact resolution",
-      "Quick time-to-value via documentation ingestion; no custom training required",
-      "Natural language interface reduces customer support training and friction"
-    ],
-    "userComplaints": [
-      "Performance depends on quality and completeness of ingested documentation",
-      "Limited ability to integrate with ticketing systems for contextual history and escalation",
-      "Inconsistent reasoning on edge cases requiring multi-source documentation cross-reference"
-    ],
-    "customerProfile": {
-      "segments": [
-        "SaaS and software vendors with high-volume technical support operations",
-        "IT service providers and managed service providers (MSPs)"
-      ],
-      "typicalBuyer": "VP of Technical Support or IT Service Delivery Manager",
-      "topUseCases": [
-        "AI agent for product technical support, troubleshooting, and FAQ deflection",
-        "Internal IT knowledge agent for resolving common IT operational questions",
-        "Integration with helpdesk to automate complex query resolution and reduce escalation"
-      ]
-    },
-    "futureAreas": [
-      "Autonomous incident response and runbook execution integrated with ticketing systems",
-      "Multi-source reasoning combining documentation, ticket history, and system telemetry"
-    ]
-  },
   "agentops/sycamore": {
     "competitiveEdge": "Root-cause analysis via AI-driven operational data synthesis, reducing MTTR for complex incident investigation.",
     "swot": {
@@ -1065,57 +912,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Predictive incident prevention by detecting anomalies before they become incidents.",
       "Runbook automation—recommending or auto-executing remediation based on RCA output.",
       "Multi-tenant analytics across customer infrastructure for industry benchmarking."
-    ]
-  },
-  "agentops/codelogic-ai": {
-    "competitiveEdge": "Automated dependency mapping and change-impact analysis, reducing blast-radius risk in deployments and infrastructure changes.",
-    "swot": {
-      "strengths": [
-        "Solves critical challenge—change impact assessment is manual, error-prone, and slows deployments.",
-        "AI-driven dependency discovery scales to complex applications traditional tools miss.",
-        "Early-stage focus on accuracy and completeness vs. marketing claims."
-      ],
-      "weaknesses": [
-        "Success depends on deep code/infrastructure analysis—implementation complexity and time-to-value.",
-        "Limited integration history with CI/CD and change management platforms.",
-        "Small vendor with unproven sales organization and customer support."
-      ],
-      "opportunities": [
-        "Integrate with major release orchestration platforms (LaunchDarkly, CloudBees, Atlassian).",
-        "Expand into governance and compliance—mapping regulated dependencies and risk exposure.",
-        "Cross-sell security capabilities—identifying vulnerable or unmaintained dependency paths."
-      ],
-      "threats": [
-        "Established application intelligence vendors (Apptio, CloudPhysics) adding dependency AI.",
-        "Open-source SBOM tools (Syft, Grype) and supply-chain security vendors (Snyk) encroaching."
-      ]
-    },
-    "userLikes": [
-      "Automatically discovers hidden dependencies across services, databases, and third-party APIs.",
-      "Provides clear visualization of blast radius before risky changes or upgrades.",
-      "Integrates naturally into deployment pipelines without requiring manual change requests."
-    ],
-    "userComplaints": [
-      "Initial analysis can be time-consuming and may require infrastructure instrumentation.",
-      "False positives or false negatives in dependency detection reduce confidence in recommendations.",
-      "Limited visibility into transitive dependencies in complex polyglot environments."
-    ],
-    "customerProfile": {
-      "segments": [
-        "High-velocity tech companies conducting frequent deployments",
-        "Regulated enterprises requiring change control and blast-radius documentation"
-      ],
-      "typicalBuyer": "Release Manager or Change Advisory Board representative",
-      "topUseCases": [
-        "Analyzing impact of library upgrades and security patches before deployment.",
-        "Identifying critical service dependencies to prevent cascading failures.",
-        "Automating change request approval by quantifying and documenting blast radius."
-      ]
-    },
-    "futureAreas": [
-      "Autonomous canary deployment and rollback—using dependency insights to stage changes intelligently.",
-      "Regulatory compliance mapping—linking dependencies to compliance requirements and audit trails.",
-      "Supply-chain vulnerability scoring—ranking dependencies by security and maintainability risk."
     ]
   },
   "agentops/aptedge": {
@@ -1168,58 +964,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Customer-facing self-service portal—reducing support tickets before they reach agents.",
       "Proactive knowledge base maintenance—recommending KB updates based on support patterns.",
       "Integration with incident management—surfacing runbooks and escalation paths."
-    ]
-  },
-  "agentops/ariglad": {
-    "competitiveEdge": "Automated knowledge base creation and maintenance, eliminating manual KB upkeep burden and ensuring content freshness at scale.",
-    "swot": {
-      "strengths": [
-        "Solves universal pain point—KB maintenance is manual, time-consuming, and often neglected.",
-        "Strong early growth (+a significant share YoY) signals real customer traction and engagement.",
-        "AI-driven content generation scales knowledge creation without proportional team growth."
-      ],
-      "weaknesses": [
-        "KB content quality and accuracy depend on data sources and prompting—garbage in, garbage out.",
-        "Organizations may be cautious about AI-generated content for compliance and liability reasons.",
-        "Narrow use case (KB automation) vs. broader knowledge management and search vendors."
-      ],
-      "opportunities": [
-        "Expand to multi-language KB generation—enabling global support with unified content.",
-        "Integrate with ticketing systems—auto-generating articles from frequently-asked support issues.",
-        "Partner with major ITSM platforms for native KB automation and content recommendations."
-      ],
-      "threats": [
-        "ChatGPT and general LLMs reducing perception of specialized KB automation value.",
-        "Confluence, SharePoint, and Notion adding built-in AI content generation.",
-        "Internal team resistance to AI-generated content due to accuracy and liability concerns."
-      ]
-    },
-    "userLikes": [
-      "Automatically generates KB articles from ticketing data, documentation, and runbooks.",
-      "Keeps KB current by detecting stale content and recommending updates based on ticket trends.",
-      "Reduces KB maintenance burden—freeing knowledge workers to focus on strategic work."
-    ],
-    "userComplaints": [
-      "AI-generated content requires editorial review—doesn't eliminate human curation entirely.",
-      "Difficulty ensuring accuracy for technical content without subject-matter expert validation.",
-      "Language and tone inconsistency when auto-generating KB articles across diverse topics."
-    ],
-    "customerProfile": {
-      "segments": [
-        "Mid-to-large enterprises with extensive IT knowledge bases",
-        "Organizations struggling with KB maintenance burden and outdated content"
-      ],
-      "typicalBuyer": "Knowledge Manager or IT Documentation Lead",
-      "topUseCases": [
-        "Auto-generating KB articles from support tickets and incident reports.",
-        "Identifying and updating stale or outdated knowledge base articles.",
-        "Scaling KB growth without proportional increase in documentation teams."
-      ]
-    },
-    "futureAreas": [
-      "Knowledge lifecycle automation—detecting when articles are no longer relevant and archiving.",
-      "Multi-channel content generation—adapting KB articles for chatbots, FAQs, and self-service.",
-      "Metadata and tagging automation—improving KB discoverability through AI-driven categorization."
     ]
   },
   "agentops/knowmax": {
@@ -3840,58 +3584,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "AI-powered threat hunting and forensics on encrypted attack artifacts"
     ]
   },
-  "secops/armorblox": {
-    "competitiveEdge": "NLU-powered email security acquired by Cisco enables semantic threat detection across language variations and social engineering vectors.",
-    "swot": {
-      "strengths": [
-        "Cisco backing provides enterprise distribution, Go-to-Market resources, and technical validation",
-        "NLU/semantic approach detects sophisticated email-borne social engineering vs. rule-based incumbents",
-        "Integration with broader Cisco security portfolio creates platform stickiness"
-      ],
-      "weaknesses": [
-        "Email security market is crowded with specialized vendors (Proofpoint, Mimecast, Abnormal)",
-        "Cisco acquisition narrative may obscure independent innovation velocity to customers",
-        "Limited public visibility on post-acquisition roadmap and feature velocity"
-      ],
-      "opportunities": [
-        "Cisco Secure Email consolidation play bundling Armorblox with core email gateway products",
-        "Supply chain email threat intelligence expansion (vendor impersonation, BEC, QR code threats)",
-        "Platform extension into Slack, Teams, and other collaboration surface areas"
-      ],
-      "threats": [
-        "Email security commoditization as Microsoft Teams and other platforms absorb security",
-        "Specialized email vendors intensify NLU/AI positioning eroding pure differentiation"
-      ]
-    },
-    "userLikes": [
-      "NLU semantic detection catches sophisticated social engineering and phishing variants",
-      "Cisco integration simplifies deployment and reduces tooling sprawl for Cisco customers",
-      "Minimal end-user friction and transparent filtering improves adoption vs. high false-positive solutions"
-    ],
-    "userComplaints": [
-      "Limited visibility into post-acquisition roadmap creates uncertainty on future investment",
-      "Integration with non-Cisco stacks can be challenging vs. purpose-built email security platforms",
-      "Advanced features may require additional Cisco product purchases or bundling"
-    ],
-    "customerProfile": {
-      "segments": [
-        "Cisco-centric enterprise customers seeking integrated email security and threat defense",
-        "Organizations with high email-borne attack surface (finance, government, professional services)",
-        "Mid-market companies adopting semantic/AI email security for better threat accuracy"
-      ],
-      "typicalBuyer": "Email security architect or messaging platform owner within IT security",
-      "topUseCases": [
-        "Advanced phishing and business email compromise (BEC) detection via semantic analysis",
-        "Email gateway integration with automated threat isolation and user training workflows",
-        "Supply chain and vendor impersonation threat intelligence and prevention"
-      ]
-    },
-    "futureAreas": [
-      "Collaboration platform security expansion (Slack, Teams, MS 365 integrated defense)",
-      "Threat intelligence sharing with Cisco Security Analytics platform for customer insights",
-      "Generative AI-powered email threat simulation and security awareness training"
-    ]
-  },
   "secops/mindflow": {
     "competitiveEdge": "No-code orchestration platform with GenAI-assisted playbook creation enables SecOps teams to automate response without development overhead.",
     "swot": {
@@ -5179,56 +4871,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "futureAreas": [
       "AI-driven behavioral analysis for post-auth risk assessment and adaptive step-up challenges",
       "Native incident response orchestration for identity-driven threats across SIEM/SOAR platforms"
-    ]
-  },
-  "secops/oort": {
-    "competitiveEdge": "Dedicated identity threat detection and response backed by Cisco's security infrastructure and GTM reach.",
-    "swot": {
-      "strengths": [
-        "Cisco backing provides credibility, resources, and integration pathways with enterprise security stacks",
-        "Focused ITDR positioning fills a specialized gap between IAM and threat detection",
-        "Acquired talent and methodology embedded into larger security ecosystem"
-      ],
-      "weaknesses": [
-        "As a standalone product within Cisco, differentiation from other Cisco security modules unclear to buyers",
-        "Limited public visibility compared to integrated identity platforms or pure-play EDR vendors",
-        "Potential overhead of integrating ITDR signals into broader Cisco security orchestration"
-      ],
-      "opportunities": [
-        "Identity compromise increasingly recognized as primary attack vector; enterprises seeking specialized ITDR",
-        "Expand beyond Cisco ecosystem to multi-vendor identity security stories across healthcare, finance, tech",
-        "Package ITDR with Cisco incident response and Zero Trust capabilities for bundled positioning"
-      ],
-      "threats": [
-        "Large IAM vendors (Okta, Azure AD) adding threat detection natively, eroding specialized ITDR demand",
-        "Pure-play EDR/XDR vendors expanding into identity, commoditizing ITDR as table-stakes feature"
-      ]
-    },
-    "userLikes": [
-      "Tight integration with Cisco security products and existing infrastructure",
-      "Fast, focused detection of suspicious identity activities without false positives",
-      "Expert threat research directly backed by Cisco's incident response teams"
-    ],
-    "userComplaints": [
-      "Documentation and onboarding process assumes deep Cisco security knowledge",
-      "Limited ability to work standalone or in non-Cisco-heavy environments",
-      "Pricing often bundled into Cisco packages, making per-module ROI difficult to isolate"
-    ],
-    "customerProfile": {
-      "segments": [
-        "Large enterprises with Cisco security investments",
-        "Organizations with mature IAM deployments seeking identity threat layer"
-      ],
-      "typicalBuyer": "Chief Information Security Officer or Head of Identity Security",
-      "topUseCases": [
-        "Detect compromised identity credentials and lateral movement via identity abuse",
-        "Monitor and alert on anomalous user behavior indicating account takeover or insider threat",
-        "Enforce adaptive risk-based access controls based on identity threat signals"
-      ]
-    },
-    "futureAreas": [
-      "Expansion to cover non-human identity threats (service accounts, API keys, certificates)",
-      "Deeper behavioral analytics to predict identity-based threats before exploitation"
     ]
   },
   "secops/zafran": {
@@ -15597,63 +15239,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
-  "secops/revelstoke": {
-    competitiveEdge: "Revelstoke SOAR was built from the ground up with a Unified Data Layer that normalizes all security data once at ingestion — meaning analysts write playbooks in human-readable logic against a consistent schema rather than dealing with JSON normalization in every automation step, cutting playbook development time by 60–80%.",
-    swot: {
-      strengths: [
-        "Unified Data Layer: security data normalized once at ingestion, eliminating per-playbook JSON parsing",
-        "Human-readable playbook language reduces analyst upskilling time versus Python-heavy SOAR alternatives",
-        "Built-in case management with timeline visualization showing every playbook action and analyst decision",
-        "Fast deployment: production playbooks in days versus weeks reported by customers migrating from Splunk SOAR",
-        "Transparent pricing model with no per-action or per-playbook execution fees",
-      ],
-      weaknesses: [
-        "Newer platform with smaller community and integration library versus Palo Alto XSOAR or Splunk SOAR",
-        "Limited brand awareness in large enterprise SOAR evaluations dominated by established vendors",
-        "Integration breadth still growing — niche security tools may require custom connector development",
-        "Customer reference base smaller, creating longer evaluation cycles for risk-averse enterprise buyers",
-      ],
-      opportunities: [
-        "SOAR modernization: organizations seeking alternatives to complex, expensive XSOAR and Splunk SOAR",
-        "AI-augmented automation: LLM-assisted playbook generation reducing automation development effort",
-        "MSSP market: transparent pricing and fast deployment attractive for managed SOC service delivery",
-        "Mid-market expansion: right-sized SOAR for organizations overwhelmed by enterprise SOAR complexity",
-      ],
-      threats: [
-        "Palo Alto XSOAR and Splunk SOAR with deep enterprise install bases and mature integration marketplaces",
-        "Tines with visual low-code automation attracting same mid-market and scale-up security teams",
-        "CrowdStrike Falcon Fusion providing XDR-native automation reducing standalone SOAR investment justification",
-        "Microsoft Sentinel Logic Apps integration offering SOAR-like capabilities within the Azure ecosystem",
-      ],
-    },
-    userLikes: [
-      "Unified Data Layer eliminates the tedious JSON normalization in every playbook step — analysts focus on logic, not parsing",
-      "Playbooks readable by any analyst — not just Python developers — democratizes automation ownership in the SOC",
-      "Time-to-value measured in days, not weeks — production phishing response playbooks deployed in first week",
-      "Case management timeline view gives clear audit trail for compliance and post-incident review",
-    ],
-    userComplaints: [
-      "Integration library still growing — some niche security tools require custom connector development effort",
-      "Smaller community means fewer community-contributed playbooks versus Splunk SOAR or Tines library",
-      "Enterprise procurement requires more reference customers for risk-averse buyers — vendor maturity perception",
-    ],
-    customerProfile: {
-      segments: ["Mid-Market and Enterprise SOC Teams", "MSSPs Seeking Efficient SOAR Deployment", "Organizations Replacing Complex XSOAR Implementations"],
-      typicalBuyer: "SOC Manager, Security Automation Engineer, or CISO evaluating SOAR modernization",
-      topUseCases: [
-        "Phishing response automation: end-to-end email investigation and remediation in under 5 minutes",
-        "Alert triage: automated enrichment and deduplication reducing analyst alert queue volume by 70%+",
-        "Incident case management: structured investigation workflows with full audit trail for compliance reporting",
-      ],
-    },
-    futureAreas: [
-      "AI playbook generation: LLM-assisted automation creation from natural-language threat response descriptions",
-      "Agentic SOC: autonomous AI agents executing multi-step investigation workflows with human escalation triggers",
-      "Integration marketplace growth: community and partner connector ecosystem expanding coverage",
-      "Risk-based automation: prioritizing automated response based on asset criticality and business context",
-    ],
-  },
-
   "secops/eclecticiq": {
     competitiveEdge: "EclecticIQ combines a threat intelligence platform with an analyst workbench and sharing hub in a single platform — uniquely positioning it as both the operational hub where analysts work and the collaborative layer where intelligence flows between sharing communities, ISACs, and partner organizations.",
     swot: {
@@ -23415,63 +23000,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Human-in-the-loop AI help desk as a service — buyers get outcomes inside their ITSM, not another software license."
   },
 
-  "agentops/tektonic-ai": {
-    "swot": {
-      "strengths": [
-        "Neuro-symbolic approach grounds GenAI agents in business rules",
-        "Founder pedigree spanning UiPath, Tanium and Microsoft leadership",
-        "Backed by Madrona and Point72 Ventures with a $10M seed",
-        "Targets messy ops workflows RPA never fully automated",
-        "Quote-to-cash focus ties agents to measurable revenue impact"
-      ],
-      "weaknesses": [
-        "Small team of about 12 constrains delivery capacity",
-        "Roughly $1M ARR shows early commercial traction only",
-        "Narrow initial wedge in sales and revenue operations",
-        "No follow-on funding round announced since the 2024 seed"
-      ],
-      "opportunities": [
-        "RPA replacement cycle as enterprises retire brittle bots",
-        "Expansion from revenue ops into broader back-office ops",
-        "Partnerships within CRM and ERP ecosystems like Salesforce and SAP",
-        "Agent governance demand from enterprises burned by failed pilots"
-      ],
-      "threats": [
-        "UiPath and Automation Anywhere pivoting hard to agentic AI",
-        "Salesforce Agentforce natively owning the revenue-ops surface",
-        "Foundation-model agents commoditizing workflow automation",
-        "Seed-stage runway risk in a capital-intensive market"
-      ]
-    },
-    "userLikes": [
-      "Automates dynamic ops tasks rules-based RPA could not",
-      "Agents respect existing business logic and constraints",
-      "Hands-on founding team engagement in deployments",
-      "Grounding in company data reduces agent error rates"
-    ],
-    "userComplaints": [
-      "Early product; deployments need significant services work",
-      "Limited integration catalog at this stage",
-      "Enterprise reference customers still scarce"
-    ],
-    "customerProfile": {
-      "segments": ["Enterprises automating quote-to-cash", "Ops teams replacing brittle RPA bots"],
-      "typicalBuyer": "VP of revenue operations or business operations",
-      "topUseCases": [
-        "Automating quote-to-cash exception handling",
-        "Order, renewal and billing operations task automation",
-        "CRM data hygiene and cross-system reconciliation"
-      ]
-    },
-    "futureAreas": [
-      "Broader back-office operations beyond revenue workflows",
-      "Self-serve agent builder for operations teams",
-      "Deeper ERP integrations including SAP and NetSuite",
-      "Agent audit and governance tooling"
-    ],
-    "competitiveEdge": "Neuro-symbolic ops agents from RPA veterans — automating dynamic business workflows rules-based bots left behind."
-  },
-
   "agentops/duckie": {
     "swot": {
       "strengths": [
@@ -27465,5 +26993,445 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Deeper SAP and cloud ERP automation"
     ],
     "competitiveEdge": "Vendor-neutral control plane that runs jobs, AI agents and human approvals as one governed hybrid workflow"
+  },
+  "agentops/openai-frontier": {
+    "competitiveEdge": "Manages agents from any vendor on one platform, with OpenAI engineers available to help deploy them.",
+    "swot": {
+      "strengths": [
+        "Open platform: can manage agents built outside OpenAI",
+        "Connects data warehouses, CRM and internal apps as shared context",
+        "Permissions, auditing and agent identity built in",
+        "Named customers include HP, Intuit, Oracle, State Farm and Uber"
+      ],
+      "weaknesses": [
+        "No confirmed general availability; sold through the sales team",
+        "No public pricing",
+        "Launched only in February 2026, so little independent evidence"
+      ],
+      "opportunities": [
+        "Alliances with BCG, McKinsey, Accenture and Capgemini to deploy agents",
+        "Companies moving from scattered agent pilots to one control layer"
+      ],
+      "threats": [
+        "Microsoft, Google, AWS, Salesforce and ServiceNow sell rival agent platforms",
+        "Buyers wary of depending on one model maker for agent control"
+      ]
+    },
+    "userLikes": [
+      "Practitioners like that outside agents can be managed too",
+      "No independent user reviews found yet"
+    ],
+    "userComplaints": [
+      "Practitioners raise vendor lock-in as a concern",
+      "Pricing is not disclosed, which makes early evaluation hard"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Large enterprises",
+        "Global consultancies and their clients"
+      ],
+      "typicalBuyer": "CIO or Chief AI Officer",
+      "topUseCases": [
+        "Building and running AI coworkers across departments",
+        "Central control of agent permissions and access",
+        "Moving agent pilots into production"
+      ]
+    },
+    "futureAreas": [
+      "Wider availability beyond early customers",
+      "More partner-built agents and connectors",
+      "Agents that improve from evaluation and feedback"
+    ]
+  },
+  "agentops/sierra": {
+    "competitiveEdge": "Charges for resolved outcomes, not tokens or seats, at the largest scale among customer-service agents.",
+    "swot": {
+      "strengths": [
+        "Says it passed $400M ARR in about two and a half years",
+        "Raised $1.75B in November 2026 at a $30B valuation",
+        "Outcome-based pricing ties cost to resolved work",
+        "4.5 on G2 from 48 reviews in one snapshot"
+      ],
+      "weaknesses": [
+        "Built for customer service, not internal IT support",
+        "No public price list",
+        "Reviewers mention a learning curve for new users"
+      ],
+      "opportunities": [
+        "Personal Agent Protocol, announced with Meta, for agents that act for shoppers",
+        "Browser Tasks lets agents work in systems that have no API",
+        "Expansion beyond support into sales and retention"
+      ],
+      "threats": [
+        "Decagon, Parloa and NiCE Cognigy target the same buyers",
+        "OpenAI and Salesforce sell competing agent platforms",
+        "A $30B valuation leaves little room for slower growth"
+      ]
+    },
+    "userLikes": [
+      "Clean interface that is easy to navigate once familiar",
+      "Smooth AI integration with existing tools"
+    ],
+    "userComplaints": [
+      "Steep learning curve for new users",
+      "Less flexible than some alternatives"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Large consumer brands",
+        "Financial services, healthcare and retail"
+      ],
+      "typicalBuyer": "Chief Customer Officer or VP Customer Experience",
+      "topUseCases": [
+        "Resolving customer service requests end to end",
+        "Voice and chat agents for contact centers",
+        "Handling returns, changes and account updates"
+      ]
+    },
+    "futureAreas": [
+      "Agents that talk to customers' personal AI agents",
+      "Building agents from any coding tool (Unity)",
+      "Proactive agents inside Slack and Teams (Ghostwriter)"
+    ]
+  },
+  "agentops/arcade-dev": {
+    "competitiveEdge": "Checks the user's permission on every agent action, so agents never hold shared credentials.",
+    "swot": {
+      "strengths": [
+        "Per-user authorization on every tool call, with an audit record",
+        "8,000+ tools in its catalog",
+        "Backed by SYN Ventures, Morgan Stanley, Wipro and Cisco Investments",
+        "Founders came from Okta and Redis"
+      ],
+      "weaknesses": [
+        "Few public named customers",
+        "Reviewers want JavaScript and TypeScript support",
+        "Usage charges need watching as agent activity grows"
+      ],
+      "opportunities": [
+        "Companies blocked on agent security before going live",
+        "Cisco Duo marketplace gives access to existing Duo customers",
+        "Private and air-gapped deployment for regulated firms"
+      ],
+      "threats": [
+        "Composio, Zapier and cloud platforms offer agent tool access",
+        "Identity vendors such as Okta are adding agent controls",
+        "Standards for agent connections are still changing"
+      ]
+    },
+    "userLikes": [
+      "Very easy setup and sign-in flow",
+      "Many tools ready to use without custom wiring"
+    ],
+    "userComplaints": [
+      "Limited control over auth provider setup",
+      "Wants first-party JavaScript and TypeScript support"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Teams building AI agents",
+        "Regulated enterprises"
+      ],
+      "typicalBuyer": "Head of AI Platform or CISO",
+      "topUseCases": [
+        "Letting agents act in Gmail, Slack or Salesforce safely",
+        "Central policy and audit for agent actions",
+        "Moving agents from prototype to production"
+      ]
+    },
+    "futureAreas": [
+      "Context-aware access decisions",
+      "Recommending tools to cut token costs",
+      "Agent identity with partners such as Cisco Duo"
+    ]
+  },
+  "agentops/standard-template-labs": {
+    "competitiveEdge": "Flat price per employee with unlimited AI resolutions, from a team led by Datadog's former president.",
+    "swot": {
+      "strengths": [
+        "Founder Amit Agarwal was president of Datadog",
+        "$49M seed co-led by ICONIQ and CRV",
+        "Public flat pricing with no charge per AI resolution",
+        "Help in Slack, Teams or a web portal"
+      ],
+      "weaknesses": [
+        "No named customers found",
+        "Product launched in 2026, with little track record",
+        "Replacing a full service desk is a big step for buyers"
+      ],
+      "opportunities": [
+        "Companies tired of per-agent ITSM licenses",
+        "Extending from IT to HR, Facilities, Finance and Legal"
+      ],
+      "threats": [
+        "ServiceNow, Atlassian and Freshworks adding AI to existing desks",
+        "Well-funded startups such as Serval, Atomicwork and Harmony"
+      ]
+    },
+    "userLikes": [
+      "No public reviews found yet"
+    ],
+    "userComplaints": [
+      "No public reviews found yet; ask for customer references"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Mid-size and large companies",
+        "IT teams using Slack or Teams"
+      ],
+      "typicalBuyer": "CIO or Head of IT",
+      "topUseCases": [
+        "Resolving employee IT requests in chat",
+        "Automating joiner, mover and leaver access",
+        "Reclaiming unused software licenses"
+      ]
+    },
+    "futureAreas": [
+      "More self-running access and license management",
+      "Service desks for HR, Finance and Legal"
+    ]
+  },
+  "agentops/harmony": {
+    "competitiveEdge": "More than 100 ready-made agents for IT and HR requests, deployed in days inside Slack and Teams.",
+    "swot": {
+      "strengths": [
+        "4.8 on G2 from 83 reviews",
+        "100+ prebuilt agents across IT, HR, finance and legal",
+        "$34M seed led by Lightspeed in July 2026",
+        "Founders previously sold Epsagon to Cisco"
+      ],
+      "weaknesses": [
+        "Founded in 2025, so a short track record",
+        "No public pricing",
+        "Resolution figures are the company's own"
+      ],
+      "opportunities": [
+        "HR service delivery, added in October 2026",
+        "Teams with a small IT staff and fast-growing headcount"
+      ],
+      "threats": [
+        "Serval, Atomicwork, Ravenna and Risotto target the same buyers",
+        "ServiceNow and Atlassian bundling similar agents"
+      ]
+    },
+    "userLikes": [
+      "Handles repetitive tickets, cutting manual work by dozens a month",
+      "Easy workflow automation with smooth integrations",
+      "AI agent answers and behaves impressively well"
+    ],
+    "userComplaints": [
+      "Few drawbacks appear in public reviews so far",
+      "Pricing requires a scoping call"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Growing mid-size companies",
+        "Enterprise IT and HR teams"
+      ],
+      "typicalBuyer": "Head of IT or Service Desk Manager",
+      "topUseCases": [
+        "Access, device and password requests",
+        "Employee questions answered in chat",
+        "HR and finance request handling"
+      ]
+    },
+    "futureAreas": [
+      "Agents that service managers build themselves",
+      "More departments beyond IT and HR"
+    ]
+  },
+  "agentops/xops": {
+    "competitiveEdge": "Acts across existing IT systems to finish asset and access work, and counts savings only once confirmed.",
+    "swot": {
+      "strengths": [
+        "Named customers include Cencora, Corteva, S&P Global and Broadcom",
+        "Works with ITSM, device, security and ERP systems already in place",
+        "Cencora: 92% of contractor lifecycle work needs no human",
+        "ISO 27001, ISO 42001 and SOC 2 Type 2 certified"
+      ],
+      "weaknesses": [
+        "No recent dated company news found",
+        "No public pricing or user reviews",
+        "Aimed at very large firms, so a poor fit for small IT teams"
+      ],
+      "opportunities": [
+        "Nexthink partnership turns device data into completed work",
+        "Governing AI agents and their spend"
+      ],
+      "threats": [
+        "ServiceNow and Flexera cover asset management",
+        "Oomnitza and Axonius overlap on asset data"
+      ]
+    },
+    "userLikes": [
+      "No public reviews found yet; Cencora reports large labor savings"
+    ],
+    "userComplaints": [
+      "No public reviews found yet; ask for customer references"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Fortune 500 companies",
+        "Global IT organizations"
+      ],
+      "typicalBuyer": "CIO or VP IT Operations",
+      "topUseCases": [
+        "Software license reclaim and renewals",
+        "Laptop and hardware lifecycle",
+        "Joiner and leaver access changes"
+      ]
+    },
+    "futureAreas": [
+      "Governance for AI agents",
+      "Certificate management for shorter TLS lifetimes",
+      "Cloud, AI and SaaS spend control"
+    ]
+  },
+  "secops/xbow": {
+    "competitiveEdge": "Proves each finding with a working exploit, tested by thousands of AI agents running in parallel.",
+    "swot": {
+      "strengths": [
+        "Raised $155M in 2026 at a valuation above $1B",
+        "Every finding comes with a working proof of exploit",
+        "Earned Google's first $250K full-chain Chrome reward of 2026",
+        "200+ security teams use it, by its own count"
+      ],
+      "weaknesses": [
+        "Focused on web applications and APIs",
+        "Few public user reviews",
+        "Costs grow with testing coverage"
+      ],
+      "opportunities": [
+        "Microsoft Security Copilot and Sentinel integration",
+        "Investors such as Accenture and SentinelOne can bring customers",
+        "Replacing yearly pentests with continuous testing"
+      ],
+      "threats": [
+        "Horizon3.ai, Pentera and Armadin compete for the same budget",
+        "Human-led pentest firms are adding AI",
+        "Aikido claims better results in a study it paid for"
+      ]
+    },
+    "userLikes": [
+      "Setup takes about five to ten minutes",
+      "Works with little supervision and finds real vulnerabilities"
+    ],
+    "userComplaints": [
+      "Few public reviews to compare against"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Software companies",
+        "Large enterprises with many web apps"
+      ],
+      "typicalBuyer": "CISO or Head of Application Security",
+      "topUseCases": [
+        "Continuous penetration testing of web apps",
+        "Proving which vulnerabilities are exploitable",
+        "Retesting fixes before release"
+      ]
+    },
+    "futureAreas": [
+      "Wider coverage beyond web applications",
+      "Deeper Microsoft and AWS integration"
+    ]
+  },
+  "secops/7ai": {
+    "competitiveEdge": "Built on AI agents from the start and queries data where it lives, so no SIEM migration is needed.",
+    "swot": {
+      "strengths": [
+        "$130M Series A in December 2025, led by Index Ventures",
+        "FedRAMP Class D (High) certification for federal work",
+        "200 technology integrations",
+        "4.7 on Gartner Peer Insights, from 3 ratings"
+      ],
+      "weaknesses": [
+        "Very few public reviews",
+        "Real pricing needs a sales call",
+        "Customer value figures include trials as well as customers"
+      ],
+      "opportunities": [
+        "US federal agencies after FedRAMP certification",
+        "Federated SIEM as an alternative to costly log storage",
+        "Growing sales through partners"
+      ],
+      "threats": [
+        "Exaforce, Dropzone AI, Prophet Security and Torq compete directly",
+        "CrowdStrike, Palo Alto and Microsoft adding AI SOC agents"
+      ]
+    },
+    "userLikes": [
+      "Noticeably fewer false-positive alerts",
+      "Adds business context that cuts alert noise",
+      "Automates level 1 and level 2 triage"
+    ],
+    "userComplaints": [
+      "Sometimes needs more specific prompts",
+      "Limited number of public reviews"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Large enterprises",
+        "Federal agencies"
+      ],
+      "typicalBuyer": "CISO or SOC Director",
+      "topUseCases": [
+        "Automated alert triage and investigation",
+        "Threat hunting across existing tools",
+        "24x7 agent-led detection and response"
+      ]
+    },
+    "futureAreas": [
+      "Incident response services with human experts",
+      "Customer-built agents (7AI Build)",
+      "Federated SIEM"
+    ]
+  },
+  "secops/noma-security": {
+    "competitiveEdge": "Covers the whole life of an AI agent: discovery, attack testing, access control and live protection.",
+    "swot": {
+      "strengths": [
+        "Raised $132M, including a $100M Series B in July 2025",
+        "Says over 10% of the Fortune 100 use it",
+        "Its researchers found flaws in GitHub and Grafana AI features",
+        "Covers cloud, SaaS and employee-device agents"
+      ],
+      "weaknesses": [
+        "No public user reviews",
+        "Last funding round was in July 2025",
+        "High entry price for smaller firms"
+      ],
+      "opportunities": [
+        "Fast growth in company use of AI agents",
+        "Microsoft 365 Copilot coverage opens a large user base"
+      ],
+      "threats": [
+        "F5 is buying rival Zenity for about $700M",
+        "Palo Alto, Cisco and CrowdStrike are adding AI security",
+        "Crowded field of AI security startups"
+      ]
+    },
+    "userLikes": [
+      "No public reviews found yet"
+    ],
+    "userComplaints": [
+      "No public reviews found yet; ask for customer references"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Fortune 500 companies",
+        "Firms building their own AI agents"
+      ],
+      "typicalBuyer": "CISO or Head of AI Security",
+      "topUseCases": [
+        "Finding unapproved AI agents and tools",
+        "Blocking risky agent actions as they happen",
+        "Testing AI apps before release"
+      ]
+    },
+    "futureAreas": [
+      "Protection for coding agents",
+      "Access control for agent identities"
+    ]
   },
 };

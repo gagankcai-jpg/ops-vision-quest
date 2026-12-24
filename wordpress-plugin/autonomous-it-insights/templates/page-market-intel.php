@@ -38,6 +38,7 @@ if ( $ait_route_key === '' ) {
  * When a vendor is renamed its slug changes and the old prerendered page is pruned on
  * deploy. app/vendor-redirects.json (from public/, old route → new route) sends those
  * old URLs to the new page with a 301 instead of a 404, preserving any query string.
+ * Vendors removed without a successor point at their market page (market/<slug>).
  */
 $ait_redirects_file = dirname( __DIR__ ) . '/app/vendor-redirects.json';
 if ( is_readable( $ait_redirects_file ) ) {
@@ -45,7 +46,7 @@ if ( is_readable( $ait_redirects_file ) ) {
 	if (
 		is_array( $ait_redirects ) &&
 		isset( $ait_redirects[ $ait_route_key ] ) &&
-		preg_match( '#^vendor/[a-z0-9-]+/[a-z0-9-]+$#', $ait_redirects[ $ait_route_key ] )
+		preg_match( '#^(vendor/[a-z0-9-]+/[a-z0-9-]+|market/[a-z0-9-]+)$#', $ait_redirects[ $ait_route_key ] )
 	) {
 		$ait_query = parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_QUERY );
 		$ait_target = home_url( '/market-intelligence/' . $ait_redirects[ $ait_route_key ] )

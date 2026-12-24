@@ -1946,6 +1946,93 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "Priced for investment, legal and consulting firms; demo only.",
   },
 
+  "agentops/openai-frontier": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number and complexity of agents deployed",
+      "OpenAI engineering help during rollout",
+    ],
+    bottomLine: "Sales-led with no public pricing; ask about access before planning around it.",
+  },
+
+  "agentops/sierra": {
+    pricingModel: "consumption",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number of resolved outcomes",
+      "What counts as a resolved outcome in the contract",
+    ],
+    bottomLine: "You pay per outcome, so agree the definition of \"resolved\" up front.",
+  },
+
+  "agentops/arcade-dev": {
+    pricingModel: "freemium",
+    transparency: "public-list",
+    startingPrice: "Free; Team $25/month + $0.01 per tool call",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas", "on-prem"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Tool calls beyond the 2,000 a month included free",
+      "Role-based access, audit logs and private registry need Enterprise",
+    ],
+    bottomLine: "Cheap to start; model tool-call volume before rolling out widely.",
+  },
+
+  "agentops/standard-template-labs": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "$100/employee/year; plans from $5,000/year",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Total employees, not IT agents",
+      "Growth ($150) adds access automation; Scale ($200) adds license reclaim",
+    ],
+    bottomLine: "Clear flat pricing, but you pay for every employee, not just heavy users.",
+  },
+
+  "agentops/harmony": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Number of employees served",
+      "Departments covered: IT only, or HR, finance and more",
+      "Expected request volume",
+    ],
+    bottomLine: "Quote only, scoped by company size and number of desks.",
+  },
+
+  "agentops/xops": {
+    pricingModel: "enterprise-license",
+    transparency: "contact-sales",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number of agents and IT domains covered",
+      "Employees and assets in scope",
+    ],
+    bottomLine: "Private contract pricing; ask for savings measured at similar firms.",
+  },
+
   // ── SecOps Established ───────────────────────────────────────────────────
 
   "secops/sentinelone": {
@@ -2063,22 +2150,6 @@ export const pricingData: Record<string, PricingInfo> = {
       "Professional services for feed onboarding and platform tuning",
     ],
     bottomLine: "Total cost includes platform plus feed licensing — ROI measured by threat detection improvements and analyst time saved.",
-  },
-
-  "secops/revelstoke": {
-    pricingModel: "enterprise-license",
-    transparency: "contact-sales",
-    typicalACV: "$40K–$250K",
-    marketSegment: ["mid-market", "enterprise"],
-    deploymentModel: ["saas"],
-    freeTrialOrTier: true,
-    tcoBadge: "medium",
-    keyPricingDrivers: [
-      "Number of analyst seats and automation playbook executions",
-      "Integrations with SIEM, EDR, and ticketing platforms",
-      "Case management and reporting volume",
-    ],
-    bottomLine: "Competitive SOAR pricing versus XSOAR — transparent model with no per-action fees is the key differentiator.",
   },
 
   "secops/eclecticiq": {
@@ -3674,6 +3745,51 @@ export const pricingData: Record<string, PricingInfo> = {
       "Security tools integrated for mitigation",
     ],
     bottomLine: "Demo only; no public pricing.",
+  },
+
+  "secops/xbow": {
+    pricingModel: "consumption",
+    transparency: "limited-public",
+    startingPrice: "$50K for 12 months (AWS list)",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Number of applications and APIs tested",
+      "How often tests run; attack credits are used up",
+    ],
+    bottomLine: "Usage-based, so frequent testing across many apps raises the bill.",
+  },
+
+  "secops/7ai": {
+    pricingModel: "enterprise-license",
+    transparency: "limited-public",
+    startingPrice: "$50K for 12 months (AWS list)",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "high",
+    keyPricingDrivers: [
+      "Alert volume and data sources covered",
+      "Add-on managed services (PLAID ELITE)",
+    ],
+    bottomLine: "AWS listing says to ask for custom pricing, so treat $50K as a guide.",
+  },
+
+  "secops/noma-security": {
+    pricingModel: "enterprise-license",
+    transparency: "limited-public",
+    startingPrice: "$200K for 12 months (AWS list)",
+    marketSegment: ["enterprise", "fortune500"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: false,
+    tcoBadge: "very-high",
+    keyPricingDrivers: [
+      "Number of agents, endpoints and applications covered",
+      "Features enabled and support level",
+    ],
+    bottomLine: "High list price; expect to negotiate scope through a private offer.",
   },
 
   "secops/lacework": {
