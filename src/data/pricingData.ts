@@ -238,7 +238,7 @@ export const pricingData: Record<string, PricingInfo> = {
     keyPricingDrivers: [
       "Named vs. concurrent user licensing model drives seat costs up",
       "Each module (ITSM, ITOM, ITAM, CSM) licensed separately",
-      "Now Assist AI adds 20–40% uplift on top of base platform cost",
+      "Now Assist AI features cost extra",
     ],
     bottomLine: "Quotes only. Usually one of the most expensive options.",
   },
@@ -541,7 +541,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Underlying ServiceNow platform contract size (substantial baseline)",
       "Usage-based AI interaction volume in enterprise agreements",
     ],
-    bottomLine: "AI premium on an already-premium platform — expect 20–40% uplift over base.",
+    bottomLine: "Quotes only, as an extra on top of ServiceNow.",
   },
 
   "agentops/microsoft-copilot-for-it": {
@@ -558,7 +558,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Azure AI Foundry consumption for custom agent workflows",
       "Copilot Studio per-session charges for tailored agents",
     ],
-    bottomLine: "Most affordable AI ops path if you're already all-in on Microsoft.",
+    bottomLine: "Published price per user, on top of a Microsoft 365 plan.",
   },
 
   "agentops/moveworks": {
@@ -574,7 +574,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "LLM inference per interaction at enterprise volume",
       "Integration connector count and custom workflow builds",
     ],
-    bottomLine: "Premium AI helpdesk now part of ServiceNow — bundled pricing expected ahead.",
+    bottomLine: "Quotes only. Now sold by ServiceNow as EmployeeWorks.",
   },
 
   "agentops/atlassian-intelligence": {
@@ -596,19 +596,19 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "agentops/dynatrace-davis-ai": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "Included with Dynatrace platform (no AI surcharge)",
+    transparency: "public-list",
+    startingPrice: "AI analysis included with Dynatrace; agent tasks $0.10 per AI unit",
     typicalACV: "Same as Dynatrace platform — $200K–$1M+",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Same host-unit consumption pricing as base Dynatrace platform",
-      "Davis AI causal analysis has no separate per-query pricing",
-      "AutomationEngine (Davis AI actions) billed as separate capability",
+      "Your overall Dynatrace yearly commitment",
+      "AI units used by agent tasks run through workflows or the API",
+      "Hosts and data covered by the platform",
     ],
-    bottomLine: "AI operations with no AI surcharge — Davis AI is included in the platform.",
+    bottomLine: "Core AI comes with the platform; work done by agents is charged by use.",
   },
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -621,14 +621,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$80K–$300K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Alert and case volume processed per month",
       "Number of autonomous agent workflows deployed",
       "Integration connector count across security and IT tools",
     ],
-    bottomLine: "Autonomous case closure — ROI justified by analyst headcount reduction.",
+    bottomLine: "Quotes only, after a demo.",
   },
 
   "agentops/tines": {
@@ -650,18 +650,19 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "agentops/atomicwork": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $25,000/year (Professional)",
     typicalACV: "$30K–$120K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Employee count or helpdesk agent seat count",
-      "AI-resolved ticket volume per month",
-      "Enterprise knowledge base integration depth",
+      "Credits, used each time an AI coworker finishes a job",
+      "Extra AI coworkers: $499 a month each",
+      "Business and Enterprise plans are quoted",
     ],
-    bottomLine: "Disruptive AI-first pricing to displace expensive legacy ITSM platforms.",
+    bottomLine: "Published starting price with 25,000 credits; larger plans are quoted.",
   },
 
 
@@ -1712,19 +1713,20 @@ export const pricingData: Record<string, PricingInfo> = {
   // ── AgentOps Established ─────────────────────────────────────────────────
 
   "agentops/ibm-watsonx-orchestrate": {
-    pricingModel: "per-seat",
-    transparency: "contact-sales",
+    pricingModel: "consumption",
+    transparency: "public-list",
+    startingPrice: "From $578/month (Essentials)",
     typicalACV: "$100K–$600K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Number of employees accessing AI assistant capabilities",
-      "Agent execution volume and workflow automation steps",
-      "IBM Cloud Pak for Business Automation bundling",
+      "Monthly active users: 4,000 on Essentials",
+      "Messages sent each month",
+      "Standard plan costs from $6,930 a month",
     ],
-    bottomLine: "IBM enterprise pricing — value justified for organizations already invested in IBM middleware and watsonx platform.",
+    bottomLine: "Published monthly prices, with a 30-day trial.",
   },
 
   "agentops/pagerduty-copilot": {
@@ -1740,24 +1742,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of users leveraging AI Copilot features",
       "Copilot add-on priced on top of Digital Operations or AIOps tier",
     ],
-    bottomLine: "Requires existing PagerDuty investment — incremental add-on pricing is accessible for current customers.",
+    bottomLine: "An add-on to a paid PagerDuty plan, by quote.",
   },
 
   "agentops/freshservice-freddy-ai": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Included in Growth ($49/agent/month) and above",
+    startingPrice: "Freddy Copilot: $29/agent/month on top of Pro ($99) or Enterprise",
     typicalACV: "$20K–$200K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Freshservice agent seat tier (Starter/Growth/Pro/Enterprise)",
-      "Freddy AI Copilot add-on for advanced generative capabilities",
-      "Freddy AI Agent for end-user self-service automation",
+      "Number of agents on a Pro or Enterprise plan",
+      "Freddy Copilot add-on for each agent",
+      "AI agent sessions beyond the yearly allowance",
     ],
-    bottomLine: "Best AI-ITSM value at scale — Freddy AI bundled in mid tiers makes per-agent TCO highly competitive.",
+    bottomLine: "AI help for agents is an add-on; the AI agent for employees needs Enterprise.",
   },
 
   "agentops/aws-bedrock-agents": {
@@ -1774,7 +1776,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Knowledge base storage and retrieval calls for RAG",
       "Agent orchestration steps and tool invocation volume",
     ],
-    bottomLine: "Pure consumption pricing aligns cost with value — total spend can be unpredictable at scale without rate controls.",
+    bottomLine: "Pay only for what you use, with no minimum; costs are hard to predict at scale.",
   },
 
   "agentops/kore-ai": {
@@ -1790,7 +1792,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of channels and enterprise system integrations",
       "Training and NLP model customization services",
     ],
-    bottomLine: "Enterprise conversational AI at premium — broad deployment flexibility justifies cost for regulated industry buyers.",
+    bottomLine: "No published prices found; expect a quote.",
   },
 
   // ── AgentOps Startups ────────────────────────────────────────────────────
@@ -1808,7 +1810,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Domains deployed: IT, HR, finance self-service",
       "Integrations: ServiceNow, Workday, SAP SuccessFactors",
     ],
-    bottomLine: "Per-employee pricing model makes ROI transparent — deflection rate directly maps to cost avoidance.",
+    bottomLine: "Quotes only, after a demo.",
   },
 
   "agentops/espressive-barista": {
@@ -1824,7 +1826,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Domains: IT, HR, facilities, finance service coverage",
       "Integrations with ITSM, HCM, and enterprise knowledge systems",
     ],
-    bottomLine: "ROI narrative driven by help desk call deflection — customers targeting 50%+ deflection rates before purchase.",
+    bottomLine: "Quotes only. Now part of Resolve Systems.",
   },
 
   "agentops/rezolve-ai": {
@@ -1833,19 +1835,20 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$40K–$250K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Number of employees using AI self-service capabilities",
       "Microsoft Teams integration depth and bot framework usage",
       "AI resolution automation breadth across IT and HR workflows",
     ],
-    bottomLine: "Teams-native AI service desk with mid-market pricing — compelling for Microsoft-first organizations.",
+    bottomLine: "Quotes only, priced per employee or per support technician.",
   },
 
   "agentops/gaspar-ai": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "$12/user/month, billed yearly (Standard)",
     typicalACV: "$20K–$120K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -1856,24 +1859,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Ticket automation volume and knowledge base articles indexed",
       "ITSM integration connectors (Jira, Zendesk, ServiceNow)",
     ],
-    bottomLine: "Affordable AI helpdesk for Slack-first organizations — fast time to value with minimal implementation complexity.",
+    bottomLine: "Low published price per user, with a 14-day trial.",
   },
 
   "agentops/workativ-assistant": {
-    pricingModel: "per-seat",
+    pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "Starter from $1,530/month (150 users)",
+    startingPrice: "From $349/month (Business)",
     typicalACV: "$18K–$100K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Number of employees using the AI chatbot",
-      "Workflow automation steps and app integrations",
-      "Channels: Slack, Teams, web widget deployment",
+      "AI chat sessions included each month",
+      "Number of actions and live agents",
+      "Enterprise plan is quoted",
     ],
-    bottomLine: "Transparent tiered pricing makes budgeting easy — strong entry point for SMB IT teams automating common requests.",
+    bottomLine: "Published monthly price based on chat sessions, not users.",
   },
 
   "agentops/norm-ai": {
@@ -1915,7 +1918,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Early access: scope agreed with the vendor",
       "Agents built and governed on the platform",
     ],
-    bottomLine: "Still on a waitlist, so expect terms to be set case by case.",
+    bottomLine: "No published prices or sign-up; terms are agreed case by case.",
   },
 
   "agentops/dust-tt": {
@@ -1936,17 +1939,17 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "agentops/airia": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "Free; Individual $50/month; Team $250",
+    transparency: "contact-sales",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Agent executions per month (10,000 on Team)",
-      "Enterprise governance and deployment options are quoted",
+      "Number of agents and AI tools governed",
+      "Security and governance features",
+      "Where it is deployed",
     ],
-    bottomLine: "Billed on agent runs, not seats; Enterprise is custom.",
+    bottomLine: "Quotes only now, after a demo.",
   },
 
   "agentops/resolve-systems": {
@@ -2003,7 +2006,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of resolved outcomes",
       "What counts as a resolved outcome in the contract",
     ],
-    bottomLine: "You pay per outcome, so agree the definition of \"resolved\" up front.",
+    bottomLine: "You pay for outcomes, on terms agreed in the contract.",
   },
 
   "agentops/arcade-dev": {
@@ -2689,7 +2692,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Change volume and incident volume affect AI processing consumption",
       "Professional services required for AI model tuning and knowledge base preparation",
     ],
-    bottomLine: "Justified only for BMC Helix customers — AI change risk intelligence without new tooling; poor standalone AI value.",
+    bottomLine: "Quotes only, as an extra for Helix customers.",
   },
 
   "agentops/salesforce-agentforce": {
@@ -2732,14 +2735,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$50K–$400K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Per active user seat plus conversation volume tier",
       "Multi-domain licensing (IT + HR + finance) priced separately per domain",
       "Knowledge graph population and integration setup requires professional services",
     ],
-    bottomLine: "Premium pricing for pre-trained domain AI — higher out-of-box resolution cuts agent costs faster than general LLMs.",
+    bottomLine: "Quotes only. Now part of Automation Anywhere.",
   },
 
   "agentops/amelia": {
@@ -2755,7 +2758,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Significant professional services required for implementation and tuning",
       "Voice channel activation requires additional licensing",
     ],
-    bottomLine: "High TCO justified only for regulated buyers needing compliance-aware AI — Aisera or Moveworks cost less otherwise.",
+    bottomLine: "Quotes only; expect a large setup project.",
   },
 
   "agentops/uniphore": {
@@ -2771,7 +2774,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Meeting intelligence platform priced separately from contact centre AI",
       "Real-time features require lower latency cloud infrastructure at premium tier",
     ],
-    bottomLine: "Premium pricing for multimodal CX AI — strong ROI when measured on after-call work reduction and compliance savings.",
+    bottomLine: "Quotes only; aimed at large contact centers.",
   },
 
   "agentops/cognigy": {
@@ -2787,7 +2790,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Voice AI channel licensing priced separately from digital chat",
       "Agent Copilot seats for human-assisted interactions add to base platform cost",
     ],
-    bottomLine: "High but proven ROI for large contact centres — automation gains pay back within 6-12 months at 1M+ interactions.",
+    bottomLine: "Quotes only. Now sold as NiCE Cognigy.",
   },
 
 
@@ -2804,7 +2807,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Connector count and knowledge graph size affect platform tier",
       "Premium enterprise features (advanced analytics, custom models) in top tier",
     ],
-    bottomLine: "Highest per-seat pricing in enterprise search — justified at scale where productivity and ITSM deflection offset cost.",
+    bottomLine: "Quotes only; aimed at large companies.",
   },
 
 
@@ -3465,9 +3468,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
 
   "agentops/writer": {
-    pricingModel: "platform-license",
-    transparency: "contact-sales",
-    startingPrice: "$18/user/month for Team",
+    pricingModel: "per-seat",
+    transparency: "limited-public",
     typicalACV: "$50K–$500K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
@@ -3478,27 +3480,28 @@ export const pricingData: Record<string, PricingInfo> = {
       "Knowledge Graph index size and document ingestion volume",
       "AI app usage volume beyond base platform access",
     ],
-    bottomLine: "Justified in regulated industries where AI hallucination costs exceed Writer licensing by orders of magnitude.",
+    bottomLine: "Starter plan for up to five users has a 14-day trial; Enterprise is quoted.",
   },
   "agentops/assembled": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $25/agent/month (Workforce Management), plus a platform fee",
     typicalACV: "$30K–$150K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Agent seat count in the workforce being managed",
-      "Channel count (email, chat, phone, social queues) included in the plan",
-      "Integration complexity with CCaaS and ITSM platforms",
+      "Number of support agents",
+      "AI agents: from $0.65 per conversation",
+      "Platform fee, set by quote",
     ],
-    bottomLine: "Per-managed-agent pricing competitive with Genesys or NICE WFM — ROI shown via less overstaffing and SLA improvement.",
+    bottomLine: "Published starting prices for each product; full plans are quoted.",
   },
   "agentops/crewai": {
     pricingModel: "freemium",
     transparency: "limited-public",
-    startingPrice: "Open-source free; Enterprise pricing on request",
+    startingPrice: "Free (50 workflow runs/month); Enterprise by quote",
     typicalACV: "$50K–$300K",
     marketSegment: ["enterprise", "mid-market"],
     deploymentModel: ["saas", "on-prem"],
@@ -3509,60 +3512,58 @@ export const pricingData: Record<string, PricingInfo> = {
       "Monitoring and observability platform access for production agent oversight",
       "Enterprise support SLA tier",
     ],
-    bottomLine: "Open-source tier enables zero-risk evaluation before Enterprise buy — total cost includes big engineering investment.",
+    bottomLine: "Free plan to try it; there is nothing between free and Enterprise.",
   },
   "agentops/botpress": {
     pricingModel: "freemium",
-    transparency: "limited-public",
-    startingPrice: "Community free; Team from $495/month",
+    transparency: "public-list",
+    startingPrice: "Free (100 conversations/month); from $150/month billed yearly",
     typicalACV: "$6K–$100K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Monthly active users (MAU) interacting with deployed bots",
-      "AI credits consumed for LLM API calls within the platform",
-      "Self-hosted vs. Botpress Cloud managed deployment",
+      "Conversations each month, with extra packs of 100",
+      "Team plan costs $750 a month, billed yearly",
+      "Enterprise plan is quoted",
     ],
-    bottomLine: "Strong value with transparent consumption pricing — open-source edition de-risks evaluation; cost scales with volume.",
+    bottomLine: "Published prices based on conversations, with a free plan.",
   },
   "agentops/voiceflow": {
-    pricingModel: "per-seat",
-    transparency: "public-list",
-    startingPrice: "$50/editor/month for Team",
+    pricingModel: "consumption",
+    transparency: "limited-public",
     typicalACV: "$10K–$100K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Editor seat count for team members building and managing agent flows",
-      "Workspaces needed for multi-project or multi-brand agent portfolios",
-      "Integration and API usage volume beyond included limits",
+      "Usage of the agents you build",
+      "Business features and support, by quote",
+      "Number of client projects, for agencies",
     ],
-    bottomLine: "Editor-seat model suits collaborative agent building — free tier allows real evaluation; team tier priced to compete.",
+    bottomLine: "Agencies pay by usage after a free trial; businesses get a quote.",
   },
   "agentops/rasa": {
     pricingModel: "open-source-plus",
     transparency: "limited-public",
-    startingPrice: "Open-source free; Rasa Pro pricing on request",
+    startingPrice: "Free Developer Edition (1 bot); Enterprise by quote",
     typicalACV: "$50K–$400K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["on-prem", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Rasa Pro subscription for enterprise support and CALM framework access",
-      "Infrastructure and ML operations overhead for on-premises deployment",
-      "Professional services for initial deployment and model training",
+      "More than one bot",
+      "More than 1,000 outside conversations a month",
+      "Enterprise support and setup",
     ],
-    bottomLine: "Total cost is high given ML engineering and infra needs — justified where data sovereignty outweighs on-prem cost.",
+    bottomLine: "Free edition can run in production; larger use needs a quote.",
   },
   "agentops/relevance-ai": {
     pricingModel: "consumption",
-    transparency: "public-list",
-    startingPrice: "$19/month for Starter",
+    transparency: "contact-sales",
     typicalACV: "$5K–$80K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -3573,23 +3574,22 @@ export const pricingData: Record<string, PricingInfo> = {
       "User seat count for business team access",
       "Storage and knowledge base size for agent grounding",
     ],
-    bottomLine: "Accessible consumption pricing for mid-market teams — free trial and Starter tier enable evaluation; scales with use.",
+    bottomLine: "You can sign up to try it; paid plans are quoted.",
   },
   "agentops/guru": {
     pricingModel: "per-seat",
-    transparency: "public-list",
-    startingPrice: "$15/user/month for Starter",
+    transparency: "contact-sales",
     typicalACV: "$10K–$100K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
       "User seat count (agents and knowledge contributors)",
       "Knowledge base size (cards and documents stored)",
       "AI Answers feature tier and usage volume",
     ],
-    bottomLine: "Accessible per-seat pricing with measurable ROI — active SME programs show 20-30% less time searching for information.",
+    bottomLine: "Quotes only now, based on company size and AI needs.",
   },
 
 
@@ -3922,11 +3922,11 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Seats + trace volume (overage ~$2.50/1K traces)",
-      "Enterprise tier for SSO, custom retention, self-hosting",
-      "LLM API costs billed separately",
+      "Number of seats",
+      "Traces beyond the 10,000 a month included in Plus",
+      "Enterprise plan for single sign-on and self-hosting",
     ],
-    bottomLine: "OSS core is free; $39/seat is cheap entry — trace volume drives the real production bill.",
+    bottomLine: "Published price per seat with a free plan; heavy tracing costs extra.",
   },
 
   "agentops/sap-joule-agents": {
@@ -3942,7 +3942,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Prepurchased AI units expire after 12 months",
       "Agentic runs burn 3–8x more units than copilot chat",
     ],
-    bottomLine: "Agents burn AI units 3–8x faster than copilot chat — model consumption before committing units.",
+    bottomLine: "Charged in AI units; estimate your use before you commit.",
   },
 
   "agentops/serval": {
@@ -3957,24 +3957,23 @@ export const pricingData: Record<string, PricingInfo> = {
       "Employee/end-user count served by the help desk",
       "Scope: help desk + access management + automation modules",
     ],
-    bottomLine: "Demo-gated quotes only; the all-in ITSM-replacement pitch means migration effort dwarfs license.",
+    bottomLine: "Quotes only, after a demo.",
   },
 
   "agentops/sana-ai": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
-    startingPrice: "$30/user/month (legacy Sana Team tier; free tier capped at 5 members)",
+    transparency: "contact-sales",
     typicalACV: "$50K–$300K for enterprise knowledge + agent deployments",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Seat count on legacy Sana tiers",
       "Workday Flex Credit commitments post-acquisition ($1.1B, closed Nov 2025)",
       "Enterprise knowledge/agent scope",
     ],
-    bottomLine: "Sana's $30/seat era is closing — Workday buyers now fund agents via Flex Credit commitments.",
+    bottomLine: "Quotes only. Now sold as Sana from Workday.",
   },
 
   "agentops/oracle-ai-agent-studio": {
@@ -4007,7 +4006,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Agent count and run volume across Illuminate agents",
       "Top-up credit purchases as adoption grows",
     ],
-    bottomLine: "Credits come 'free' in your subscription — until agent adoption forces annual top-ups.",
+    bottomLine: "Some credits are free each year; more must be bought as a yearly amount.",
   },
 
   "agentops/kognitos": {
@@ -4017,14 +4016,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "Est. $50K–$250K for mid-market automation programs",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Automation/process run volume",
       "Document-processing complexity",
       "Direct contract vs AWS Marketplace PAYG",
     ],
-    bottomLine: "PAYG entry via AWS Marketplace undercuts RPA maintenance; direct enterprise deals are quote-only.",
+    bottomLine: "You can start for free; larger deals are quoted.",
   },
 
   "agentops/emergence-ai": {
@@ -4040,23 +4039,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment mode: cloud, VPC, or on-prem",
       "Agent/data-pipeline scale (CRAFT)",
     ],
-    bottomLine: "Private-preview pricing still forming — expect value-based deals; pilot before committing.",
+    bottomLine: "No published prices.",
   },
 
   "agentops/composio": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$29/month (200K tool calls); free tier 20K calls/month",
+    startingPrice: "Free (10,000 tool calls/month); Standard $18/seat/month announced",
     typicalACV: "$348–$100K — mostly self-serve; enterprise VPC/SLA deals reach six figures",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Tool-call volume (overage $0.249–$0.299 per 1K)",
-      "Enterprise: VPC/on-prem deployment, SLA, SOC 2",
+      "Number of seats",
+      "Tool calls: 10,000 per seat, then $0.001 each",
+      "Enterprise plan is quoted",
     ],
-    bottomLine: "Rare public pricing in agent infra: $29/mo covers 200K tool calls — enterprise adds VPC and SLA.",
+    bottomLine: "Free plan to start; a per-seat plan is listed as coming soon.",
   },
 
   "agentops/sema4-ai": {
@@ -4065,36 +4065,35 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "Est. $100K–$400K for back-office agent deployments",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "hybrid"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Agent count and workflow/document volume",
       "Enterprise controls vs free open-source Robocorp stack",
     ],
-    bottomLine: "Open-source Robocorp base is free; the enterprise agent platform is a quote-driven sale.",
+    bottomLine: "Quotes only, based on usage.",
   },
 
   "agentops/lyzr": {
-    pricingModel: "consumption",
+    pricingModel: "enterprise-license",
     transparency: "public-list",
-    startingPrice: "$0.08/agent run (cloud); $0.03/run self-hosted VPC",
+    startingPrice: "From $250,000/year (Agent Studio, on-premises)",
     typicalACV: "$10K–$150K depending on agent-run volume",
     marketSegment: ["smb", "mid-market", "enterprise"],
-    deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: true,
+    deploymentModel: ["on-prem"],
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Agent-run volume ($0.03 VPC vs $0.08 cloud)",
-      "LLM and compute costs billed separately",
-      "Enterprise support and compliance add-ons",
+      "Products licensed: $250,000 to $500,000 a year each",
+      "How many agents run, and how complex they are",
+      "Your own hardware and AI models",
     ],
-    bottomLine: "Transparent per-run pricing, but LLMs bill separately — model total per-workflow economics.",
+    bottomLine: "Now sold as yearly on-premises licenses, aimed at large companies.",
   },
 
   "agentops/invgate": {
     pricingModel: "per-seat",
-    transparency: "public-list",
-    startingPrice: "$1,499/year (Starter, 5 agents); Pro $500/agent/year",
+    transparency: "contact-sales",
     typicalACV: "$10K–$75K for typical 20–100 technician orgs; Enterprise from $12K/year",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas", "on-prem"],
@@ -4105,7 +4104,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Tier: Starter / Pro / Enterprise ($12K+/yr floor)",
       "AI Hub + Virtual Service Agent bundled, no AI surcharge",
     ],
-    bottomLine: "Honest per-agent pricing with AI included — among the cheapest agentic ITSM entry points.",
+    bottomLine: "No published prices found, but there is a 30-day trial.",
   },
 
   "agentops/ai21-maestro": {
@@ -4121,6 +4120,6 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment: SaaS vs Amazon VPC",
       "Enterprise support terms",
     ],
-    bottomLine: "Usage-based and quote-only; the pitch is cost recovery via routing — demand baseline benchmarks.",
+    bottomLine: "Quotes only; AI21 gives $10 in free credits to try its models.",
   },
 };
