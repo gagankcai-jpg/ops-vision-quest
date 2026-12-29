@@ -120,7 +120,7 @@ export const profiledVendorKeys: ReadonlySet<string> = new Set([
   "aiops/mezmo",
   "aiops/middleware-io",
   "aiops/opsview",
-  "aiops/squadcast",
+  "aiops/solarwinds-incident-response",
   "aiops/opslevel",
   "aiops/cortex",
   "aiops/port",
@@ -149,7 +149,6 @@ export const profiledVendorKeys: ReadonlySet<string> = new Set([
   "aiops/braintrust",
   "aiops/logz-io",
   "aiops/openobserve",
-  "aiops/highlight-run",
   "itom/cimpl",
   "itom/setyl",
   "itom/1e",
@@ -509,5 +508,6 @@ export const profiledVendorKeys: ReadonlySet<string> = new Set([
   "agentops/xops",
   "secops/xbow",
   "secops/7ai",
-  "secops/noma-security"
+  "secops/noma-security",
+  "aiops/insightfinder"
 ]);

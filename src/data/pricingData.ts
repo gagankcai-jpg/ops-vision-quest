@@ -1086,6 +1086,37 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "Free tier to try the AI SRE; production use means a sales-quoted plan.",
   },
 
+  "aiops/insightfinder": {
+    pricingModel: "consumption",
+    transparency: "public-list",
+    startingPrice: "$2.50 per core/month ($250 minimum)",
+    marketSegment: ["mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "medium",
+    keyPricingDrivers: [
+      "Number of cores monitored",
+      "AI model monitoring is billed separately, by usage",
+    ],
+    bottomLine: "Clear entry price with a 30-day trial; size AI monitoring separately.",
+  },
+
+  "aiops/solarwinds-incident-response": {
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "$15/user/month (billed annually)",
+    marketSegment: ["smb", "mid-market", "enterprise"],
+    deploymentModel: ["saas"],
+    freeTrialOrTier: true,
+    tcoBadge: "low",
+    keyPricingDrivers: [
+      "Number of users on call",
+      "Extra SMS and calls on the Pro plan",
+      "AI features need the custom-priced Enterprise plan",
+    ],
+    bottomLine: "Low cost per user; check which plan has the alert grouping you need.",
+  },
+
   // ── ITOM Established ─────────────────────────────────────────────────────
 
   "itom/ivanti": {

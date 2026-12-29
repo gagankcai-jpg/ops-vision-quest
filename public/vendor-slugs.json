@@ -117,7 +117,7 @@
   "aiops/mezmo",
   "aiops/middleware-io",
   "aiops/opsview",
-  "aiops/squadcast",
+  "aiops/solarwinds-incident-response",
   "aiops/opslevel",
   "aiops/cortex",
   "aiops/port",
@@ -146,7 +146,6 @@
   "aiops/braintrust",
   "aiops/logz-io",
   "aiops/openobserve",
-  "aiops/highlight-run",
   "itom/cimpl",
   "itom/setyl",
   "itom/1e",
@@ -506,5 +505,6 @@
   "agentops/xops",
   "secops/xbow",
   "secops/7ai",
-  "secops/noma-security"
+  "secops/noma-security",
+  "aiops/insightfinder"
 ]

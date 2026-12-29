@@ -36,5 +36,25 @@
     "date": "2026-11-17",
     "text": "Achieved FedRAMP Class C (Moderate) certification, opening sales to US federal agencies",
     "url": "https://torq.io/news/torq-fedramp/"
+  },
+  {
+    "vendor": "aiops/insightfinder",
+    "date": "2026-04-16",
+    "text": "Raised a $15M Series B led by Yu Galaxy, bringing total funding to $35M",
+    "url": "https://techcrunch.com/2026/04/16/insightfinder-raises-15m-to-help-companies-figure-out-where-ai-agents-go-wrong"
+  },
+  {
+    "vendor": "aiops/solarwinds-incident-response",
+    "date": "2026-03-31",
+    "text": "Squadcast was renamed SolarWinds Incident Response",
+    "url": "https://support.squadcast.com",
+    "site_event": "Mar 2026: Squadcast became SolarWinds Incident Response"
+  },
+  {
+    "vendor": "aiops/insightfinder",
+    "date": "2026-07-07",
+    "text": "Launched ARI Mobile, its operational AI agent for iOS and Android",
+    "url": "https://sdtimes.com/mobile/insightfinder-launches-ari-mobile-putting-an-action-capable-operational-ai-agent-in-engineers-pockets/",
+    "site_event": "Jul 2026: Launched ARI Mobile, an AI agent for handling incidents from a phone"
   }
 ]

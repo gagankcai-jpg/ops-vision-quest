@@ -6150,57 +6150,52 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Integration with AI/ML anomaly detection and automated remediation workflows"
     ]
   },
-  "aiops/squadcast": {
-    "competitiveEdge": "On-call and reliability workflow orchestration with a significant share growth leveraging incident complexity across modern stacks.",
+  "aiops/solarwinds-incident-response": {
+    "competitiveEdge": "Published prices from $15 a user, with on-call and incident response tied into SolarWinds monitoring.",
     "swot": {
       "strengths": [
-        "Rapid growth (+a significant share YoY) validates strong market demand for on-call and incident orchestration tooling",
-        "Tight integration with observability stacks (Datadog, Prometheus, Splunk); minimal context switching",
-        "Global on-call scheduling with complex escalation rules; appeals to round-the-clock SRE teams"
+        "Public pricing: $15 or $24 per user a month, billed annually",
+        "Connects to common monitoring tools, including Datadog, Prometheus and Splunk",
+        "On-call schedules with detailed escalation rules for round-the-clock teams",
+        "Sold and supported by SolarWinds, a large IT management vendor"
       ],
       "weaknesses": [
-        "Limited brand recognition outside observability/incident response community; awareness trails PagerDuty and OpsGenie",
-        "Smaller total addressable market than full observability platforms; relies on ecosystem partnerships for growth",
-        "Automation and ML capabilities less developed; root cause analysis and intelligent escalation lag leaders"
+        "Best known under its old name, Squadcast",
+        "AI incident summaries and alert grouping are only in the Enterprise plan",
+        "Roadmap now depends on SolarWinds priorities"
       ],
       "opportunities": [
-        "Incident surge post-COVID remote-first ops; on-call tool consolidation favors new entrants with modern APIs",
-        "Enterprises consolidating observability and incident stacks around few vendors; Squadcast can win workflow layer",
-        "Developer experience and self-service on-call management growing as SRE practices democratize"
+        "Selling on-call to existing SolarWinds monitoring customers",
+        "Teams leaving Opsgenie need a new on-call tool"
       ],
       "threats": [
-        "PagerDuty and OpsGenie large and well-funded; investing in AI and consolidating incident management ecosystems",
-        "Open-source on-call tools and scheduling logic reducing differentiation; commoditization of basic escalation",
-        "Datadog and New Relic bundling incident management features; ecosystem vendors losing independence leverage"
+        "PagerDuty, incident.io and Rootly compete for the same buyers",
+        "Datadog and New Relic bundle incident management"
       ]
     },
     "userLikes": [
-      "Lightweight and fast implementation; teams up and running with on-call schedules within days",
-      "Clean API and webhook ecosystem; developers can customize escalation logic without vendor lock-in",
-      "Customer success and retention strong; product roadmap visibly influenced by user feedback"
+      "Quick to set up; on-call schedules running within days",
+      "Clean API and webhooks for custom escalation rules"
     ],
     "userComplaints": [
-      "Limited native integrations compared to PagerDuty; teams often write custom webhooks to connect observability tools",
-      "Mobile app experience lags competitors; on-call notifications and actions less seamless than PagerDuty",
-      "Advanced features like game days and chaos orchestration are gaps; appeals less to very large enterprises"
+      "Fewer ready-made integrations than PagerDuty",
+      "Mobile app trails competitors"
     ],
     "customerProfile": {
       "segments": [
-        "Rapidly growing tech companies (Series B-D) hiring dedicated SRE/platform teams",
-        "Startups and scale-ups with distributed engineering teams managing critical services",
-        "Organizations adopting SRE and modern DevOps practices"
+        "SRE and platform teams",
+        "Existing SolarWinds customers"
       ],
-      "typicalBuyer": "SRE Lead or Incident Commander driving reliability tooling standardization",
+      "typicalBuyer": "SRE Lead or IT Operations Manager",
       "topUseCases": [
-        "Round-the-clock on-call scheduling with complex escalation and handoff rules",
-        "Incident routing and enrichment using alert context from observability tools",
-        "On-call cost tracking and capacity planning to optimize team utilization"
+        "Round-the-clock on-call scheduling",
+        "Routing and grouping alerts",
+        "Incident response and status updates"
       ]
     },
     "futureAreas": [
-      "Autonomous incident response and self-healing integrations leveraging observability and infrastructure automation",
-      "Intelligent escalation powered by ML/AI to predict required expertise based on incident type and history",
-      "Developer experience improvements (mobile, Slack-first interfaces) to reach engineers beyond traditional SRE orgs"
+      "Closer ties with SolarWinds Observability",
+      "More AI help with alert grouping and summaries"
     ]
   },
   "aiops/opslevel": {
@@ -7643,58 +7638,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Mature enterprise features (RBAC, audit, compliance) to compete with Splunk/Datadog in large orgs.",
       "Build managed SaaS service to capture revenue while maintaining open-source credibility.",
       "Expand to APM, LLMOps, and AI infrastructure observability to broaden use-case coverage."
-    ]
-  },
-  "aiops/highlight-run": {
-    "competitiveEdge": "Open-source full-stack monitoring with session replay and error tracking; YC-backed developer-led alternative to Datadog.",
-    "swot": {
-      "strengths": [
-        "YC-backed brand and open-source positioning appeal to developer-led buying and community adoption.",
-        "Session replay + error tracking addresses frontend observability gap better than infrastructure-focused tools.",
-        "Developer-first UX and simple onboarding reduce friction vs. enterprise-heavyweight incumbents."
-      ],
-      "weaknesses": [
-        "Narrow vertical (web frontend) vs. full-stack observability; lacks backend, infrastructure, and APM.",
-        "Early-stage revenue and profitability unclear; venture-backed business model creates exit dependency.",
-        "Limited brand awareness outside developer communities; difficult to displace incumbents at enterprises."
-      ],
-      "opportunities": [
-        "Frontend observability explosion as user experience becomes differentiator for web/mobile apps.",
-        "Session replay + error tracking + infrastructure monitoring partnership/acquisition by larger platforms.",
-        "Expand to mobile, backend, and infrastructure to become more horizontal observability platform."
-      ],
-      "threats": [
-        "Datadog, New Relic, and Sentry rapidly adding session replay and frontend monitoring features.",
-        "Open-source alternatives (Sentry, Logrocket) provide mature competing solutions with lower cost.",
-        "Larger vendors can bundle frontend monitoring into broader observability platforms at scale."
-      ]
-    },
-    "userLikes": [
-      "Session replay significantly shortens time to diagnosis for frontend bugs and user experience issues.",
-      "Lightweight SDKs and async payload delivery minimize performance impact on web applications.",
-      "Open-source and developer-friendly pricing appeal to startups and cost-conscious teams."
-    ],
-    "userComplaints": [
-      "Limited backend APM and infrastructure monitoring; requires additional tools for full observability.",
-      "Session replay storage costs can escalate with high-traffic applications; pricing model unclear at scale.",
-      "Immature alerting and runbook automation compared to Datadog; better for debugging than on-call response."
-    ],
-    "customerProfile": {
-      "segments": [
-        "Web/SaaS startups and mid-market companies prioritizing user experience and developer efficiency.",
-        "Engineering teams at digital-native businesses with modern frontend stacks."
-      ],
-      "typicalBuyer": "Frontend Engineer, Full-Stack Engineer, or Developer Productivity Lead responsible for frontend reliability.",
-      "topUseCases": [
-        "Session replay and error tracking to debug complex user experience issues and JavaScript errors.",
-        "Frontend performance monitoring (Core Web Vitals, custom metrics) to optimize user experience.",
-        "Error aggregation and alerting to catch frontend bugs before customers report them."
-      ]
-    },
-    "futureAreas": [
-      "Expand backend APM and infrastructure monitoring to become full-stack observability platform.",
-      "Develop mobile app monitoring (iOS/Android) and cross-platform session replay.",
-      "Build on-call and incident management features to compete with Datadog for operations teams."
     ]
   },
   "itom/cimpl": {
@@ -27432,6 +27375,52 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "futureAreas": [
       "Protection for coding agents",
       "Access control for agent identities"
+    ]
+  },
+  "aiops/insightfinder": {
+    "competitiveEdge": "Predicts incidents before they hit, and traces AI model problems back to the infrastructure behind them.",
+    "swot": {
+      "strengths": [
+        "Named customers include UBS, NBCUniversal, Lenovo, Dell, Google Cloud and Comcast",
+        "Covers IT systems and AI models together, so it can link faults across both",
+        "Says revenue more than tripled in the past year",
+        "Publishes prices, which is rare for this kind of platform"
+      ],
+      "weaknesses": [
+        "Fewer than 30 people, with its first sales and marketing hires still being made",
+        "Almost no independent user reviews",
+        "Prediction accuracy figures are its own"
+      ],
+      "opportunities": [
+        "Large companies putting AI agents into production need to monitor them",
+        "Dell helps deploy it for large customers"
+      ],
+      "threats": [
+        "Datadog and Dynatrace are adding AI monitoring",
+        "AI SRE startups such as Resolve AI and Traversal have raised far more"
+      ]
+    },
+    "userLikes": [
+      "No public reviews found yet on G2, Gartner or AWS"
+    ],
+    "userComplaints": [
+      "No public reviews found yet; ask for customer references"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Fortune 500 companies",
+        "Enterprises running AI models in production"
+      ],
+      "typicalBuyer": "VP IT Operations or Head of SRE",
+      "topUseCases": [
+        "Predicting outages before users notice",
+        "Finding the root cause of incidents",
+        "Detecting AI model drift and failures"
+      ]
+    },
+    "futureAreas": [
+      "AI agent that fixes problems with approval (ARI)",
+      "Handling incidents from a phone (ARI Mobile)"
     ]
   },
 };

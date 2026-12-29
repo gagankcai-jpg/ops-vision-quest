@@ -21,5 +21,7 @@
   "vendor/agentops/tektonic-ai": "market/agentops",
   "vendor/secops/armorblox": "market/secops",
   "vendor/secops/revelstoke": "vendor/secops/arctic-wolf",
-  "vendor/secops/oort": "market/secops"
+  "vendor/secops/oort": "market/secops",
+  "vendor/aiops/highlight-run": "market/aiops",
+  "vendor/aiops/squadcast": "vendor/aiops/solarwinds-incident-response"
 }
