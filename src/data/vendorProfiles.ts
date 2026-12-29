@@ -4525,7 +4525,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "weaknesses": [
         "Open-source positioning attracts security teams but complicates commercial support and monetization",
         "Deep packet inspection requires network tap/mirror infrastructure, limiting deployment in some architectures",
-        "Smaller scale ($350M+ valuation) vs. well-funded XDR/EDR incumbents"
+        "Smaller than the big XDR vendors: valued at $900M in 2024"
       ],
       "opportunities": [
         "Expansion into behavioral threat hunting and AI-driven anomaly detection on network telemetry",
@@ -8679,7 +8679,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Modern, API-first incident management platform purpose-built for cloud-native organizations with high velocity.",
     "swot": {
       "strengths": [
-        "Strong funding valuation ($160M) and high growth (+120% YoY) demonstrate market momentum",
+        "Raised a $62M Series B in April 2025 at a reported valuation of about $400M",
         "Cloud-native positioning aligns with where enterprise IT innovation is accelerating fastest",
         "API-first architecture enables deep integration and customization without UI friction"
       ],
@@ -10385,7 +10385,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Datadog and Dynatrace offering Grafana-compatible APIs to reduce differentiation",
         "Cloud provider native tools (AWS CloudWatch, Azure Monitor) improving for AWS/Azure-native teams",
         "VictoriaMetrics and other OSS alternatives competing on Prometheus compatibility",
-        "$6B valuation creates pressure for aggressive revenue growth that may conflict with OSS ethos",
+        "Reported $9B valuation adds pressure to grow revenue, which may conflict with its open-source ethos",
       ],
     },
     userLikes: [
@@ -12009,7 +12009,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "AI hyperautomation spans both SecOps and IT operations — rare cross-domain capability",
         "No-code / low-code automation builder that security and IT teams can use without developer support",
         "500+ pre-built integrations covering security tools, ITSM, and cloud platforms",
-        "Strong growth (+120% YoY) and $500M valuation validating cross-domain hyperautomation thesis",
+        "Raised a $140M Series D in January 2026 at a $1.2B valuation",
         "Proven at Fortune 500: enterprise-grade reliability with strong customer references",
       ],
       weaknesses: [
@@ -12617,7 +12617,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "AI-powered hyperautomation: AI suggests, optimizes, and builds security playbooks automatically",
         "Fastest time-to-automation in the market: security teams launch workflows in hours not weeks",
         "Strong enterprise scale: handling high-volume, mission-critical security automation at Fortune 500",
-        "$500M valuation with strong growth validates product-market fit in enterprise security ops",
+        "Raised a $140M Series D in January 2026 at a $1.2B valuation",
         "Cross-domain vision: same platform expanding from SecOps to IT operations",
       ],
       weaknesses: [
@@ -21572,7 +21572,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   "agentops/serval": {
     competitiveEdge: "AI agent workforce that autonomously resolves 50%+ of IT tickets and becomes the system of record.",
     swot: {
-      strengths: ["AI-native architecture resolves help desk tickets end-to-end", "Customers report 50-80% ticket automation rates", "Unifies help desk, access mgmt, and automation", "Sequoia-backed $1B valuation signals strong momentum", "Expanding beyond IT into HR, legal, and finance"],
+      strengths: ["AI-native architecture resolves help desk tickets end-to-end", "Customers report 50-80% ticket automation rates", "Unifies help desk, access mgmt, and automation", "Raised a $150M Series C led by Sequoia in October 2026 at a $3B valuation", "Expanding beyond IT into HR, legal, and finance"],
       weaknesses: ["Young product with limited long-term track record", "Enterprise feature depth still maturing vs incumbents", "Small partner and integration ecosystem", "Pricing and ROI less proven at large scale"],
       opportunities: ["Replace legacy ITSM as primary system of record", "Cross-department expansion into HR/finance/legal", "Ride enterprise agentic automation wave", "Land-and-expand from IT into the full org"],
       threats: ["ServiceNow and incumbents adding native AI agents", "Crowded agentic ITSM field with funded rivals", "Enterprise trust barriers for autonomous actions", "Macro pressure on new-vendor IT budgets"],
@@ -21677,7 +21677,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       strengths: ["Massive OSS adoption and developer mindshare across the agent ecosystem", "LangGraph enables single, multi-agent, and hierarchical control flows in one framework", "LangSmith adds tracing, evaluation, and deployment for production agents", "Model- and tool-agnostic; avoids lock-in to any single LLM provider", "Used by a large share of Fortune 500 teams; strong community and integrations"],
       weaknesses: ["Framework breadth brings complexity and a real learning curve", "Frequent API churn has frustrated teams across versions", "Abstractions can feel heavy for simple use cases", "Build-it-yourself model needs more in-house engineering than packaged suites"],
       opportunities: ["Convert OSS users to paid LangSmith/Platform seats as agents go to production", "No-code agent builder broadens reach beyond core developers", "Standardize enterprise agent observability and evaluation", "Position as neutral layer above ERP-vendor agent silos"],
-      threats: ["ERP and cloud vendors bundling agent tooling into existing suites", "Competing frameworks (CrewAI, AutoGen, vendor SDKs) fragment mindshare", "OSS-to-revenue conversion risk at a $1.25B valuation", "Foundation-model vendors shipping native agent orchestration"],
+      threats: ["ERP and cloud vendors bundling agent tooling into existing suites", "Competing frameworks (CrewAI, AutoGen, vendor SDKs) fragment mindshare", "Must turn open-source users into revenue to justify a $3B valuation", "Foundation-model vendors shipping native agent orchestration"],
     },
     userLikes: ["Flexibility to compose any model, tool, or data source", "LangSmith tracing makes opaque agent behavior debuggable", "Huge ecosystem of integrations and examples", "Active community and rapid feature velocity"],
     userComplaints: ["Breaking changes and unstable APIs across releases", "Documentation lags fast-moving features", "Overhead and indirection for straightforward tasks"],
