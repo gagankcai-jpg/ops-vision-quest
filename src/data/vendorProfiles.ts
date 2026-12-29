@@ -11576,7 +11576,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
 
 
   "rpa/n8n": {
-    competitiveEdge: "n8n is the only enterprise workflow automation platform with a fully open-source self-hosted option — giving technical teams the ability to deploy it inside their own infrastructure with zero data leaving their network, at a fraction of Zapier's cost.",
+    competitiveEdge: "Technical teams can run it on their own servers, add code and keep data inside their own network.",
     swot: {
       strengths: [
         "Source code is available, and you can self-host for free to keep data in your own network",
@@ -19861,7 +19861,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Training a custom model in hours vs. weeks — the 50-example threshold is genuinely achievable",
       "End-to-end workflow eliminates the need for separate RPA to route extracted document data",
       "ERP integration quality for QuickBooks and NetSuite is best-in-class for mid-market IDP",
-      "Pricing transparency — straightforward per-page model without enterprise licensing complexity",
+      "Published prices, with free credits to try it before buying",
     ],
     userComplaints: [
       "Accuracy on low-quality scans requires more training examples than advertised",
@@ -20053,10 +20053,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
   "rpa/decisions": {
-    competitiveEdge: "ProcessMaker is the most developer-friendly low-code BPM and workflow automation platform — its open architecture and REST API-first design enable technical teams to embed enterprise-grade workflow automation directly into existing applications and systems without the proprietary lock-in of enterprise BPM platforms.",
+    competitiveEdge: "Low-code workflow with an API-first design, so teams can build automation into their own applications.",
     swot: {
       strengths: [
-        "Open-source edition enables developer evaluation without vendor approval or licensing discussion",
+        "Publishes a starting price and does not charge per user",
         "REST API-first architecture integrates workflow into any application without middleware",
         "Intelligent Automation platform combines workflow, RPA, and AI in a unified product",
         "Form designer and task manager purpose-built for business-user workflow participation",
@@ -20072,24 +20072,22 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Low-code workflow embedded in SaaS applications as an OEM automation engine",
         "GenAI workflow generation enabling natural-language process design",
         "Expansion into regulated industries (financial services, healthcare) needing auditable workflow",
-        "Open-source community growth driving enterprise evaluation and eventual commercial conversion",
+        "Selling the wider Decisions product to former ProcessMaker customers",
       ],
       threats: [
         "Microsoft Power Automate and ServiceNow Flow Designer competing in developer-friendly workflow",
         "Appian and Pega competitive in enterprise BPM at larger deal sizes",
         "Low-code platforms (OutSystems, Mendix) adding workflow automation capabilities",
-        "Open-source workflow engines (Camunda, Activiti) reducing ProcessMaker's OSS differentiation",
+        "Workflow engines such as Camunda and Activiti appeal to developer teams",
       ],
     },
     userLikes: [
       "API-first design integrates cleanly into existing applications without enterprise BPM complexity",
-      "Open-source edition provides zero-risk evaluation before commercial discussion",
       "Form builder quality enables business users to create approval workflows without developer involvement",
       "On-premises deployment option valued by compliance teams with data residency requirements",
     ],
     userComplaints: [
       "AI/ML automation capabilities require significant development to match Appian or Pega",
-      "Community support quality for open-source tier is inconsistent",
       "Integration with legacy enterprise systems requires custom connector development",
     ],
     customerProfile: {
@@ -20104,7 +20102,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     futureAreas: [
       "GenAI workflow generation enabling natural-language process design without modeling expertise",
       "Agentic process automation with AI decision-making in workflow branches",
-      "Expanded RPA integration as a headless automation engine for ProcessMaker workflows",
+      "Expanded RPA integration as a headless automation engine for Decisions workflows",
       "Low-code marketplace with pre-built industry workflow templates to accelerate deployment",
     ],
   },

@@ -399,7 +399,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Studio Developer and Orchestrator seat licenses",
       "AI Center / Document Understanding add-on credits",
     ],
-    bottomLine: "RPA market leader pricing — scale past $500K or face ROI challenges.",
+    bottomLine: "Free and low-cost plans to start; larger rollouts are quoted.",
   },
 
   "rpa/microsoft-power-automate": {
@@ -416,7 +416,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "AI Builder credits for document intelligence",
       "Hosted RPA add-on for unattended desktop automation",
     ],
-    bottomLine: "Best value for Microsoft shops — RPA at a fraction of UiPath's cost.",
+    bottomLine: "Low published price per user; best value if you already use Microsoft 365.",
   },
 
   "rpa/automation-anywhere": {
@@ -432,7 +432,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "AI processing units (APU) for cognitive automation tasks",
       "IQ Bot document AI licensed per page/transaction",
     ],
-    bottomLine: "Cloud-native RPA — enterprise deals require significant investment.",
+    bottomLine: "Quotes only, but the Community Edition is free.",
   },
 
   "rpa/ss-c-blue-prism": {
@@ -441,14 +441,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$150K–$1M for regulated enterprise",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Digital Worker license count and execution type",
       "Control Room licenses for centralized management",
       "Blue Prism Cloud hosting fees on top of platform license",
     ],
-    bottomLine: "Premium pricing for regulated industries — governance features justify cost at scale.",
+    bottomLine: "Quotes only, with a 30-day trial.",
   },
 
   "rpa/appian": {
@@ -472,20 +472,20 @@ export const pricingData: Record<string, PricingInfo> = {
   ══════════════════════════════════════════════════════════════════════════ */
 
   "rpa/lindy-ai": {
-    pricingModel: "consumption",
+    pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Free (limited tasks); from $49/month (Pro)",
+    startingPrice: "From $49.99/user/month (Team); $50 in free starter credits",
     typicalACV: "$1K–$20K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Automation task count and AI model calls per month",
-      "Number of connected apps and integrations",
-      "Agent concurrency in higher tiers",
+      "Number of active users",
+      "Extra credits: $10 per 1,000",
+      "Starter credits expire after 7 days",
     ],
-    bottomLine: "Consumer-friendly pricing — accessible to individuals and small teams.",
+    bottomLine: "Published price per user, with credits shared across the team.",
   },
 
 
@@ -503,25 +503,25 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of active workflows and team size",
       "Custom node development and enterprise support costs",
     ],
-    bottomLine: "Lowest TCO in class — self-hosted option eliminates licensing cost entirely.",
+    bottomLine: "Free to run on your own servers; the cloud version has published prices.",
   },
 
 
   "rpa/activepieces": {
     pricingModel: "open-source-plus",
     transparency: "public-list",
-    startingPrice: "Free (open-source self-hosted); cloud from $199/month",
+    startingPrice: "Free (self-hosted, or 1,000 cloud credits/month); from $20/month",
     typicalACV: "$0–$10K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas", "on-prem"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Cloud task volume in hosted plans",
-      "Number of team members and workspaces",
-      "Premium piece (connector) access in higher tiers",
+      "Monthly credits: 10,000 on Plus, 50,000 on Team",
+      "Team plan costs $200 a month",
+      "Extra credits cost $0.007 each",
     ],
-    bottomLine: "True OSS alternative to Zapier/Make — zero licensing cost self-hosted.",
+    bottomLine: "Free to self-host, with low flat monthly prices in the cloud.",
   },
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -1495,14 +1495,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$200K–$2M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "very-high",
     keyPricingDrivers: [
       "Named and concurrent user licensing tiers",
       "Case volume and process execution counts",
       "Platform modules: BPM, CRM, DPA, low-code app development",
     ],
-    bottomLine: "Strategic platform investment — TCO is high but justified for enterprises unifying BPM, CRM, and AI on one stack.",
+    bottomLine: "Quotes only, but there is a free platform trial.",
   },
 
   "rpa/celonis": {
@@ -1518,7 +1518,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of process apps and Actions deployed",
       "Connectors to SAP, Oracle, Salesforce, ServiceNow systems",
     ],
-    bottomLine: "Premium for enterprise process mining — ROI measured in ERP efficiency gains, typically 6–18 month payback.",
+    bottomLine: "Quotes only; aimed at large companies.",
   },
 
   "rpa/tungsten-automation": {
@@ -1534,13 +1534,12 @@ export const pricingData: Record<string, PricingInfo> = {
       "Document processing volume for intelligent capture modules",
       "TotalAgility BPM user and case volume licensing",
     ],
-    bottomLine: "Strong for document-heavy automation — module complexity requires careful scoping to avoid license sprawl.",
+    bottomLine: "Quotes only; choose modules carefully, since each adds cost.",
   },
 
   "rpa/nintex": {
     pricingModel: "per-seat",
     transparency: "contact-sales",
-    startingPrice: "Contact sales (Pro from ~$25K/year)",
     typicalACV: "$30K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -1551,7 +1550,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Document generation and e-signature volume",
       "Nintex RPA bot runtime and attended automation seats",
     ],
-    bottomLine: "Mid-market process automation at accessible price — Microsoft 365 and Salesforce integration is key differentiator.",
+    bottomLine: "Quotes only, with a 30-day trial.",
   },
 
   "rpa/sap-build-process": {
@@ -1560,14 +1559,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$100K–$1M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "very-high",
     keyPricingDrivers: [
-      "SAP BTP credits consumed by process automation workloads",
-      "Bundling with existing SAP S/4HANA, SuccessFactors, or Ariba licenses",
-      "Number of workflow and RPA bot executions",
+      "Advanced users, who build workflows",
+      "Standard users, who take part in them",
+      "Automation licenses, attended or unattended",
     ],
-    bottomLine: "Compelling for SAP-heavy enterprises — licensing bundled into BTP credits, but consumption needs careful monitoring.",
+    bottomLine: "Usage-based through SAP's cloud platform, with a free trial.",
   },
 
   // ── RPA Startups ─────────────────────────────────────────────────────────
@@ -1590,7 +1589,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Annual billing is cheaper than monthly",
       "Enterprise controls are quoted separately",
     ],
-    bottomLine: "Free Basic plan and low seat prices; enterprise features need a quote.",
+    bottomLine: "Free for up to 10 guides, with published prices per seat.",
   },
 
   "rpa/happyrobot": {
@@ -1651,18 +1650,17 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "rpa/gumloop": {
     pricingModel: "consumption",
-    transparency: "public-list",
-    startingPrice: "$37/month (Pro)",
+    transparency: "contact-sales",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Credits used beyond the 20,000 monthly allowance",
-      "Unused credits do not roll over",
-      "Enterprise security features are custom-priced",
+      "Credits included in your contract",
+      "Orchestration fee, set by quote",
+      "Seats and teams are unlimited",
     ],
-    bottomLine: "Low entry price with unlimited seats; heavy AI steps burn credits fast.",
+    bottomLine: "Only an Enterprise plan is listed now, by quote.",
   },
 
   "rpa/oro-labs": {
@@ -1681,8 +1679,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "rpa/reducto": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "Free $150 usage, then pay as you go",
+    transparency: "public-list",
+    startingPrice: "Free ($150 of usage); then from $1 per 1,000 pages",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
@@ -1692,7 +1690,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Growth plan adds volume discounts by quote",
       "Zero data retention is a Growth feature",
     ],
-    bottomLine: "Easy to trial on credits; high page volumes need a negotiated rate.",
+    bottomLine: "Published pay-as-you-go rates; the price depends on how each page is processed.",
   },
 
   "rpa/dify-ai": {
@@ -2462,12 +2460,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Document Intelligence and AI capabilities require separate module licensing",
       "Value tied to ServiceNow investment — limited standalone ROI",
     ],
-    bottomLine: "Cost-effective for existing ServiceNow customers — near-free with licensed bot capacity; poor value standalone.",
+    bottomLine: "Quotes only; makes sense if you already run ServiceNow.",
   },
 
   "rpa/ibm-rpa": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "From $981/month",
     typicalACV: "$80K–$600K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem"],
@@ -2478,7 +2477,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "watsonx AI capabilities require additional IBM Cloud consumption pricing",
       "Enterprise support tier required for production SLA guarantees",
     ],
-    bottomLine: "Premium justified mainly by watsonx AI and mainframe automation — expensive for general RPA vs UiPath or Microsoft.",
+    bottomLine: "Published starting price, with a 30-day trial.",
   },
 
 
@@ -2495,23 +2494,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Capture and OCR processing volumes affect variable cost",
       "Professional services required for integration and deployment",
     ],
-    bottomLine: "High but justified for content-heavy enterprises wanting ECM + RPA in one governed platform — cuts separate ECM cost.",
+    bottomLine: "Quotes only; suits companies that also need document management.",
   },
 
   "rpa/laserfiche": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
+    transparency: "public-list",
+    startingPrice: "From $73/user/month, billed yearly (5+ users)",
     typicalACV: "$15K–$150K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Named user licensing for full users; read-only and public portal users priced differently",
-      "Repository storage priced separately above base licence volume",
-      "Professional services for records management configuration required",
+      "Number of users: plans start at 5, 25 and 500",
+      "Automation API calls included in each plan",
+      "Records management setup and training",
     ],
-    bottomLine: "Best value in government records plus workflow automation — mid-range price that removes separate GovRecords cost.",
+    bottomLine: "Published prices per user; the price falls to $42 from 500 users.",
   },
 
   "rpa/hyland": {
@@ -2527,7 +2527,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Epic and EHR integration connectors priced as premium add-ons",
       "Annual maintenance fees on perpetual licenses are a significant ongoing cost",
     ],
-    bottomLine: "High TCO justified for healthcare — replaces separate records management and adds Epic integration most RPA lacks.",
+    bottomLine: "Quotes only; strongest in healthcare and records-heavy work.",
   },
 
   "rpa/nice-rpa": {
@@ -2543,7 +2543,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "CXone platform subscription prerequisite adds to total acquisition cost",
       "Real-Time Guidance premium feature priced above base attended automation",
     ],
-    bottomLine: "High cost but measurably cuts agent handle time — ROI proven in contact centres; poor back-office value sans CXone.",
+    bottomLine: "Quotes only; makes most sense alongside NiCE CXone.",
   },
 
   "rpa/redwood-software": {
@@ -2559,7 +2559,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "RunMyJobs workload automation licensed per workflow job count",
       "SAP Endorsed certification commands premium pricing in SAP-specific deals",
     ],
-    bottomLine: "Premium justified only for SAP-heavy finance automation — far faster period-close than custom general-purpose RPA.",
+    bottomLine: "Quotes only; aimed at SAP and finance teams.",
   },
 
 
@@ -2570,7 +2570,7 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "rpa/fortra": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
+    transparency: "contact-sales",
     typicalACV: "$10K–$80K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["on-prem", "saas"],
@@ -2581,31 +2581,30 @@ export const pricingData: Record<string, PricingInfo> = {
       "Module add-ons for file transfer and ERP connectors",
       "Annual maintenance included in subscription pricing",
     ],
-    bottomLine: "Best value for IT batch scheduling and legacy automation — 60-70% below enterprise RPA for comparable simple work.",
+    bottomLine: "Quotes only; suits scheduling and older systems.",
   },
 
 
   "rpa/workato": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$10K/year",
+    transparency: "contact-sales",
     typicalACV: "$30K–$250K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Recipe tasks priced on consumption model; complex recipes consume more tasks",
-      "Workato Team and Business plans include connection and recipe limits",
-      "Premium connectors for ERPs and specialist tools priced as add-ons",
+      "Usage credits, shared across all products",
+      "Plan level: robotic automation needs Business or above",
+      "Add-ons and enterprise connectors",
     ],
-    bottomLine: "Best-value enterprise iPaaS for business-owned automation — above Zapier but far lower TCO than MuleSoft.",
+    bottomLine: "Quotes only, built from your plan, usage credits and add-ons.",
   },
 
   "rpa/boomi": {
     pricingModel: "consumption",
     transparency: "limited-public",
-    startingPrice: "$550/month (Professional)",
+    startingPrice: "From $99/month plus usage (pay as you go)",
     typicalACV: "$25K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "hybrid"],
@@ -2616,24 +2615,25 @@ export const pricingData: Record<string, PricingInfo> = {
       "Atom Cloud (Boomi-hosted runtime) vs customer-hosted Atom has different pricing",
       "EDI and B2B trading partner features in higher tiers",
     ],
-    bottomLine: "Mid-range iPaaS pricing with strong EDI and legacy value — 40-50% lower TCO than MuleSoft absent Anypoint needs.",
+    bottomLine: "Low published entry price with a 30-day trial; yearly plans are quoted.",
   },
 
 
   "rpa/tray-ai": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "Free ($100 starter credit); Pro from $500/month",
     typicalACV: "$30K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Operation count (workflow step executions) drives consumption-based pricing",
-      "AI model call steps billed separately from standard workflow operations",
-      "Premium connectors for enterprise ERP systems priced as add-ons",
+      "Usage credits: $1 buys 300 tasks",
+      "Document processing uses more credits",
+      "Enterprise plans are quoted",
     ],
-    bottomLine: "Competitive mid-market pricing with AI-native edge — best value for teams adopting agentic automation from day one.",
+    bottomLine: "Published prices with no charge per user; larger plans start at $2,000 a month.",
   },
 
   "rpa/make": {
@@ -2650,7 +2650,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data transfer volume billed separately above free tier allowance",
       "Enterprise SSO and advanced permissions require top Business tier",
     ],
-    bottomLine: "Most cost-effective for complex no-code workflows — 3-5x cheaper than Workato with better logic than Zapier.",
+    bottomLine: "Low published prices; good value for workflows with many steps.",
   },
 
   "rpa/zapier": {
@@ -2667,7 +2667,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Premium app connectors limited to paid tiers",
       "Team and Company plans required for multi-user governance and sharing",
     ],
-    bottomLine: "Most accessible automation entry point — free tier has real value; at scale Workato or Make become better value.",
+    bottomLine: "Easy to start for free; costs rise as you run more tasks.",
   },
 
 
@@ -3345,14 +3345,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$50K–$500K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Transaction volume (pages or documents processed per month)",
       "Document skill complexity and custom model training",
       "Deployment model: cloud vs. on-premises server licensing",
     ],
-    bottomLine: "Premium justified for mission-critical documents with financial or regulatory stakes — overkill where OCR suffices.",
+    bottomLine: "Quotes only; suits documents where mistakes are costly.",
   },
   "rpa/hyperscience": {
     pricingModel: "consumption",
@@ -3367,23 +3367,23 @@ export const pricingData: Record<string, PricingInfo> = {
       "Automation rate threshold SLA commitment",
       "Professional services for initial model training and deployment",
     ],
-    bottomLine: "Enterprise premium justified by continuous learning and high-volume accuracy — judge as a program, not per-page cost.",
+    bottomLine: "Quotes only; aimed at large document volumes.",
   },
   "rpa/nanonets": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$499/month for up to 5,000 pages",
+    startingPrice: "Free ($50 in credits); from $100/month",
     typicalACV: "$6K–$60K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Pages processed per month across all document models",
-      "Number of custom document models created",
-      "API call volume for real-time extraction integrations",
+      "Steps run on each document: $0.02 to $0.30 each",
+      "More complex AI steps cost more",
+      "Growth and Enterprise plans are quoted",
     ],
-    bottomLine: "Transparent per-page pricing opens IDP to mid-market — free trial and fast training cut evaluation risk vs POCs.",
+    bottomLine: "Published prepaid credits; you pay for each step a document goes through.",
   },
   "rpa/instabase": {
     pricingModel: "enterprise-license",
@@ -3391,14 +3391,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$200K–$1.5M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Document processing volume and workflow complexity",
       "AI Hub application development seats for builders",
       "Professional services for financial services-specific model configuration",
     ],
-    bottomLine: "Targets large financial services deals where accuracy and compliance justify premium — ROI in risk and headcount.",
+    bottomLine: "Quotes only, but you can try AI Hub for free.",
   },
   "rpa/signavio": {
     pricingModel: "enterprise-license",
@@ -3413,7 +3413,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Collaboration user seats for process modeling access",
       "Module selection: process mining vs. journey management vs. workflow",
     ],
-    bottomLine: "Enterprise platform pricing — justified for S/4HANA programs where process intelligence shapes migration scope.",
+    bottomLine: "Quotes only, with a free trial.",
   },
   "rpa/laiye": {
     pricingModel: "per-seat",
@@ -3428,23 +3428,23 @@ export const pricingData: Record<string, PricingInfo> = {
       "IDP document processing volume add-on",
       "Conversational AI platform tier for chatbot automation",
     ],
-    bottomLine: "30-50% cheaper than UiPath or Automation Anywhere for comparable bots and IDP — strongest value for APAC enterprises.",
+    bottomLine: "Quotes only, with a free version to download.",
   },
   "rpa/decisions": {
     pricingModel: "platform-license",
-    transparency: "limited-public",
-    startingPrice: "Open-source Community edition free; Enterprise from $1,495/month",
+    transparency: "public-list",
+    startingPrice: "From $4,000/month, billed yearly",
     typicalACV: "$18K–$120K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Process and task execution volume per month",
-      "API connector count and integration complexity",
-      "User seats for business-user task participation",
+      "Scope of your use case",
+      "Deployment requirements",
+      "Features you need",
     ],
-    bottomLine: "Open-source edition makes evaluation risk zero — commercial pricing competitive vs enterprise BPM for embedded use.",
+    bottomLine: "Published starting price with no charge per user; Enterprise is quoted.",
   },
   "rpa/coupa-software": {
     pricingModel: "platform-license",
@@ -3459,7 +3459,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "User seat count across procurement, AP, and T&E modules",
       "Professional services for ERP integration and configuration",
     ],
-    bottomLine: "Big BSM investment but favorable TCO vs separate procurement, AP, and T&E systems — Community.ai benchmarks the ROI.",
+    bottomLine: "Quotes only; a large investment covering all company spending.",
   },
 
 
