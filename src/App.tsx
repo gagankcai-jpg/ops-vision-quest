@@ -1,14 +1,15 @@
+import { useEffect } from "react";
 import { Outlet, ScrollRestoration } from "react-router-dom";
 import type { RouteRecord } from "vite-react-ssg";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import Index from "./pages/Index";
 import MarketPage from "./pages/MarketPage";
 import AboutPage from "./pages/AboutPage";
 import NotFound from "./pages/NotFound";
 import { ErrorBoundary } from "./components/ErrorBoundary";
+import { RouteError } from "./components/RouteError";
 
 const queryClient = new QueryClient();
 
@@ -16,6 +17,11 @@ const queryClient = new QueryClient();
 // (Previously these wrapped <BrowserRouter> in a single App component; with vite-react-ssg
 // the router is created from the `routes` array below, so providers live in a layout route.)
 function RootLayout() {
+  // Tells index.css that React is running, so its fallback for hidden sections stays off.
+  useEffect(() => {
+    document.documentElement.dataset.ready = "";
+  }, []);
+
   return (
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>
@@ -33,13 +39,18 @@ function RootLayout() {
 
 // Route-level lazy() (React Router data-router form) — resolved BEFORE render during SSG,
 // so these pages prerender with real content instead of a Suspense fallback. Still code-split.
+const loadIndex = async () => ({ Component: (await import("./pages/Index")).default });
+
 export const routes: RouteRecord[] = [
   {
     path: "/",
     element: <RootLayout />,
+    errorElement: <RouteError />,
     children: [
-      { index: true, element: <Index /> },
-      { path: "overview", element: <Index /> },
+      { index: true, lazy: loadIndex },
+      // WordPress sends app/overview/index.html for the homepage, so `npm run build` replaces that
+      // file with a copy of the "/" page. /overview itself redirects to the homepage.
+      { path: "overview", lazy: loadIndex },
       { path: "market/:slug", element: <MarketPage /> },
       { path: "about", element: <AboutPage /> },
       {

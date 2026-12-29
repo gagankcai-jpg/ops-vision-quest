@@ -182,7 +182,6 @@ function VendorTable({
   rankOf?: Map<string, number>;
 }) {
   const [expanded, setExpanded] = useState(false);
-  const visible = expanded ? entries : entries.slice(0, initialRows);
 
   if (entries.length === 0) {
     return (
@@ -210,11 +209,18 @@ function VendorTable({
             </tr>
           </thead>
           <tbody>
-            {visible.map((v, i) => {
+            {/* Every row is in the HTML so search engines can follow a link to each vendor. */}
+            {entries.map((v, i) => {
               const slug = toVendorSlug(v.name);
               const hasProfile = profiledVendorKeys.has(`${categoryId}/${slug}`);
               return (
-                <tr key={v.name} className="border-b border-border/40 align-top transition-colors last:border-b-0 hover:bg-secondary/25">
+                <tr
+                  key={v.name}
+                  className={cn(
+                    "border-b border-border/40 align-top transition-colors last:border-b-0 hover:bg-secondary/25",
+                    !expanded && i >= initialRows && "hidden",
+                  )}
+                >
                   <td className="px-4 py-3 font-mono text-xs text-muted-foreground tabular-nums">{rankOf?.get(v.name) ?? i + 1}</td>
                   <td className="px-4 py-3">
                     {hasProfile ? (
@@ -289,6 +295,7 @@ function VendorTable({
       {entries.length > initialRows && (
         <button
           onClick={() => setExpanded(!expanded)}
+          aria-expanded={expanded}
           className="mx-auto mt-4 flex items-center gap-2 rounded-lg border border-border/60 px-4 py-2 text-xs font-medium text-muted-foreground transition-all hover:border-border hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           {expanded

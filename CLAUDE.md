@@ -81,6 +81,14 @@ defined as a `routes` array in `src/App.tsx` and bootstrapped by `vite-react-ssg
 
 Lazy-loaded routes use React Router's route-level `lazy:` (data-router form), NOT `React.lazy` — so they
 prerender real content during SSG instead of a Suspense fallback.
+Never load page sections with `React.lazy` either: one failed file then blanks the whole page.
+
+### Search titles and share images
+
+- Vendor titles and descriptions: `src/lib/vendorMeta.js`, shared by the page and `scripts/generate-route-meta.js`.
+- Market titles: `MARKET_META` in `MarketPage.tsx`, copied in `generate-route-meta.js` (a test compares them).
+  Keep titles to 60 characters, with no years.
+- Share images: `public/og/*.png`, drawn by `python3 scripts/generate-share-images.py` when a market is renamed.
 
 ### Per-market pages
 

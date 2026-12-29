@@ -1,16 +1,20 @@
-import { lazy, Suspense, useEffect } from "react";
+import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import CategoryDeepDive from "@/components/presentation/CategoryDeepDive";
+import ExecutiveSummary from "@/components/presentation/ExecutiveSummary";
 import HeroSection from "@/components/presentation/HeroSection";
 import SignalsTeaser from "@/components/presentation/SignalsTeaser";
+import VendorComparisonMatrix from "@/components/presentation/VendorComparisonMatrix";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
+import { shareImage } from "@/components/seo/PageMeta";
 import { LAST_UPDATED } from "@/data/lastUpdated";
 import { useMarketData } from "@/hooks/useMarketData";
 
-const ExecutiveSummary = lazy(() => import("@/components/presentation/ExecutiveSummary"));
-const VendorComparisonMatrix = lazy(() => import("@/components/presentation/VendorComparisonMatrix"));
-const CategoryDeepDive = lazy(() => import("@/components/presentation/CategoryDeepDive"));
+/* Import sections directly, never with React.lazy. When one lazy section failed to load, the
+   whole page became "Something went wrong", which Google recorded as a soft 404. The route
+   itself is lazy (App.tsx): if that file fails, the prerendered page simply stays as it is. */
 
 const Index = () => {
   const location = useLocation();
@@ -83,27 +87,27 @@ const Index = () => {
     <PageShell noTopPadding dataDate={displayDate} isLive={status === "live"}>
       <Helmet>
         <title>Autonomous IT Market Intelligence 2025–2030 | AI Enterprise IT</title>
-        <meta name="description" content="Analyst-grade market intelligence covering AIOps, ITOM, intelligent automation & process intelligence, Agentic Operations, and Security Operations. 500+ vendors profiled. $300B+ combined TAM by 2030. Updated weekly." />
+        <meta name="description" content="Compare 500+ vendors in AIOps, IT service management, automation, AI agents and security operations. Rankings, pricing, SWOT and weekly market news." />
         <link rel="canonical" href="https://aienterpriseit.com/market-intelligence/" />
         <meta property="og:title" content="Autonomous IT Market Intelligence 2025–2030 | AI Enterprise IT" />
         <meta property="og:description" content="Free analyst-grade coverage of the five pillars of the autonomous enterprise stack. AIOps, ITOM, RPA, AgentOps, SecOps. 500+ vendors. Weekly refresh." />
         <meta property="og:url" content="https://aienterpriseit.com/market-intelligence/" />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content={shareImage()} />
+        <meta name="twitter:image" content={shareImage()} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
       <HeroSection markets={markets} dataDate={displayDate} />
       <SignalsTeaser />
 
-      <Suspense fallback={null}>
-        <div id="summary">
-          <ExecutiveSummary markets={markets} />
-        </div>
-        <div id="comparison">
-          <VendorComparisonMatrix />
-        </div>
-        <AdvisoryCTA variant="home" className="container px-6 py-12" />
-        <CategoryDeepDive />
-      </Suspense>
+      <div id="summary">
+        <ExecutiveSummary markets={markets} />
+      </div>
+      <div id="comparison">
+        <VendorComparisonMatrix />
+      </div>
+      <AdvisoryCTA variant="home" className="container px-6 py-12" />
+      <CategoryDeepDive />
     </PageShell>
   );
 };

@@ -222,3 +222,12 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Prerendered sections start at opacity 0 and fade in once React runs. If the page's code never
+   loads, show them anyway after 5 seconds. RootLayout sets data-ready, which switches this off. */
+@keyframes reveal-without-js {
+  to { opacity: 1; transform: none; }
+}
+html:not([data-ready]) [style*="opacity:0"] {
+  animation: reveal-without-js 0.3s 5s forwards;
+}

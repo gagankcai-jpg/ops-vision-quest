@@ -7,7 +7,7 @@ import { LAST_UPDATED } from "@/data/lastUpdated";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
 import CategorySection from "@/components/presentation/CategorySection";
-import { PageMeta } from "@/components/seo/PageMeta";
+import { PageMeta, shareImage } from "@/components/seo/PageMeta";
 
 const SLUG_ORDER = ["aiops", "itom", "rpa", "agentops", "secops"];
 
@@ -53,12 +53,13 @@ const MARKET_JSONLD: Record<string, object> = {
   },
 };
 
+// Copied in scripts/generate-route-meta.js; a test keeps the two the same. No years: they go stale.
 const MARKET_META: Record<string, { title: string; description: string }> = {
-  aiops:    { title: "AIOps & Observability Market 2025–2030", description: "AIOps market reaches $100B by 2030 at 22% CAGR. 100+ vendor profiles covering Dynatrace, Datadog, New Relic, Splunk, and more." },
-  itom:     { title: "IT Service, Operations & Asset Management Market 2025–2030", description: "ITSM, ITAM, and Cloud FinOps market reaches $94B by 2030 at 13% CAGR. 100+ vendor profiles: ServiceNow, BMC, Flexera, Tanium, Apptio, CAST AI, and more." },
-  rpa:      { title: "Intelligent Automation & Process Intelligence Market 2025–2030", description: "Process intelligence + RPA market reaches $49.7B by 2030 at 25.4% CAGR. Celonis, UiPath, SAP Signavio, Pega, Automation Anywhere and 95 more vendors analyzed." },
-  agentops: { title: "Agentic IT Operations Market 2025–2030", description: "Agentic IT — AI service agents, ops orchestration & enterprise agent platforms — reaches $8B by 2030 at 45% CAGR, the fastest-growing autonomous IT segment." },
-  secops:   { title: "Security Operations Market 2025–2030", description: "SecOps market reaches $54B by 2030 at 21% CAGR. CrowdStrike, Palo Alto Networks, SentinelOne, and 97 more vendors profiled." },
+  aiops:    { title: "AIOps & Observability Market: 100 Vendors Ranked", description: "100 AIOps and observability vendors and startups, ranked. Compare Datadog, Dynatrace, Splunk, New Relic and more on pricing, SWOT and market position." },
+  itom:     { title: "ITSM, ITOM & Asset Management: 100 Vendors Ranked", description: "100 ITSM, ITOM, asset management and FinOps vendors, ranked. Compare ServiceNow, BMC, Flexera, Tanium and more on pricing and SWOT." },
+  rpa:      { title: "RPA & Process Intelligence: 100 Vendors Ranked", description: "100 RPA, process mining and automation vendors, ranked. Compare Celonis, UiPath, SAP Signavio, Pega and more on pricing and SWOT." },
+  agentops: { title: "AI Agents for IT Operations: 100 Vendors Ranked", description: "100 vendors of AI agents for IT, ranked: service desk agents, operations orchestration and enterprise agent platforms, with pricing and SWOT." },
+  secops:   { title: "Security Operations (SecOps): 100+ Vendors Ranked", description: "100+ SecOps vendors and startups, ranked. Compare CrowdStrike, Palo Alto Networks, SentinelOne and more across SIEM, XDR and SOAR on pricing and SWOT." },
 };
 
 const MarketPage = () => {
@@ -110,6 +111,8 @@ const MarketPage = () => {
           title={meta.title}
           description={meta.description}
           canonical={`${BASE_URL}/market/${slug}`}
+          bareTitle
+          ogImage={shareImage(slug)}
         />
       )}
       {slug && MARKET_JSONLD[slug] && (

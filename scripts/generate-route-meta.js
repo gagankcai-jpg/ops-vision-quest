@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { vendorMeta } from '../src/lib/vendorMeta.js';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    Generates public/route-meta.json — a server-side SEO manifest.
@@ -36,19 +37,26 @@ const CATEGORY_TITLES = {
 
 // Mirrors MarketPage.tsx MARKET_META
 const MARKET_META = {
-  aiops:    { title: 'AIOps & Observability Market 2025–2030', description: 'AIOps market reaches $100B by 2030 at 22% CAGR. 100+ vendor profiles covering Dynatrace, Datadog, New Relic, Splunk, and more.' },
-  itom:     { title: 'IT Service, Operations & Asset Management Market 2025–2030', description: 'ITSM, ITAM, and Cloud FinOps market reaches $94B by 2030 at 13% CAGR. 100+ vendor profiles: ServiceNow, BMC, Flexera, Tanium, Apptio, CAST AI, and more.' },
-  rpa:      { title: 'Intelligent Automation & Process Intelligence Market 2025–2030', description: 'Process intelligence + RPA market reaches $49.7B by 2030 at 25.4% CAGR. Celonis, UiPath, SAP Signavio, Pega, Automation Anywhere and 95 more vendors analyzed.' },
-  agentops: { title: 'Agentic Operations Market 2025–2030', description: 'Agentic IT Operations market reaches $8B by 2030 at 45% CAGR — the fastest-growing segment in the autonomous IT stack.' },
-  secops:   { title: 'Security Operations Market 2025–2030', description: 'SecOps market reaches $54B by 2030 at 21% CAGR. CrowdStrike, Palo Alto Networks, SentinelOne, and 97 more vendors profiled.' },
+  aiops:    { title: 'AIOps & Observability Market: 100 Vendors Ranked', description: '100 AIOps and observability vendors and startups, ranked. Compare Datadog, Dynatrace, Splunk, New Relic and more on pricing, SWOT and market position.' },
+  itom:     { title: 'ITSM, ITOM & Asset Management: 100 Vendors Ranked', description: '100 ITSM, ITOM, asset management and FinOps vendors, ranked. Compare ServiceNow, BMC, Flexera, Tanium and more on pricing and SWOT.' },
+  rpa:      { title: 'RPA & Process Intelligence: 100 Vendors Ranked', description: '100 RPA, process mining and automation vendors, ranked. Compare Celonis, UiPath, SAP Signavio, Pega and more on pricing and SWOT.' },
+  agentops: { title: 'AI Agents for IT Operations: 100 Vendors Ranked', description: '100 vendors of AI agents for IT, ranked: service desk agents, operations orchestration and enterprise agent platforms, with pricing and SWOT.' },
+  secops:   { title: 'Security Operations (SecOps): 100+ Vendors Ranked', description: '100+ SecOps vendors and startups, ranked. Compare CrowdStrike, Palo Alto Networks, SentinelOne and more across SIEM, XDR and SOAR on pricing and SWOT.' },
 };
 
 // Mirrors MarketPage.tsx MARKET_JSONLD
+const DATASET_NAMES = {
+  aiops:    'AIOps & Observability Market 2025–2030',
+  itom:     'IT Service, Operations & Asset Management Market 2025–2030',
+  rpa:      'Intelligent Automation & Process Intelligence Market 2025–2030',
+  agentops: 'Agentic Operations Market 2025–2030',
+  secops:   'Security Operations Market 2025–2030',
+};
 const MARKET_JSONLD = {};
-for (const [id, m] of Object.entries(MARKET_META)) {
+for (const id of Object.keys(MARKET_META)) {
   MARKET_JSONLD[id] = {
     '@context': 'https://schema.org', '@type': 'Dataset',
-    name: m.title,
+    name: DATASET_NAMES[id],
     description: MARKET_META[id].description,
     url: `${BASE_URL}/market/${id}`,
     creator: ORG, provider: ORG,
@@ -71,17 +79,23 @@ function toVendorSlug(name) {
     .replace(/^-|-$/g, '');
 }
 
-// Build {`${catId}/${slug}` → vendorName} from the category data files
-const nameBySlug = {};
+// Build {`${catId}/${slug}` → { name, description }} from the category data files
+const vendorBySlug = {};
+const quoted = (s) => JSON.parse(`"${s}"`);
 for (const catId of Object.keys(CATEGORY_TITLES)) {
   const src = readFileSync(join(root, `src/data/${catId}.ts`), 'utf8');
-  for (const m of src.matchAll(/name:\s*"([^"]+)"/g)) {
-    nameBySlug[`${catId}/${toVendorSlug(m[1])}`] = m[1];
+  for (const m of src.matchAll(/name:\s*"([^"]+)"[^\n]*?description:\s*"((?:[^"\\]|\\.)*)"/g)) {
+    vendorBySlug[`${catId}/${toVendorSlug(m[1])}`] = { name: m[1], description: quoted(m[2]) };
   }
 }
 
-function titleCaseFromSlug(slug) {
-  return slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+// Build {`${catId}/${slug}` → { startingPrice? }} from pricingData.ts
+const pricingBySlug = {};
+const pricingSrc = readFileSync(join(root, 'src/data/pricingData.ts'), 'utf8');
+for (const block of pricingSrc.split(/^  (?=["'][a-z]+\/)/m).slice(1)) {
+  const key = block.match(/^["']([^"']+)["']/)[1];
+  const price = block.match(/startingPrice:\s*"((?:[^"\\]|\\.)*)"/);
+  pricingBySlug[key] = { startingPrice: price ? quoted(price[1]) : undefined };
 }
 
 const routes = {};
@@ -89,7 +103,7 @@ const routes = {};
 // ── Static pages (mirror PageMeta / Index Helmet) ──────────────────────────────
 routes['overview'] = {
   title: 'Autonomous IT Market Intelligence 2025–2030 | AI Enterprise IT',
-  description: 'Analyst-grade market intelligence covering AIOps, ITOM, intelligent automation & process intelligence, Agentic Operations, and Security Operations. 500+ vendors profiled. $300B+ combined TAM by 2030. Updated weekly.',
+  description: 'Compare 500+ vendors in AIOps, IT service management, automation, AI agents and security operations. Rankings, pricing, SWOT and weekly market news.',
   canonical: `${BASE_URL}/`,
   ogType: 'website',
 };
@@ -127,7 +141,7 @@ routes['advisory/sample'] = {
 // ── Category (market) pages ────────────────────────────────────────────────────
 for (const [id, m] of Object.entries(MARKET_META)) {
   routes[`market/${id}`] = {
-    title: `${m.title} | ${SITE_NAME}`,
+    title: m.title,
     description: m.description,
     canonical: `${BASE_URL}/market/${id}`,
     jsonld: MARKET_JSONLD[id],
@@ -140,17 +154,15 @@ let vendorCount = 0;
 const orphans = [];
 for (const key of profileKeys) {
   const [catId, slug] = key.split('/');
-  const catTitle = CATEGORY_TITLES[catId];
-  if (!catTitle) continue;
+  if (!CATEGORY_TITLES[catId]) continue;
   // Only emit meta for vendor routes that actually render — i.e. the slug resolves
   // to a real vendor in the category data. Profile-only "orphan" keys 404 on the
   // live React page (VendorDetailPage requires a matching vendor entry), so giving
   // them SEO metadata would advertise a not-found page. Skip them.
-  const name = nameBySlug[key];
-  if (!name) { orphans.push(key); continue; }
+  const vendor = vendorBySlug[key];
+  if (!vendor) { orphans.push(key); continue; }
   routes[`vendor/${catId}/${slug}`] = {
-    title: `${name} — ${catTitle} Market Position & SWOT 2026 | ${SITE_NAME}`,
-    description: `${name} profile: market position, SWOT analysis, user sentiment, ICP, and future focus in the ${catTitle} market. Updated weekly.`,
+    ...vendorMeta({ ...vendor, hasPricing: key in pricingBySlug, startingPrice: pricingBySlug[key]?.startingPrice }),
     canonical: `${BASE_URL}/vendor/${catId}/${slug}`,
   };
   vendorCount++;

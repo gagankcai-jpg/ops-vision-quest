@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, Link, useSearchParams, useNavigate } from "react-router-dom";
-import { PageMeta } from "@/components/seo/PageMeta";
+import { PageMeta, shareImage } from "@/components/seo/PageMeta";
 import { motion } from "framer-motion";
 import {
   ChevronLeft, TrendingUp, DollarSign, BarChart2,
@@ -17,6 +17,8 @@ import { Surface } from "@/components/ui/surface";
 import { Stat } from "@/components/ui/stat";
 import { allCategories } from "@/data/marketData";
 import { vendorProfiles } from "@/data/vendorProfiles";
+import { relatedVendors } from "@/lib/relatedVendors";
+import { vendorMeta } from "@/lib/vendorMeta.js";
 import { toVendorSlug } from "@/lib/vendorSlug";
 import type { VendorProfile } from "@/data/vendorProfiles";
 import type { VendorEntry } from "@/components/presentation/CategorySection";
@@ -168,17 +170,13 @@ function PricingSection({ pricing }: { pricing: PricingInfo }) {
 /* ─── Related Vendors ────────────────────────────────────────────────────── */
 
 function RelatedVendors({
-  category, currentSlug, categoryColor,
-}: { category: { id: string; title: string; vendors?: VendorEntry[]; startups?: VendorEntry[] }; currentSlug: string; categoryColor: string }) {
-  const allVendors: VendorEntry[] = [
-    ...((category.vendors as VendorEntry[] | undefined) ?? []),
-    ...((category.startups as VendorEntry[] | undefined) ?? []),
-  ];
-
-  const peers = allVendors
-    .filter((v) => toVendorSlug(v.name) !== currentSlug)
-    .filter((v) => !!vendorProfiles[`${category.id}/${toVendorSlug(v.name)}`])
-    .slice(0, 4);
+  category, currentName, categoryColor,
+}: { category: { id: string; title: string; vendors?: VendorEntry[]; startups?: VendorEntry[] }; currentName: string; categoryColor: string }) {
+  const peers = relatedVendors(
+    [category.vendors ?? [], category.startups ?? []].map((list) =>
+      list.filter((v) => !!vendorProfiles[`${category.id}/${toVendorSlug(v.name)}`])),
+    currentName,
+  );
 
   if (peers.length === 0) return null;
 
@@ -187,7 +185,7 @@ function RelatedVendors({
       <motion.div {...fadeUp(0.1)}>
         <SectionHeader
           icon={<Users className="h-5 w-5" />}
-          title={`Others in ${category.title}`}
+          title={`Alternatives in ${category.title}`}
         />
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {peers.map((v) => {
@@ -334,19 +332,44 @@ const VendorDetailPage = () => {
     ...(pricing ? [{ id: "pricing", label: "Pricing & TCO" }] : []),
     { id: "customer", label: "Customer profile" },
     { id: "future",   label: "Future focus" },
-    { id: "related",  label: "Related vendors" },
+    { id: "related",  label: "Alternatives" },
   ];
 
   const BASE_URL = "https://aienterpriseit.com/market-intelligence";
-  const vendorMeta = {
-    title: `${vendor.name} — ${category.title} Market Position & SWOT 2026`,
-    description: `${vendor.name} profile: market position, SWOT analysis, user sentiment, ICP, and future focus in the ${category.title} market. Updated weekly.`,
-    canonical: `${BASE_URL}/vendor/${categorySlug}/${vendorSlug}`,
+  const canonical = `${BASE_URL}/vendor/${categorySlug}/${vendorSlug}`;
+  const meta = vendorMeta({
+    name: vendor.name,
+    description: vendor.description,
+    hasPricing: !!pricing,
+    startingPrice: pricing?.startingPrice,
+  });
+  // Facts only: no ratings, since we collect none, and no invented publish dates.
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": canonical,
+        url: canonical,
+        name: meta.title,
+        description: meta.description,
+        about: { "@type": "Organization", name: vendor.name, description: vendor.description },
+        publisher: { "@type": "Organization", name: "AI Enterprise IT", url: "https://aienterpriseit.com" },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Market Intelligence", item: `${BASE_URL}/` },
+          { "@type": "ListItem", position: 2, name: category.title, item: `${BASE_URL}/market/${categorySlug}` },
+          { "@type": "ListItem", position: 3, name: vendor.name, item: canonical },
+        ],
+      },
+    ],
   };
 
   return (
     <PageShell dataDate={LAST_UPDATED} footerLogoId="vendor-footer">
-      <PageMeta {...vendorMeta} />
+      <PageMeta {...meta} canonical={canonical} bareTitle ogImage={shareImage(categorySlug)} jsonLd={jsonLd} />
       {/* Breadcrumb */}
       <div className="border-b border-border/60 bg-card/30">
         <div className="container px-6 py-4">
@@ -611,20 +634,18 @@ const VendorDetailPage = () => {
 
             {/* ── Related ────────────────────────────────────── */}
             <div className="border-t border-border/60">
-              {vendorSlug && (
-                <RelatedVendors
-                  category={category as { id: string; title: string; vendors?: VendorEntry[]; startups?: VendorEntry[] }}
-                  currentSlug={vendorSlug}
-                  categoryColor={categoryColor}
-                />
-              )}
+              <RelatedVendors
+                category={category as { id: string; title: string; vendors?: VendorEntry[]; startups?: VendorEntry[] }}
+                currentName={vendor.name}
+                categoryColor={categoryColor}
+              />
             </div>
 
             <AdvisoryCTA
               variant="vendor"
               slug={`${categorySlug}/${vendorSlug}`}
               vendor={vendor.name}
-              pageUrl={vendorMeta.canonical}
+              pageUrl={canonical}
               className="pb-16"
             />
           </div>
