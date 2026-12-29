@@ -101,7 +101,10 @@ Each category has:
 - `src/data/offers.ts` — advisory offers and prices, plus the policy lines shown on About and Advisory.
 - `src/data/disclosures.ts` — client and interest disclosures. **Edited by hand only**; `.claude/settings.json`
   stops Claude editing it. `npm run check:data` fails if a key is not a real vendor.
-- Neither may affect vendor type, order, spotlight cards, the market map or any ranking.
+- `src/data/eventSources.json` — dated source links for vendor events. Competitor Watch drops anything not listed here.
+  When you change a `recentEvent`, add a record: `text` says only what the source supports, `site_event` is the exact new line.
+- `npm run watch:draft -- <client-id> <yyyy-mm>` drafts a client report into `clients/`. It never sends anything.
+- Offers, disclosures and client work must never affect vendor type, order, spotlight cards, the market map or any ranking.
 - This repo is public. Client names and files go in `clients/` or `decisions/private/`, both ignored by git.
 
 ### VendorEntry interface (exported from `CategorySection.tsx`)

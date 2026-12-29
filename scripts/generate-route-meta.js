@@ -118,6 +118,11 @@ routes['advisory'] = {
   description: 'Positioning teardowns, monthly competitor tracking and custom market briefs for autonomous IT vendors. Published prices. No paid coverage or rankings.',
   canonical: `${BASE_URL}/advisory`,
 };
+routes['advisory/sample'] = {
+  title: 'Sample Competitor Watch Report | AI Enterprise IT',
+  description: 'A sample monthly Competitor Watch report on five AI security vendors: what changed, why it matters and what to consider, with a source link for every item.',
+  canonical: `${BASE_URL}/advisory/sample`,
+};
 
 // ── Category (market) pages ────────────────────────────────────────────────────
 for (const [id, m] of Object.entries(MARKET_META)) {

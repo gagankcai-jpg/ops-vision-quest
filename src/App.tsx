@@ -55,6 +55,10 @@ export const routes: RouteRecord[] = [
         lazy: async () => ({ Component: (await import("./pages/AdvisoryPage")).default }),
       },
       {
+        path: "advisory/sample",
+        lazy: async () => ({ Component: (await import("./pages/AdvisorySamplePage")).default }),
+      },
+      {
         path: "signals",
         lazy: async () => ({ Component: (await import("./pages/SignalsPage")).default }),
       },

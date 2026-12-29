@@ -1,0 +1,40 @@
+[
+  {
+    "vendor": "secops/7ai",
+    "date": "2026-11-16",
+    "text": "Achieved FedRAMP Class D (High) certification, FedRAMP's highest class, for US federal work",
+    "url": "https://blog.7ai.com/7ai-fedramp-class-d-high"
+  },
+  {
+    "vendor": "secops/7ai",
+    "date": "2026-12-09",
+    "text": "Says it now processes more than 8 million security alerts a month for customers",
+    "url": "https://7ai.com/press/organizations-worth-1-88-trillion-run-security-operations-on-7ai-commanding-lead-agentic-security",
+    "site_event": "Dec 2026: Says it now processes 8M+ security alerts a month for customers"
+  },
+  {
+    "vendor": "secops/daylight",
+    "date": "2026-11-10",
+    "text": "Raised an $80M Series B led by Goldman Sachs Alternatives, bringing total funding to $120M",
+    "url": "https://www.newswire.com/news/as-ai-threats-surge-daylight-raises-80m-led-by-goldman-sachs-22887006",
+    "site_event": "Nov 2026: Raised $80M Series B led by Goldman Sachs Alternatives; $120M total, ~$400M val."
+  },
+  {
+    "vendor": "secops/exaforce",
+    "date": "2026-11-16",
+    "text": "Launched ExaU, which lets each security practitioner build their own AI agents; included in the platform",
+    "url": "https://www.exaforce.com/press-release/exaforce-launches-exau-ai-agent-team-for-every-security-practitioner"
+  },
+  {
+    "vendor": "secops/torq",
+    "date": "2026-11-09",
+    "text": "Named Peter Polizzi, formerly of HashiCorp and Splunk, president and COO",
+    "url": "https://www.channelinsider.com/channel-business/vendor-leadership-and-partner-programs/torq-peter-polizzi-president-coo-ai-soc/"
+  },
+  {
+    "vendor": "secops/torq",
+    "date": "2026-11-17",
+    "text": "Achieved FedRAMP Class C (Moderate) certification, opening sales to US federal agencies",
+    "url": "https://torq.io/news/torq-fedramp/"
+  }
+]

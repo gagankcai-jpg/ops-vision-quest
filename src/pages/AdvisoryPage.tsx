@@ -67,6 +67,13 @@ const AdvisoryPage = () => (
                   <span className="font-medium text-foreground">Timing:</span> {offer.turnaround}
                 </p>
                 {offer.note ? <p>{offer.note}</p> : null}
+                {offer.sample ? (
+                  <p>
+                    <Link to={offer.sample.to} className={`rounded-sm text-primary underline underline-offset-4 ${FOCUS}`}>
+                      {offer.sample.label}
+                    </Link>
+                  </p>
+                ) : null}
               </div>
 
               <div className="mt-auto pt-6">

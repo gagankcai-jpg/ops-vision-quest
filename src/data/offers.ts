@@ -28,6 +28,8 @@ export interface Offer {
   turnaround: string;
   /** Limits a buyer should know before getting in touch. */
   note?: string;
+  /** A public example of the finished work. */
+  sample?: { label: string; to: string };
   /** Inactive offers never appear on the site. */
   active: boolean;
 }
@@ -61,6 +63,7 @@ export const offers: Offer[] = [
     ],
     turnaround: "Once a month",
     note: "Starting with three pilot clients.",
+    sample: { label: "Read a sample report", to: "/advisory/sample" },
     active: true,
   },
   {
