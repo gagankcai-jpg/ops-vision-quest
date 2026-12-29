@@ -24,7 +24,6 @@ const root = join(__dirname, '..');
 const SITE_NAME = 'AI Enterprise IT';
 const BASE_URL = 'https://aienterpriseit.com/market-intelligence';
 const ORG = { '@type': 'Organization', name: SITE_NAME, url: 'https://aienterpriseit.com' };
-const LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
 
 // id → display title (matches each category data file's `title`)
 const CATEGORY_TITLES = {
@@ -52,7 +51,7 @@ for (const [id, m] of Object.entries(MARKET_META)) {
     name: m.title,
     description: MARKET_META[id].description,
     url: `${BASE_URL}/market/${id}`,
-    license: LICENSE, creator: ORG, provider: ORG,
+    creator: ORG, provider: ORG,
   };
 }
 // JSON-LD descriptions differ slightly from meta descriptions — restore the exact ones.

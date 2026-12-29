@@ -38,7 +38,6 @@ const Index = () => {
     "description": "Analyst-grade coverage of AIOps, ITOM, RPA, Agentic Operations, and SecOps markets 2025–2030. 500+ vendors. Refreshed weekly.",
     "url": "https://aienterpriseit.com/market-intelligence/",
     "provider": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
-    "license": "https://creativecommons.org/licenses/by/4.0/",
     "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
     "dataset": [
       {
@@ -46,7 +45,6 @@ const Index = () => {
         "name": "AIOps & Observability Market 2025–2030",
         "description": "Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $100B by 2030 at 22% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/aiops",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
       },
       {
@@ -54,7 +52,6 @@ const Index = () => {
         "name": "IT Service, Operations & Asset Management Market 2025–2030",
         "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $94B by 2030 at 13% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/itom",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
       },
       {
@@ -62,7 +59,6 @@ const Index = () => {
         "name": "Intelligent Automation & Process Intelligence Market 2025–2030",
         "description": "Market sizing, CAGR projections, and vendor profiles for 100 intelligent automation and process intelligence vendors (RPA, process & task mining, orchestration, document AI). TAM reaches $49.7B by 2030 at 25.4% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/rpa",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
       },
       {
@@ -70,7 +66,6 @@ const Index = () => {
         "name": "Agentic Operations Market 2025–2030",
         "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT operations vendors. TAM reaches $8B by 2030 at 45% CAGR — the fastest-growing autonomous IT segment.",
         "url": "https://aienterpriseit.com/market-intelligence/market/agentops",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
       },
       {
@@ -78,7 +73,6 @@ const Index = () => {
         "name": "Security Operations Market 2025–2030",
         "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $54B by 2030 at 21% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/secops",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
       },
     ],
