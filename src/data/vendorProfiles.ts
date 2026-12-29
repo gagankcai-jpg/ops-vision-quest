@@ -15031,7 +15031,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     userLikes: [
       "Google-speed search across a year of telemetry — analysts stop sampling data to manage costs",
-      "Flat pricing means security leaders can ingest all logs without budget anxiety about Splunk overages",
+      "A full year of data stays searchable, so analysts can look back without extra storage cost",
       "Mandiant threat intelligence embedded natively provides context that transforms raw IOCs into actionable intelligence",
       "Gemini AI investigation summaries and natural-language hunting make Tier 1 analysts significantly more productive",
     ],

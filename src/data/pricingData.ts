@@ -685,7 +685,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Falcon module stack (XDR, SIEM, Identity, SOAR) multiplies per-endpoint cost",
       "Charlotte AI and Next-Gen SIEM are premium add-ons priced separately",
     ],
-    bottomLine: "Per-endpoint model scales hard — full Falcon platform at enterprise is very expensive.",
+    bottomLine: "Low published price for small companies; larger packages add up per device.",
   },
 
   "secops/palo-alto-networks": {
@@ -701,7 +701,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Security event and alert volume processed per day",
       "Professional services for implementation (typically 30–50% of license)",
     ],
-    bottomLine: "Comprehensive but one of the highest TCO options in SecOps.",
+    bottomLine: "Quotes only; each Cortex product is licensed separately.",
   },
 
   "secops/microsoft-sentinel": {
@@ -718,7 +718,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data retention beyond 90 days billed at archive rates",
       "Copilot for Security add-on $4/SCU (Security Compute Unit)",
     ],
-    bottomLine: "Pay-per-GB SIEM — cheapest Azure entry; costs balloon with log volume.",
+    bottomLine: "Published price per gigabyte; the bill grows with the volume of logs.",
   },
 
   "secops/splunk-soar": {
@@ -734,11 +734,11 @@ export const pricingData: Record<string, PricingInfo> = {
       "Workload pricing model adds compute charges on top of ingest",
       "Cisco acquisition adding bundling complexity and premium pressure",
     ],
-    bottomLine: "Buyers negotiating hard post-Cisco acquisition — expect intense license scrutiny.",
+    bottomLine: "Quotes only, with a free trial.",
   },
 
   "secops/ibm-qradar-soar": {
-    pricingModel: "enterprise-license",
+    pricingModel: "per-seat",
     transparency: "contact-sales",
     typicalACV: "$200K–$3M for enterprise SOC",
     marketSegment: ["enterprise", "fortune500"],
@@ -746,11 +746,11 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: false,
     tcoBadge: "very-high",
     keyPricingDrivers: [
-      "Events-per-second (EPS) licensing model — scales sharply with log volume",
-      "Flows-per-minute (FPM) for network visibility adds significant cost",
-      "SOAR automation case volume licensed separately from SIEM",
+      "Number of authorized users",
+      "Yearly renewal of support",
+      "Setup and integration work",
     ],
-    bottomLine: "Legacy EPS-based model — expensive to scale and complex to negotiate.",
+    bottomLine: "Quotes only, priced per authorized user.",
   },
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -760,18 +760,18 @@ export const pricingData: Record<string, PricingInfo> = {
   "secops/snyk": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Free (limited scans); $25/developer/month (Team)",
+    startingPrice: "Free (limited tests); Team $25/month",
     typicalACV: "$30K–$500K for enterprise DevSecOps",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Developer seat count — every developer touching secure code is licensed",
-      "Snyk Enterprise tier for RBAC, SSO, and compliance reporting",
-      "Container and IaC scanning in higher tiers",
+      "Team plan covers up to 10 developers",
+      "Enterprise credits, used per contributor, image or target",
+      "Tests beyond the free monthly limits",
     ],
-    bottomLine: "Developer-native AppSec pricing — one of the most transparent in the category.",
+    bottomLine: "Free plan and a low-cost Team plan for up to 10 developers; Enterprise uses credits.",
   },
 
   "secops/tines": {
@@ -797,14 +797,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$80K–$350K for enterprise SecOps automation",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Alert and security case volume processed per month",
       "Number of autonomous agent integrations deployed",
       "HyperSOC case closure breadth and integration depth",
     ],
-    bottomLine: "AI-native SOAR — tier-1 alert closure reduces analyst headcount costs.",
+    bottomLine: "Quotes only, after a demo.",
   },
 
   "secops/radiant-security": {
@@ -813,30 +813,30 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$80K–$300K",
     marketSegment: ["enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Alert volume investigated by the autonomous SOC analyst",
       "SIEM integration breadth and data source count",
       "Analyst seat displacement and escalation volume",
     ],
-    bottomLine: "Autonomous SOC built to replace MDR cost rather than add to it.",
+    bottomLine: "No longer sold on its own; its technology now belongs to Cribl.",
   },
 
   "secops/stairwell": {
-    pricingModel: "enterprise-license",
+    pricingModel: "consumption",
     transparency: "contact-sales",
     typicalACV: "$50K–$200K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "hybrid"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "File volume submitted for continuous malware fingerprinting",
-      "Threat intelligence feed breadth and historical lookback",
-      "Endpoint agent coverage scope",
+      "Number of devices running the agent",
+      "Storage and searches are included",
+      "Yearly billing",
     ],
-    bottomLine: "Specialized malware intelligence — niche but defensible for mature SOCs.",
+    bottomLine: "One yearly price per device, by quote.",
   },
 
   // ── AIOps Established ────────────────────────────────────────────────────
@@ -1060,7 +1060,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "aiops/neubird": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "$25/investigation on demand (AWS Marketplace)",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "hybrid"],
     freeTrialOrTier: true,
@@ -1070,7 +1071,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of alerts you choose to investigate",
       "Enterprise terms are quoted individually",
     ],
-    bottomLine: "Priced in credits per investigation, by quote, with a 14-day trial.",
+    bottomLine: "Pay per investigation, with free credits to start; larger plans are quoted.",
   },
 
   "aiops/lightrun": {
@@ -2100,7 +2101,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Security Operations module: Vulnerability Response, Threat Intelligence, SecOps",
       "Number of security users and IT operations users",
     ],
-    bottomLine: "Add-on cost atop ServiceNow ITSM — ROI strongest with a mature CMDB and existing platform investment.",
+    bottomLine: "Quotes only; makes most sense if you already run ServiceNow.",
   },
 
   "secops/exabeam": {
@@ -2116,7 +2117,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of UEBA users and entity profiles monitored",
       "Data retention duration and threat hunting lookback window",
     ],
-    bottomLine: "Cloud-native SIEM at enterprise pricing — TCO competitive versus on-prem Splunk but requires careful ingest scoping.",
+    bottomLine: "Quotes only; check how the price changes with data volume.",
   },
 
   "secops/securonix": {
@@ -2132,7 +2133,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "BYOC cloud storage costs (customer pays own S3/GCS/ADLS)",
       "User and entity count for UEBA behavioral models",
     ],
-    bottomLine: "Unlimited ingest model eliminates per-GB anxiety — BYOC storage costs shift but give compliance sovereignty.",
+    bottomLine: "Quotes only; check what counts as unlimited data in your contract.",
   },
 
   "secops/google-chronicle": {
@@ -2155,8 +2156,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "secops/sublime-security": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
-    startingPrice: "Free (up to 25 mailboxes, Community)",
+    transparency: "limited-public",
+    startingPrice: "Free (under 100 mailboxes); larger plans by quote",
     typicalACV: "$20K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -2167,7 +2168,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment model: Sublime Cloud vs self-hosted on-prem",
       "Enterprise features: multi-tenant, SOAR integrations, advanced reporting",
     ],
-    bottomLine: "Competitive email security pricing — free community tier drives adoption; per-mailbox scaling is predictable.",
+    bottomLine: "Free for small organizations; larger ones need a quote.",
   },
 
   "secops/anomali": {
@@ -2183,7 +2184,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Match platform data volume for retroactive IOC correlation",
       "Professional services for feed onboarding and platform tuning",
     ],
-    bottomLine: "Total cost includes platform plus feed licensing — ROI measured by threat detection improvements and analyst time saved.",
+    bottomLine: "Quotes only; threat feeds from partners cost extra.",
   },
 
   "secops/eclecticiq": {
@@ -2199,24 +2200,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of analyst workbench users",
       "Intelligence sharing community feeds and ISAC memberships",
     ],
-    bottomLine: "Enterprise TIP pricing with on-prem flexibility — air-gapped deployment adds significant infrastructure investment.",
+    bottomLine: "Quotes only; private or offline hosting adds cost.",
   },
 
   "secops/feedly-ai": {
-    pricingModel: "per-seat",
+    pricingModel: "platform-license",
     transparency: "public-list",
-    startingPrice: "$12/user/month (Pro, annual)",
+    startingPrice: "From $48,000/year (Standard), with a 30-day trial",
     typicalACV: "$5K–$60K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Number of analyst seats on Pro vs Business vs Enterprise plan",
-      "AI Leo model usage: custom threat models and alert volume",
-      "Team collaboration features and SSO on Enterprise tier",
+      "Plan level: Standard $48,000 or Advanced $68,000 a year",
+      "Number of AI feeds and research agents",
+      "Report builder and connections need Advanced",
     ],
-    bottomLine: "Best value for open-source threat intelligence monitoring — affordable per-seat model accessible to any security team.",
+    bottomLine: "Published yearly price for the whole team, not per user.",
   },
 
 
@@ -2826,7 +2827,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Retention duration for searchable vs. archived data tiers",
       "Elastic Cloud managed vs. self-managed infrastructure cost",
     ],
-    bottomLine: "Consumption model is cost-competitive cloud-native, but self-hosted infrastructure costs can rival legacy SIEM TCO.",
+    bottomLine: "Low published entry price; the bill grows with data and how long you keep it.",
   },
   "secops/wiz": {
     pricingModel: "consumption",
@@ -2834,30 +2835,29 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$200K–$2M+",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Cloud resource count (virtual machines, containers, serverless functions)",
       "Cloud spend or workload volume across AWS, Azure, GCP",
       "Module add-ons: DSPM, Code Security, CIEM above base CSPM",
     ],
-    bottomLine: "Significant premium over point CSPMs, justified by consolidated CNAPP — cost can shock on large cloud footprints.",
+    bottomLine: "Quotes only; the cost grows with the size of your cloud.",
   },
   "secops/rapid7-insightidr": {
-    pricingModel: "per-seat",
-    transparency: "limited-public",
-    startingPrice: "$5.77/asset/month for InsightIDR",
+    pricingModel: "consumption",
+    transparency: "contact-sales",
     typicalACV: "$50K–$300K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Asset count (servers, endpoints, cloud workloads monitored)",
       "InsightVM (vulnerability management) add-on licensing",
       "MDR managed services overlay pricing per asset",
     ],
-    bottomLine: "Predictable, mid-market-friendly per-asset pricing — InsightIDR + MDR bundle beats separate SIEM, UEBA, MDR deals.",
+    bottomLine: "Priced per device, by quote. Now sold as Incident Command.",
   },
   "secops/fortinet-fortisiem": {
     pricingModel: "enterprise-license",
@@ -2872,7 +2872,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of managed devices in the CMDB",
       "Multi-tenant node count for MSSP deployments",
     ],
-    bottomLine: "40-60% cheaper than Splunk or QRadar at comparable volumes — attractive in Fortinet shops; check multi-vendor TCO.",
+    bottomLine: "Quotes only; suits companies already using Fortinet.",
   },
   "secops/arcsight": {
     pricingModel: "enterprise-license",
@@ -2887,7 +2887,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "ArcSight Intelligence (UEBA) add-on licensing per user",
       "Support and professional services as percentage of license",
     ],
-    bottomLine: "Very-high TCO from legacy on-prem infrastructure and services — justified only by compliance depth and inertia.",
+    bottomLine: "Quotes only. Now called OpenText Enterprise Security Manager.",
   },
   "secops/rsa-netwitness": {
     pricingModel: "enterprise-license",
@@ -2902,12 +2902,11 @@ export const pricingData: Record<string, PricingInfo> = {
       "Events per second (EPS) ingestion tier",
       "Professional services for deployment and integration engineering",
     ],
-    bottomLine: "Among the priciest SIEM+NDR platforms with very-high TCO — forensic-grade packet capture is the only justification.",
+    bottomLine: "Quotes only; full network recording needs a lot of storage.",
   },
   "secops/levelblue": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
-    startingPrice: "$1,075/month for USM Anywhere Essentials",
+    transparency: "contact-sales",
     typicalACV: "$13K–$75K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -2918,23 +2917,22 @@ export const pricingData: Record<string, PricingInfo> = {
       "Log events per second (EPS) tier selected",
       "Add-on modules: vulnerability scanning, compliance reporting",
     ],
-    bottomLine: "One of the cheapest all-in-one SIEM+IDS+VM platforms for mid-market — Essentials tier suits 100-500 employee orgs.",
+    bottomLine: "Quotes only now, but you can test drive USM Anywhere for free.",
   },
   "secops/sumo-logic": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$108/month for Cloud Flex Credits",
+    transparency: "contact-sales",
     typicalACV: "$50K–$400K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Cloud Flex Credits consumed based on data ingestion and query volume",
-      "Cloud SOAR automation playbook execution volume",
-      "Tiered retention: hot vs. infrequent vs. archive data pricing",
+      "Volume of data ingested",
+      "Volume of data scanned by searches",
+      "Plan level: Essentials or Enterprise Suite",
     ],
-    bottomLine: "Transparent consumption pricing is predictable at moderate volumes but escalates fast in high-throughput settings.",
+    bottomLine: "No published starting price now, but there is a free trial.",
   },
   "secops/swimlane": {
     pricingModel: "platform-license",
@@ -2949,7 +2947,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "User seats for analyst access to case management",
       "Turbine compute tier for high-volume event processing",
     ],
-    bottomLine: "Pricier than bundled SIEM-embedded SOAR but far lower TCO than Splunk SOAR or XSOAR for vendor-agnostic needs.",
+    bottomLine: "Quotes only; the cost depends on how much you automate.",
   },
   "secops/cybereason": {
     pricingModel: "per-seat",
@@ -2964,7 +2962,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "XDR module add-ons beyond endpoint protection",
       "MDR service overlay pricing per endpoint",
     ],
-    bottomLine: "Per-endpoint pricing competitive with mid-tier XDR, but financial uncertainty drives harder renewal negotiation.",
+    bottomLine: "Quotes only. Now part of LevelBlue.",
   },
   "secops/arctic-wolf": {
     pricingModel: "platform-license",
@@ -2979,7 +2977,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Service tier: MDR vs. MDR + Managed Risk vs. full platform",
       "Security Operations Warranty coverage level",
     ],
-    bottomLine: "All-inclusive MDR costs more than self-managed SIEM but replaces 2-4 analyst hires — favorable TCO for lean teams.",
+    bottomLine: "Quotes only; a flat price that includes the security team.",
   },
   "secops/expel": {
     pricingModel: "platform-license",
@@ -2994,7 +2992,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Service tier: MDR vs. MDR + Phishing vs. full platform",
       "Integration complexity and number of technology connectors",
     ],
-    bottomLine: "Premium MDR justified by transparency and automation depth — strong long-term ROI for teams building internal skill.",
+    bottomLine: "Three service packages, all by quote.",
   },
   "secops/deepwatch": {
     pricingModel: "platform-license",
@@ -3009,7 +3007,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Squad service tier: essential vs. advanced vs. elite",
       "Add-on: Managed Vulnerability Management module pricing",
     ],
-    bottomLine: "Bundles Splunk licensing and management into MDR — high ACV but strong TCO vs separate Splunk plus managed fees.",
+    bottomLine: "Quotes only; a managed service that includes the security team.",
   },
   "secops/hunters-ai": {
     pricingModel: "consumption",
@@ -3017,14 +3015,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$100K–$500K",
     marketSegment: ["enterprise", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Data ingestion volume (events/day or GB/day to the security data lake)",
       "Query compute credits for hot-tier analytics",
       "Snowflake compute costs if using Hunters-on-Snowflake architecture",
     ],
-    bottomLine: "Consumption model kills the per-EPS tax of legacy SIEM — unlimited ingestion avoids log source prioritization.",
+    bottomLine: "Quotes only, after a demo.",
   },
   "secops/anvilogic": {
     pricingModel: "platform-license",
@@ -3032,14 +3030,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$75K–$400K",
     marketSegment: ["enterprise", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Number of data platform targets (Splunk, Snowflake, Databricks instances)",
       "Detection library tier: standard vs. advanced Armory access",
       "User seats for SOC analyst access",
     ],
-    bottomLine: "Additive to existing SIEM cost but works as migration insurance — modernize SIEM without rewriting detections.",
+    bottomLine: "Quotes only, with a 30-day trial.",
   },
   "secops/stellar-cyber": {
     pricingModel: "platform-license",
@@ -3054,7 +3052,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data ingestion volume across all connected security tools",
       "MSSP multi-tenant node count for managed service providers",
     ],
-    bottomLine: "Converged Open XDR replaces 4-6 point licenses — costs more than any one tool, far less than SIEM+NDR+UEBA+SOAR.",
+    bottomLine: "Quotes only; every customer gets every feature.",
   },
 
 
@@ -3600,14 +3598,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$100K–$1M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Bandwidth or asset count monitored across network, cloud, and email surfaces",
       "Module selection: Detect, Respond, Heal packages across different attack surfaces",
       "OT/ICS deployment complexity for industrial network monitoring",
     ],
-    bottomLine: "Significant premium reflecting AI research and deployment complexity — weigh against the 2-3 point tools it replaces.",
+    bottomLine: "Quotes only, with a 30-day trial.",
   },
   "secops/recorded-future": {
     pricingModel: "module-based",
@@ -3618,11 +3616,11 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Module selection: Threat Intelligence, Identity, SecOps, Third Party Risk, Fraud Intelligence",
-      "API volume and SIEM/SOAR integration call volume",
-      "User analyst seat count for the intelligence portal",
+      "Package: Core, Professional or Elite",
+      "Number of employees",
+      "Add-ons and extra capacity",
     ],
-    bottomLine: "Modular pricing lets buyers start with core threat intel and expand — full platform is costly but ROI is measurable.",
+    bottomLine: "Quotes only, based on package and company size.",
   },
   "secops/cyberark": {
     pricingModel: "module-based",
@@ -3637,7 +3635,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Session recording and monitoring volume",
       "Identity module add-ons: SSO, MFA, Lifecycle Management beyond PAM core",
     ],
-    bottomLine: "Most expensive PAM on the market — enterprise deployments regularly top $1M; breach-prevention ROI justifies it.",
+    bottomLine: "Quotes only. Now sold by Palo Alto Networks as Idira.",
   },
   "secops/beyondtrust": {
     pricingModel: "module-based",
@@ -3652,7 +3650,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Endpoint privilege management seat count for EPM deployment",
       "Privileged Remote Access session count for vendor access management",
     ],
-    bottomLine: "30-40% lower TCO than CyberArk for equivalent PAM — compelling in mid-market where CyberArk premium is hard to sell.",
+    bottomLine: "Quotes only; each product is licensed separately.",
   },
   "secops/varonis": {
     pricingModel: "per-seat",
@@ -3667,7 +3665,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data storage volume under management across file shares, M365, and SaaS",
       "MDDR managed service overlay pricing beyond platform licensing",
     ],
-    bottomLine: "Per-user pricing with data volume influence — discovered exposure findings typically deliver immediate ROI.",
+    bottomLine: "Quotes only. Varonis is being combined with Proofpoint.",
   },
   "secops/orca-security": {
     pricingModel: "consumption",
@@ -3675,14 +3673,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$80K–$500K",
     marketSegment: ["enterprise", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Cloud workload count (VMs, containers, serverless functions) across all connected accounts",
       "Module add-ons: DSPM, secrets scanning beyond base CSPM+CWPP",
       "Remediation workflow integration complexity",
     ],
-    bottomLine: "Priced 20-30% below Wiz for comparable CNAPP coverage — strong value for cost-conscious cloud security buyers.",
+    bottomLine: "Quotes only; the cost grows with the size of your cloud.",
   },
   "secops/armadin": {
     pricingModel: "enterprise-license",
@@ -3700,17 +3698,18 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "secops/horizon3-ai": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$25K/year for 500 assets (AWS list)",
+    transparency: "public-list",
+    startingPrice: "$50/asset/year (Core)",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Unique assets tested in 12 months; 500 minimum",
-      "Tier: Core $25K, Pro $32.5K or Elite $42.5K per 500 assets",
+      "Number of assets tested",
+      "Plan level: $50, $65 or $85 per asset a year",
+      "AWS listing starts at 500 assets",
     ],
-    bottomLine: "Rare list price for autonomous pentesting: about $50 per asset a year.",
+    bottomLine: "Published yearly price per asset, with unlimited tests.",
   },
 
   "secops/exaforce": {
@@ -3842,7 +3841,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Container and Kubernetes cluster count for CWPP coverage",
       "IaC scanning pipeline volume for developer security features",
     ],
-    bottomLine: "Consumption model competitive with Orca and Wiz — Fortinet partnership may add bundle discounts for its customers.",
+    bottomLine: "Quotes only. Now sold by Fortinet as FortiCNAPP.",
   },
   "secops/threatconnect": {
     pricingModel: "platform-license",
@@ -3857,7 +3856,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "SOAR playbook execution volume",
       "CAL intelligence sharing tier (community vs. enterprise feeds)",
     ],
-    bottomLine: "Unified TIP+SOAR priced below separate best-of-breed tools — best for teams fully operationalizing intel automation.",
+    bottomLine: "Quotes only. Now part of Dataminr.",
   },
   "secops/vectra-ai": {
     pricingModel: "consumption",
@@ -3872,7 +3871,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Cloud account and identity source count for cloud and identity detection",
       "Vectra MXDR managed service overlay pricing",
     ],
-    bottomLine: "Consumption pricing scales with network and cloud coverage — best where lateral movement detection ROI is measurable.",
+    bottomLine: "Quotes only; the cost grows with network and cloud coverage.",
   },
   "aiops/moogsoft": {
     pricingModel: "enterprise-license",
@@ -3904,7 +3903,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Platform expansion: email + Slack + Zoom + collaboration platforms",
       "Enterprise vs. Enterprise Plus feature tier selection",
     ],
-    bottomLine: "Per-mailbox premium vs Defender for O365 — BEC and vendor fraud detection justify it at $500K+ wire-fraud exposure.",
+    bottomLine: "Quotes only, usually based on the number of mailboxes.",
   },
 
 
@@ -4011,8 +4010,7 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "agentops/kognitos": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$3.00/worker-deployment unit (AWS Marketplace PAYG)",
+    transparency: "contact-sales",
     typicalACV: "Est. $50K–$250K for mid-market automation programs",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
