@@ -92,7 +92,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Specialized knowledge agent designed from the ground up for French and European IT helpdesk workflows.",
     "swot": {
       "strengths": [
-        "Rapid growth rate at +a significant share YoY in emerging EMEA market",
+        "Part of USU, which launched an AI-native IT service platform in October 2026",
         "Knowledge-base-first approach reduces hallucinations",
         "Strong product-market fit in French SME/mid-market segment"
       ],
@@ -144,7 +144,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Lightweight knowledge platform combining search, curation, and agent assist in a single interface.",
     "swot": {
       "strengths": [
-        "Proven $15M ARR scale with +a significant share growth demonstrates product viability",
         "Knowledge-first positioning differentiates from agent-first vendors",
         "Strong adoption among knowledge-intensive IT service teams"
       ],
@@ -198,7 +197,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Unmatched scale and real-time endpoint intelligence across enterprises",
         "Autonomous patching and discovery eliminate manual IT toil",
-        "Enterprise-proven platform with $400M ARR and a significant share growth",
+        "Privately valued at $9B",
         "Endpoint-first positioning captures unique niche in agentic IT ops"
       ],
       "weaknesses": [
@@ -249,7 +248,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Multilingual conversational AI platform automating IT service desk, HR, and customer operations with strong momentum across enterprise voice and chat channels.",
     "swot": {
       "strengths": [
-        "Proven enterprise traction: Est. $50M ARR at +a significant share YoY with $780M valuation",
+        "Going public through a merger with Bluerock, valued at about $550M combined",
         "Native voice and chat capabilities across 35+ languages reduce fragmentation",
         "Horizontal platform covers IT, HR, and customer service — broad TAM"
       ],
@@ -302,7 +301,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Focused product addressing acute service desk pain point: ticket deflection and auto-resolution",
-        "Strong growth signal: Est. $20M ARR at +a significant share YoY indicates product-market fit",
+        "Passed $100M ARR and raised a $54M Series E in September 2026",
         "Narrow scope reduces complexity versus horizontal platforms"
       ],
       "weaknesses": [
@@ -507,7 +506,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Large valuation ($1.1B) indicates strong investor conviction and capital runway",
-        "Extraordinary growth (+a significant share YoY) with early-stage revenue shows strong product-market fit",
+        "Raised a $77M Series B in September 2026, for $140M in total",
         "Cross-functional positioning (IT+HR+Finance) opens multiple revenue streams and use cases"
       ],
       "weaknesses": [
@@ -663,8 +662,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "No-code interface enables business users to build agents without developers.",
-        "Multi-domain focus (IT, HR, ops) positions as horizontal platform versus point solutions.",
-        "Strong growth (+a significant share YoY) reflects market traction and product-market fit signals."
+        "Multi-domain focus (IT, HR, ops) positions as horizontal platform versus point solutions."
       ],
       "weaknesses": [
         "Early-stage revenue and private funding limit go-to-market compared to incumbents.",
@@ -768,7 +766,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Native LLM approach reduces coding overhead for workflow automation",
-        "Fast growth trajectory (+a significant share YoY) indicates strong market traction",
+        "Acquired by Uniphore in August 2025, giving it a larger parent",
         "Early-stage positioning allows rapid iteration on core automation engine"
       ],
       "weaknesses": [
@@ -822,7 +820,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Established workflow orchestration reduces dependency on third-party automation partners"
       ],
       "weaknesses": [
-        "Moderate growth (+a significant share YoY) trails emerging AI-native competitors on velocity",
+        "Competes with better-funded AI-native startups",
         "Balancing two use cases (IT and CX) may dilute product focus and innovation speed",
         "Limited visibility in enterprise AI copilot category vs. well-funded platform vendors"
       ],
@@ -918,7 +916,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Real-time AI answer engine for support agents, surfacing contextual resolutions and reducing MTTR without escalation.",
     "swot": {
       "strengths": [
-        "Early revenue (Est. $5M ARR) and strong growth (+a significant share YoY) indicate product-market fit.",
         "Directly improves support agent productivity—reducing ticket resolution time measurably.",
         "Focused on IT support vs. broader enterprise search reduces scope and enables quick wins."
       ],
@@ -970,7 +967,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Purpose-built knowledge AI optimized for IT helpdesk deflection and agent productivity, not generic enterprise search.",
     "swot": {
       "strengths": [
-        "Domain focus on IT service desk knowledge management with proven adoption trajectory (+a significant share growth).",
+        "Focused on service desk knowledge; won a first joint European customer with Servion in 2026",
         "AI-powered semantic search and query resolution designed specifically for IT support workflows.",
         "Integration potential with major ITSM platforms (ServiceNow, Atlassian, BMC) for agent assist."
       ],
@@ -1041,7 +1038,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ]
     },
     "userLikes": [
-      "Measurable reduction in helpdesk ticket volume (a significant share deflection) with fast deployment.",
+      "Cuts help desk tickets by answering common questions, and deploys quickly.",
       "Conversational experience feels natural and meets users' expectations for modern AI assistants.",
       "Self-service resolution for common IT requests improves employee satisfaction and reduces wait times."
     ],
@@ -1073,7 +1070,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Team-first positioning targets high-value segments (engineering, SRE, security) with willingness to adopt AI tools.",
-        "Early growth (+a significant share YoY) validates demand for collaborative AI agents in IT and DevOps.",
+        "Raised a $40M Series B from Sequoia and Abstract in May 2026",
         "Likely tight integrations with Slack, GitHub, incident tools—embedding at point of work.",
         "Agent abstraction may be lighter than competitors, enabling faster time-to-productivity for technical teams."
       ],
@@ -1125,7 +1122,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Distinctive technical focus on agent memory; addresses hard problem of context persistence in multi-turn, long-running IT workflows.",
-        "Strong growth (+a significant share YoY) indicates strong product-market fit within agentic automation segment.",
         "Likely excellent foundation for agents that learn from past incidents and improve over time.",
         "Memory-first architecture may enable agents to handle complex, multi-step IT processes better than stateless alternatives."
       ],
@@ -1177,7 +1173,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Open-source positioning attracts engineering teams and reduces licensing concerns vs. proprietary platforms.",
-        "Strong growth (+a significant share YoY) and foundation community suggest healthy ecosystem and adoption trajectory.",
+        "Actively developed open source: version 3.6 was released in December 2026",
         "Flexible pipeline architecture supports custom IT use cases (incident search, knowledge management, agent assistants).",
         "No vendor lock-in: enterprises retain full control and can run on-premises or in private cloud."
       ],
@@ -1536,11 +1532,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "rpa/flowie": {
-    "competitiveEdge": "Mid-market focused, no-code procurement and finance workflow automation with a significant share YoY growth—nimble and specialized against larger P2P platforms.",
+    "competitiveEdge": "No-code procurement and finance automation for mid-market firms; now part of tax compliance company Sovos.",
     "swot": {
       "strengths": [
         "Deep vertical specialization in procurement and finance workflows",
-        "Rapid product iteration and customer responsiveness (a significant share growth)",
+        "Acquired by Sovos in October 2026, adding tax compliance reach",
         "Simple no-code interface reduces implementation burden vs. enterprise platforms"
       ],
       "weaknesses": [
@@ -1753,7 +1749,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Deep ERP integration reduces custom build time and deployment friction for finance teams.",
         "Focused product scope delivers specialized AP automation without overengineered features.",
-        "Steady growth trajectory (+a significant share YoY) indicates product-market fit in mid-market finance."
+        "Launched AI invoice processing (Rillion Capture) in March 2026"
       ],
       "weaknesses": [
         "Limited to accounts payable workflow; cannot address broader process automation beyond finance.",
@@ -1906,7 +1902,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-trained browser agent automates high-volume repetitive web tasks (lead research, competitor monitoring, data scraping) without RPA's heavyweight setup.",
     "swot": {
       "strengths": [
-        "Explosive growth (+a significant share YoY) signals strong product-market fit; browser-based deployment requires no infrastructure.",
+        "Runs in the browser, so it needs no infrastructure to set up",
         "AI training on workflows allows non-technical users to record and automate without learning code or RPA syntax.",
         "Focus on sales/marketing use cases (lead research, data collection) aligns with high-ROI quick-wins."
       ],
@@ -1958,7 +1954,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "No-code web monitoring and AI training on data extraction patterns scales repetitive data collection without engineering, addressing SMB's data ops gap.",
     "swot": {
       "strengths": [
-        "Strong growth (+a significant share YoY) and $5M ARR indicate product-market fit in SMB data automation segment.",
         "AI-assisted labeling of extracted data reduces configuration vs. manual CSS selector mapping.",
         "Web monitoring focus (alerts, scheduled checks) differentiates from pure scraping tools; fits ops and alert workflows."
       ],
@@ -2010,7 +2005,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Advanced form builder with embedded workflow automation and conditional logic enables rapid no-code deployment of data collection pipelines without separate tools.",
     "swot": {
       "strengths": [
-        "High growth (+a significant share YoY) signals strong demand for low-code form+workflow fusion.",
+        "Passed 10,000 paying customers in 2026",
         "Form-centric architecture uniquely positions Fillout for data collection and intake workflows vs. generic platforms.",
         "No-code conditional logic and branching support enables complex workflows without code or RPA specialists."
       ],
@@ -2062,7 +2057,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Visual no-code workflow builder purpose-built for operations teams and ecommerce, not IT; fast time-to-value for non-technical users.",
     "swot": {
       "strengths": [
-        "Strong product-market fit in ops/ecommerce segment with +a significant share YoY growth",
+        "Launched Prowork in June 2026 for larger finance and operations workflows",
         "Visual workflow paradigm is more intuitive than code-first automation tools",
         "Operational focus (inventory, fulfillment, returns) is differentiated vs. enterprise RPA"
       ],
@@ -2131,7 +2126,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "threats": [
         "Airslate expanding document workflow beyond e-signature into full AP automation",
-        "Low-code platforms (Zapier, Make, n8n) building DIY AP workflows at a significant share lower cost",
+        "Teams building their own AP workflows more cheaply with Zapier, Make or n8n",
         "Microsoft Power Automate gaining AP templates and AI capabilities in M365 bundles"
       ]
     },
@@ -2190,7 +2185,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     "userLikes": [
       "No-code builder simplifies contract, approval, and onboarding workflows for non-technical teams",
-      "E-signature built-in avoids separate tool subscription; reduces time-to-signature by a significant share",
+      "E-signature is built in, which avoids a separate tool and shortens signing time",
       "Affordable pricing ($10–50/month entry tiers) accessible to SMBs; no per-seat licensing"
     ],
     "userComplaints": [
@@ -2222,7 +2217,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "SMB-specific positioning with affordable pricing ($5M ARR indicates low seat cost) drives adoption",
         "Simple PO and approval workflow interface appeals to non-technical buyers",
-        "Strong growth (+a significant share YoY from early base) indicates viral adoption in target segment"
+        "Launched AI in April 2026 that turns supplier quotes into purchase requisitions"
       ],
       "weaknesses": [
         "Limited integrations vs. cloud-native competitors — integration depth lags Zapier and Make",
@@ -2272,7 +2267,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-powered browser agent using vision and reasoning to automate web-based workflows — replaces fragile Selenium scripts and RPA for unstructured web interactions.",
     "swot": {
       "strengths": [
-        "Exceptional growth (+a significant share YoY from early base) indicates viral adoption in target use case",
+        "More than 30,000 users; raised $2.7M in seed funding with Y Combinator",
         "Vision-based approach handles dynamic/changing web interfaces better than legacy RPA",
         "Eliminates need for brittle selectors and regular maintenance of Selenium/Puppeteer scripts",
         "LLM-native agent design positions well for GenAI workflow automation shift"
@@ -2327,7 +2322,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "AI-native architecture avoids traditional RPA coding complexity",
         "Non-invasive approach protects existing system investments",
-        "Strong growth trajectory (+a significant share YoY) in underserved modernization niche"
+        "Used by insurer Zavarovalnica Vita for compliance work"
       ],
       "weaknesses": [
         "Early-stage market positioning limited to enterprise awareness",
@@ -2377,7 +2372,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Tight vertical focus (accounting) enables deep product-market fit",
-        "Strong growth (+a significant share YoY) in underserved SMB finance automation",
+        "Raised $12M in August 2025 and launched its HpAI accounting engine",
         "Low barrier to entry for SMBs — reduces accounting staff burden and cost"
       ],
       "weaknesses": [
@@ -2480,7 +2475,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Dedicated web automation reduces custom scraping/API development burden",
-        "Strong growth (+a significant share YoY) indicates strong product-market fit in data extraction niche",
+        "Lets apps and AI agents call its tools directly over HTTP (Server Actors, November 2026)",
         "Lower TCO than building/maintaining custom browser automation infrastructure"
       ],
       "weaknesses": [
@@ -2585,7 +2580,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Managed service model with dedicated 24/7 SOC team; removes operational burden from customers",
-        "Strong growth trajectory (+a significant share YoY); well-positioned in mid-market MDR segment",
+        "Acquired an AI security startup in September 2026 to add AI observability",
         "Integrated threat intelligence and proactive hunting built into service delivery"
       ],
       "weaknesses": [
@@ -2643,7 +2638,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Traditional MSSP model faces margin pressure from cloud-native, higher-velocity MDR competitors",
-        "Lower growth (+a significant share YoY) suggests mature business facing market consolidation pressure",
+        "Mature business facing consolidation, now one of several LevelBlue brands",
         "Legacy on-prem SIEM dependencies slow adoption of modern cloud-first architectures"
       ],
       "opportunities": [
@@ -2691,7 +2686,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Tight focus on SMB/mid-market segment; pricing and UX optimized for lean security teams",
-        "Strong growth (+a significant share YoY) in underpenetrated SMB security services market",
+        "Part of Lumifi, which partnered with NetWitness on MDR for IT and OT in 2026",
         "Bundled SIEM+MDR reduces tool sprawl and simplifies deployment for smaller orgs"
       ],
       "weaknesses": [
@@ -2744,7 +2739,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Codeless automation platform significantly lowers deployment and customization barriers",
-        "High growth (+a significant share YoY) reflects market demand for simplified SOAR with intelligent workflows",
         "Case management and triage automation reduce alert fatigue and analyst burnout"
       ],
       "weaknesses": [
@@ -2797,7 +2791,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "AI-driven malware analysis is differentiated; provides SOC with instant triage and attribution",
-        "Exceptionally high growth (+a significant share YoY) reflects strong product-market fit in malware analysis space",
+        "Says revenue tripled in the first half of 2026; launched Workflows in August",
         "Reduces analyst expertise required for malware investigation; improves SOC efficiency dramatically"
       ],
       "weaknesses": [
@@ -3167,8 +3161,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Deep expertise in OT/ICS security with specialized threat detection tailored to industrial environments",
-        "Strong growth trajectory (+a significant share YoY) indicates market demand for OT-specific solutions",
-        "Private valuation of $1.8B reflects investor confidence in differentiated market positioning"
+        "Raised a $150M Series F in January 2026",
+        "Private valuation of about $3B reflects investor confidence in differentiated market positioning"
       ],
       "weaknesses": [
         "Niche positioning limits addressable market compared to broader security platforms",
@@ -3219,7 +3213,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Industrial cybersecurity platform combining OT-specific threat detection with proprietary ICS threat intelligence.",
     "swot": {
       "strengths": [
-        "Strong growth (+a significant share YoY) and high market demand for ICS-focused threat intelligence",
+        "Majority-owned by Accenture since September 2026; also bought runZero and NetRise",
         "Purpose-built for industrial environments with deep understanding of operational technology",
         "Established as key player in critical infrastructure security market segment"
       ],
@@ -3272,9 +3266,9 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Unified asset and device management providing complete inventory and visibility for cybersecurity asset management.",
     "swot": {
       "strengths": [
-        "Highest growth rate (+a significant share YoY) indicates strong market demand for asset visibility",
+        "Passed $200M ARR in May 2026",
         "Highest valuation ($2.6B) suggests strong investor confidence and market positioning",
-        "Estimated $100M ARR growing rapidly reflects broad enterprise adoption"
+        "More than $200M ARR reflects broad enterprise adoption"
       ],
       "weaknesses": [
         "Asset management is foundational layer, not primary security control",
@@ -3378,7 +3372,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-powered API security platform combining runtime detection and prevention for modern application threats.",
     "swot": {
       "strengths": [
-        "Strong growth (+a significant share YoY) indicates solid market traction for API security",
+        "Added built-in AI detection and response in September 2026",
         "AI-powered detection addresses complexity of modern API attack patterns",
         "Solid valuation ($1.4B) reflects investor confidence in API security market"
       ],
@@ -3431,7 +3425,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Hyperscale cloud-native SIEM designed for enterprise volume and real-time analytics at massive scale.",
     "swot": {
       "strengths": [
-        "Strong growth (+a significant share YoY) in competitive SIEM market indicates differentiation",
+        "Launched Strike48 in January 2026, a separate brand for agentic security",
         "Cloud-native architecture addresses scalability limitations of legacy SIEM",
         "Estimated $100M ARR reflects strong adoption among large enterprises"
       ],
@@ -3694,7 +3688,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Dark web intelligence and monitoring fill critical blind spot in external threat awareness",
         "Specialized focus yields domain expertise in illicit infrastructure and threat actor activity",
-        "Growing $10M+ ARR and +a significant share growth validate market demand for external threat intel"
+        "Launched the Ignite partner program for managed security providers in September 2026"
       ],
       "weaknesses": [
         "Narrow threat domain limits TAM vs. broad threat intelligence or SIEM platforms",
@@ -3745,7 +3739,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Unique extended TI platform integrating multiple intelligence sources for complete digital risk visibility.",
-        "Strong growth trajectory (+a significant share YoY) validates market demand for proactive threat intelligence.",
+        "Added human identity exposure monitoring in August 2026",
         "Cost-effective at estimated $20M ARR positioning versus legacy TI incumbents."
       ],
       "weaknesses": [
@@ -3798,7 +3792,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "NodeZero platform uniquely automates exploitation; validates controls against real attack chains vs. theoretical scans.",
-        "Exceptional growth (+a significant share YoY) and high valuation ($340M) indicate strong market traction.",
+        "Raised $250M in August 2026 at a valuation above $2B; more than 7,000 customers",
         "Reduces dependency on expensive external pentest firms; continuous validation at lower cost."
       ],
       "weaknesses": [
@@ -3850,7 +3844,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Continuous security validation and breach attack simulation enabling real-time detection of control gaps.",
     "swot": {
       "strengths": [
-        "Early-stage startup with +a significant share YoY growth indicates strong demand for continuous validation.",
         "Focus on continuous validation over annual pentests aligns with modern DevSecOps practices.",
         "Likely lower cost than traditional pentesting firms and established BAS platforms."
       ],
@@ -3905,7 +3898,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Established BAS vendor with proven market adoption and customer base.",
         "Continuous simulation model validated against regulatory frameworks (NIST, MITRE ATT&CK).",
-        "Growth trajectory (+a significant share YoY) reflects strong demand for breach simulation as security metric."
+        "Chosen by the US defense agency DISA in August 2026 as its exposure validation platform"
       ],
       "weaknesses": [
         "Maturing market with entrenched competitors; growth rate lower than early-stage competitors.",
@@ -3957,7 +3950,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Highest valuation and revenue in cohort ($1B/$100M ARR) reflects significant market leadership and traction.",
-        "Exceptional growth (+a significant share YoY) and profitability indicate strong product-market fit and enterprise adoption.",
+        "Passed $100M ARR in January 2026",
         "Autonomous exploitation model reduces reliance on expensive external pentesting and accelerates validation cycles."
       ],
       "weaknesses": [
@@ -4326,7 +4319,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Crowded ASPM market with well-funded competitors (Snyk, Wiz, Lacework) and incumbent expansion",
-        "Growth rate (+a significant share YoY) slower than smaller peers suggests market saturation or execution challenges",
+        "Competes with Snyk, Wiz and other larger security platforms",
         "Limited differentiation in runtime/behavior detection vs. static/policy-driven approaches"
       ],
       "opportunities": [
@@ -4372,7 +4365,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Broadest ASPM scope (full SDLC) differentiates from point-solution competitors",
-        "Strong growth (+a significant share YoY) and $1B+ valuation suggest strong execution and market traction",
+        "Valued at more than $1B; launched agentic workflows for fixing risks in August 2026",
         "SDLC integration appeals to enterprises seeking consolidated application security posture"
       ],
       "weaknesses": [
@@ -4423,7 +4416,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Autonomous AI agents performing analyst work (triage, investigation, response) address critical SOC staffing shortage",
-        "Exceptional growth (+a significant share YoY) demonstrates strong demand for autonomous SecOps AI",
+        "Released its own AI models for threat hunting in December 2026",
         "Integration across SIEM, SOAR, and EDR provides multi-stack automation vs. single-tool agents"
       ],
       "weaknesses": [
@@ -4475,7 +4468,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Cloud-native focus and $1B valuation signal strong market validation in high-growth segment",
         "Container and serverless coverage spans modern deployment models (Kubernetes, Fargate, Lambda)",
-        "Consistent growth (+a significant share YoY) and $100M ARR show established customer base and retention"
+        "Added runtime governance for AI agents in December 2026"
       ],
       "weaknesses": [
         "Specialized cloud-native positioning limits addressable market vs. broader infrastructure security",
@@ -4527,7 +4520,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Open-source (Zeek/Suricata) foundation provides transparency, extensibility, and avoids vendor lock-in",
         "Deep packet analysis and behavioral threat detection differentiate from siloed EDR/XDR tools",
-        "Strong growth (+a significant share YoY) and $60M ARR show solid market traction in NDR segment"
+        "Added network performance monitoring and asset classification in June 2026"
       ],
       "weaknesses": [
         "Open-source positioning attracts security teams but complicates commercial support and monetization",
@@ -4579,7 +4572,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Native zero trust architecture eliminates VPN infrastructure dependency",
         "DLP and activity governance built-in, reducing separate tools needed",
-        "Rapid growth (+a significant share YoY) signals strong market fit in browser-based security"
+        "Raised a $400M Series F in September 2026 at a $6.4B valuation"
       ],
       "weaknesses": [
         "Enterprise browser adoption requires organizational change management at scale",
@@ -4728,8 +4721,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Uniquely targets shadow SaaS where other tools go blind; captures governance risk",
-        "Agentless discovery reduces deployment friction and endpoint overhead vs. agent-based",
-        "Fast growth (+a significant share YoY) and strong product-market fit in SaaS identity governance"
+        "Agentless discovery reduces deployment friction and endpoint overhead vs. agent-based"
       ],
       "weaknesses": [
         "Focused on SaaS discovery/governance; limited endpoint, network, or cloud workload coverage",
@@ -4829,7 +4821,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Agentless approach eliminates endpoint and on-prem infrastructure complexity vs. agent models",
         "Covers all auth traffic (VPN, RDP, SSH, cloud APIs, SaaS) in single visibility/control plane",
-        "Strong growth (+a significant share YoY) and billion-dollar+ valuation signal enterprise product maturity"
+        "Acquired Fabrix Security in April 2026"
       ],
       "weaknesses": [
         "Requires network proxy or TAP access to inspect auth traffic—may not capture all flows",
@@ -5079,7 +5071,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Fast, agent-free discovery across legacy on-prem and cloud without requiring pre-installed credentials",
         "Strong differentiation in OT/ICS visibility where traditional CMDB tools struggle or require manual updates",
-        "Rapid growth momentum (+a significant share YoY) and recent funding demonstrates market validation and runway"
+        "Now part of Dragos, giving it the backing of majority owner Accenture"
       ],
       "weaknesses": [
         "Limited to asset discovery and CAASM — no threat detection, response, or SOC automation capabilities",
@@ -5130,8 +5122,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Continuous compliance automation — transforms manual audit evidence collection into a real-time, auditable compliance engine.",
     "swot": {
       "strengths": [
-        "Fast-growing compliance automation motion (+a significant share YoY) addresses genuine pain of SOC 2 and ISO 27001 audit preparation",
-        "Strong market validation evident in valuation ($2.45B) and ARR growth — trusted by thousands of startups and mid-market tech companies",
+        "Automates SOC 2 and ISO 27001 preparation, a slow and costly job for growing companies",
+        "Strong market validation evident in valuation ($4.15B) and ARR growth — trusted by thousands of startups and mid-market tech companies",
         "Integrates naturally into security teams' existing tooling stacks (AWS, GitHub, Okta) to centralize evidence collection"
       ],
       "weaknesses": [
@@ -5183,7 +5175,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-powered continuous data classification and exposure detection across multi-cloud, enabling precise insider-risk and compliance automation.",
     "swot": {
       "strengths": [
-        "Exceptional growth rate (+a significant share YoY) and AI-native positioning align with market demand for autonomous data security",
+        "Raised a $150M Series C led by Capital One Ventures in November 2026",
         "Continuous discovery and classification of sensitive data eliminates manual tagging bottlenecks that plague traditional DSPM tools",
         "Multi-cloud coverage (AWS, Azure, GCP) and agentless approach reduces operational complexity vs. legacy data loss prevention (DLP) systems"
       ],
@@ -5236,7 +5228,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Real-time identity attack surface visibility — detects credential exposures and phishing-susceptible accounts across cloud identities before exploitation.",
     "swot": {
       "strengths": [
-        "Rapid growth (+a significant share YoY) in identity attack surface management reflects strong market demand for proactive credential/phishing defense",
+        "Partnered with Proofpoint in September 2026, widening its reach",
         "Unique focus on identity exposure detection (credentials on GitHub, etc.) fills a gap left by traditional identity security vendors",
         "Cloud-native positioning and agentless approach integrates naturally into modern cloud identity stacks (Okta, Azure AD, AWS IAM)"
       ],
@@ -5896,8 +5888,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Deep SCOM expertise and integration; only viable modern UI layer for legacy Operations Manager shops.",
-        "Strong in hybrid IT and on-premises environments where SCOM remains deeply embedded.",
-        "Growing revenue and high growth rate (+a significant share YoY) indicate strong product-market fit in niche."
+        "Strong in hybrid IT and on-premises environments where SCOM remains deeply embedded."
       ],
       "weaknesses": [
         "SCOM dependency limits addressable market as enterprises adopt cloud-native and multi-cloud strategies.",
@@ -5947,7 +5938,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Full-stack APM coverage: application metrics, traces, logs, and real user monitoring in one platform.",
-        "High growth rate (+a significant share YoY) indicates strong product-market fit and customer adoption.",
+        "Launched combined web and mobile user monitoring with session replay in December 2026",
         "Developer-friendly; attracts product-driven teams seeking unified visibility without tool sprawl."
       ],
       "weaknesses": [
@@ -5998,7 +5989,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Strong positioning in log aggregation and pipeline architecture; proven at scale with cloud teams.",
-        "Steady growth (+a significant share YoY) and healthy revenue (~$30M ARR) suggest sustainable business model.",
+        "Its open-source AI SRE, AURA, won an Agentic AI Foundation award in October 2026",
         "Developer-centric brand (formerly LogDNA); strong in developer communities and cloud platforms."
       ],
       "weaknesses": [
@@ -6049,7 +6040,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Unified platform consolidates APM, infrastructure, and logs; early mover positioning in full-stack market",
-        "Rapid growth trajectory (+a significant share YoY) with lean cost structure appeals to mid-market budget holders",
+        "Launched OpsAI in May 2026, an AI agent that finds and fixes production issues",
         "Vendor-agnostic instrumentation minimizes lock-in; appeals to multi-cloud teams avoiding single-platform dependency"
       ],
       "weaknesses": [
@@ -6059,7 +6050,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "opportunities": [
         "Emerging data mesh architectures create demand for federated observability; positioned to serve distributed teams",
-        "Cost-sensitive buyers migrating from Datadog/Splunk see Middleware as lightweight alternative at a significant share savings",
+        "Buyers leaving Datadog or Splunk for a cheaper, lighter alternative",
         "API-first posture enables embedding in platform teams; packaging as managed observability for SaaS businesses"
       ],
       "threats": [
@@ -6204,7 +6195,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Solves critical pain point in platform engineering: service inventory + ownership tracking + standards automation",
         "Developer portal market accelerating; OpsLevel well-positioned as lightweight alternative to heavyweight platforms",
-        "Strong +a significant share YoY growth validates market demand for service maturity and ownership workflows"
+        "Previewed workflows, automations and an agent registry in November 2026"
       ],
       "weaknesses": [
         "Narrowly scoped to service catalog and standards; lacks observability, cost management, and FinOps integrations",
@@ -6257,7 +6248,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Comprehensive IDP platform bundling service catalog, standards, and governance; fewer integrations needed than point solutions",
         "Strong market positioning in platform engineering wave; early mover advantage as teams standardize on IDPs",
-        "Rapid growth (+a significant share YoY) and customer retention strong; product resonates with platform engineering leaders"
+        "Broadened from developer portal to engineering operations platform in May 2026"
       ],
       "weaknesses": [
         "Cortex acquisition by Splunk signals consolidation; product roadmap and independence now uncertain post-acquisition",
@@ -6308,7 +6299,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Developer-first self-service portal reduces toil and accelerates engineering velocity by centralizing software catalog discovery.",
     "swot": {
       "strengths": [
-        "Rapidly growing adoption (+a significant share YoY) signals strong product-market fit in developer tools segment.",
+        "Raised a $100M Series C led by General Atlantic in December 2025, at an $800M valuation",
         "Self-service model scales without expanding support overhead; empowers individual teams.",
         "Developer-centric positioning sidesteps direct competition with large observability/monitoring incumbents."
       ],
@@ -6411,7 +6402,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Developer-native \"monitoring as code\" model aligns with GitOps and Infrastructure-as-Code culture.",
-        "High growth (+a significant share YoY) and strong product-market fit in API/browser monitoring segment.",
+        "Added AI root cause analysis to its command-line tool in April 2026",
         "Low switching cost; integrates into existing workflows (GitHub, GitLab) without replacing core observability."
       ],
       "weaknesses": [
@@ -7033,7 +7024,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Freshworks acquisition provides enterprise sales motion, ITSM integration, and brand distribution",
-        "Strong ARR growth (+a significant share YoY) and revenue scale ($15M) suggest product-market fit in mid-market reliability",
+        "Now part of Freshworks, with access to its service management customers",
         "Full lifecycle positioning (prevention → detection → response → learning) differentiates vs. point tools"
       ],
       "weaknesses": [
@@ -7188,7 +7179,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Exceptional compression and query performance; handles massive metric volumes cost-effectively",
         "Open-source; strong community adoption and fork-friendly license; no vendor lock-in",
-        "Est. $3M ARR + a significant share YoY growth; validation of market fit and commercial sustainability"
+        "Launched VictoriaStack in November 2026: open-source metrics, logs and traces together"
       ],
       "weaknesses": [
         "Metrics-only; no native logs, traces, or events; requires multi-tool architectures",
@@ -7287,7 +7278,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "1-second metric granularity; captures transient performance issues missed by coarser sampling",
-        "Est. $5M ARR + a significant share YoY growth; sustainable business model; commercial validation",
+        "Added OpenTelemetry distributed tracing to its agent in October 2026",
         "Open-source with commercial backing; appeals to both self-service and enterprise buyers"
       ],
       "weaknesses": [
@@ -7337,7 +7328,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Focused on AI/LLM observability; unique positioning as incumbents play catch-up",
-        "Private ~$150M valuation + Est. $15M ARR + a significant share YoY growth; strong investor and revenue backing",
+        "Bought by Dynatrace for $915M in October 2026; its products continue",
         "Purpose-built for generative AI; captures unique observability challenges (drift, hallucination, latency)"
       ],
       "weaknesses": [
@@ -7387,7 +7378,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Specialized in model transparency and drift detection—addresses regulatory and quality concerns for ML ops teams.",
-        "Strong growth (+a significant share YoY) signals market traction in AI governance and responsible AI space.",
+        "CrowdStrike has agreed to buy it, with a reported price of about $400M",
         "Positioned early in emerging MLOps/LLMOps observability category before incumbents scaled offerings."
       ],
       "weaknesses": [
@@ -7485,10 +7476,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "aiops/braintrust": {
-    "competitiveEdge": "AI evaluation and logging platform with a significant share YoY growth; enables structured LLM experiments and production output scoring at scale.",
+    "competitiveEdge": "AI evaluation and logging platform for running structured LLM experiments and scoring production output at scale.",
     "swot": {
       "strengths": [
-        "Exceptionally high growth (+a significant share YoY) and strong product-market fit in LLMOps evaluation space.",
+        "Raised an $80M Series B led by ICONIQ in February 2026, at an $800M valuation",
         "Dataset management and experiment tracking reduce friction for teams running LLM A/B tests.",
         "API-first and vendor-neutral positioning appeals to teams avoiding lock-in with Splunk or Datadog."
       ],
@@ -7541,7 +7532,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Open-source pedigree (ELK Stack, Prometheus) provides credibility and reduces switching costs vs. proprietary.",
-        "Steady +a significant share YoY growth and $50M+ ARR signal profitable model and enterprise traction.",
+        "Launched OrionIQ, an agentic observability platform, in April 2026",
         "Significantly cheaper than Datadog/New Relic for logs and metrics; appeals to cost-sensitive customers."
       ],
       "weaknesses": [
@@ -7589,10 +7580,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "aiops/openobserve": {
-    "competitiveEdge": "Cloud-native open-source observability platform with 140x cost advantage over Elasticsearch; a significant share YoY growth signals explosive adoption.",
+    "competitiveEdge": "Open-source observability platform that says it stores data at 140x lower cost than Elasticsearch.",
     "swot": {
       "strengths": [
-        "Exceptional a significant share YoY growth indicates strong product-market fit in cost-sensitive observability segment.",
+        "Raised a $10M Series A in April 2026; used by more than 6,000 organizations",
         "140x storage cost advantage over Elasticsearch directly addresses enterprise TCO pain; compelling value prop.",
         "Open-source model builds community credibility and lowers switching costs; enables self-hosted deployments."
       ],

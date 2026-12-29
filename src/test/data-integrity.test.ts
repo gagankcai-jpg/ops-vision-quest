@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { allCategories } from "@/data";
+import { vendorProfiles } from "@/data/vendorProfiles";
 import baseline from "../../scripts/data-baseline.json";
 
 // TS-level mirror of scripts/check-data-invariants.js (which parses the .ts source with
@@ -68,5 +69,20 @@ describe("market data coverage", () => {
   it("totals at least 504 vendor profiles across all markets", () => {
     const total = allCategories.reduce((sum, c) => sum + c.vendors.length + c.startups.length, 0);
     expect(total).toBeGreaterThanOrEqual(504);
+  });
+});
+
+describe("vendor profile text", () => {
+  // A June 2026 bulk edit replaced percentages with "a significant share", leaving broken sentences.
+  it("has no broken placeholder phrases", () => {
+    const text = JSON.stringify(vendorProfiles);
+    expect(text.match(/.{0,40}(\+\s?a significant share|a significant share (YoY|growth|savings|lower|deflection)).{0,20}/g) ?? []).toEqual([]);
+  });
+
+  it("keeps at least two strengths and one weakness, opportunity and threat per vendor", () => {
+    for (const [key, { swot }] of Object.entries(vendorProfiles)) {
+      expect(swot.strengths.length, `${key} strengths`).toBeGreaterThanOrEqual(2);
+      for (const part of ["weaknesses", "opportunities", "threats"] as const) expect(swot[part].length, `${key} ${part}`).toBeGreaterThanOrEqual(1);
+    }
   });
 });
