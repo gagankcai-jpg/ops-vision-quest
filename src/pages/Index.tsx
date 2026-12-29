@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import HeroSection from "@/components/presentation/HeroSection";
 import SignalsTeaser from "@/components/presentation/SignalsTeaser";
+import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
 import { LAST_UPDATED } from "@/data/lastUpdated";
 import { useMarketData } from "@/hooks/useMarketData";
@@ -100,6 +101,7 @@ const Index = () => {
         <div id="comparison">
           <VendorComparisonMatrix />
         </div>
+        <AdvisoryCTA variant="home" className="container px-6 py-12" />
         <CategoryDeepDive />
       </Suspense>
     </PageShell>

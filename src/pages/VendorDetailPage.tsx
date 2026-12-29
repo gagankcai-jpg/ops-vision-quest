@@ -9,6 +9,7 @@ import {
   CreditCard, Cloud, Server, Layers, CheckCircle2, XCircle, ChevronRight,
   GitCompare,
 } from "lucide-react";
+import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
 import { SectionHeader } from "@/components/layout/SectionHeader";
 import { Surface } from "@/components/ui/surface";
@@ -616,6 +617,14 @@ const VendorDetailPage = () => {
                 />
               )}
             </div>
+
+            <AdvisoryCTA
+              variant="vendor"
+              slug={`${categorySlug}/${vendorSlug}`}
+              vendor={vendor.name}
+              pageUrl={vendorMeta.canonical}
+              className="pb-16"
+            />
           </div>
 
           {/* Sticky right rail TOC */}

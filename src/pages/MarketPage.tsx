@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { allCategories } from "@/data/marketData";
 import { useMarketData } from "@/hooks/useMarketData";
 import { LAST_UPDATED } from "@/data/lastUpdated";
+import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
 import CategorySection from "@/components/presentation/CategorySection";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -147,6 +148,8 @@ const MarketPage = () => {
       </div>
 
       <CategorySection data={data} index={0} />
+
+      <AdvisoryCTA variant="market" slug={data.id} market={data.title} className="container px-6 pb-16" />
 
       {/* Prev / Next navigation */}
       <nav

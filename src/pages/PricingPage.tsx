@@ -1,6 +1,7 @@
 import { useState, useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
+import { AdvisoryCTA } from "@/components/AdvisoryCTA";
 import { PageShell } from "@/components/layout/PageShell";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { LAST_UPDATED } from "@/data/lastUpdated";
@@ -571,6 +572,7 @@ const PricingPage = () => {
           </Tabs>
         </div>
 
+        <AdvisoryCTA variant="pricing" className="container px-6 pb-16 pt-6" />
       </div>
     </PageShell>
   );
