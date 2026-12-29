@@ -88,6 +88,9 @@ Never load page sections with `React.lazy` either: one failed file then blanks t
 - Vendor titles and descriptions: `src/lib/vendorMeta.js`, shared by the page and `scripts/generate-route-meta.js`.
 - Market titles: `MARKET_META` in `MarketPage.tsx`, copied in `generate-route-meta.js` (a test compares them).
   Keep titles to 60 characters, with no years.
+- "A vs B" pages (`/compare/:pair`): add an entry to `src/data/comparisons.json`. Write each answer by hand, with no figures
+  or dates; the facts table reads live data. Both vendors need pricing. If a vendor is removed, `check:data` fails until its
+  pairs are updated or removed. Keep the list selective: Google penalizes mass-produced pages.
 - Share images: `public/og/*.png`, drawn by `python3 scripts/generate-share-images.py` when a market is renamed.
 
 ### Per-market pages

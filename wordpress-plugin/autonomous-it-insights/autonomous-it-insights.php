@@ -67,6 +67,14 @@ add_action( 'template_redirect', function() {
         $out .= "<url><loc>" . esc_url( $loc ) . "</loc><changefreq>{$freq}</changefreq><priority>{$pri}</priority></url>";
     }
 
+    // "A vs B" pages, listed in the build's route manifest.
+    $meta_path = AIT_PLUGIN_DIR . 'app/route-meta.json';
+    $routes    = is_readable( $meta_path ) ? json_decode( file_get_contents( $meta_path ), true ) : [];
+    foreach ( array_keys( is_array( $routes ) ? $routes : [] ) as $route ) {
+        if ( strpos( $route, 'compare/' ) !== 0 ) continue;
+        $out .= "<url><loc>" . esc_url( $base . '/' . $route ) . "</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>";
+    }
+
     if ( ! empty( $vendor_rows ) ) {
         foreach ( $vendor_rows as $row ) {
             $loc  = $base . '/vendor/' . rawurlencode( $row->category ) . '/' . rawurlencode( $row->vendor_slug );

@@ -89,6 +89,15 @@ const disclosed = validateDisclosures(readFileSync(join(root, 'src/data/disclosu
 errors.push(...disclosed.errors);
 for (const w of disclosed.warnings) console.warn(`⚠ ${w}`);
 
+// Each "A vs B" page needs both vendors to exist and have pricing.
+const pricingSrc = readFileSync(join(root, 'src/data/pricingData.ts'), 'utf8');
+for (const pair of JSON.parse(readFileSync(join(root, 'src/data/comparisons.json'), 'utf8'))) {
+  for (const { key } of [pair.a, pair.b]) {
+    if (!vendorKeys.has(key) || !pricingSrc.includes(`"${key}":`))
+      errors.push(`comparison "${pair.slug}": ${key} is missing or has no pricing. Update or remove this pair in src/data/comparisons.json`);
+  }
+}
+
 if (errors.length) {
   console.error('\n✗ data invariant check FAILED:\n  - ' + errors.join('\n  - ') + '\n');
   process.exit(1);

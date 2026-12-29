@@ -10,6 +10,7 @@ import {
   GitCompare,
 } from "lucide-react";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
+import { ComparisonLinks } from "@/components/ComparisonLinks";
 import { DisclosureNote } from "@/components/DisclosureNote";
 import { PageShell } from "@/components/layout/PageShell";
 import { SectionHeader } from "@/components/layout/SectionHeader";
@@ -17,6 +18,7 @@ import { Surface } from "@/components/ui/surface";
 import { Stat } from "@/components/ui/stat";
 import { allCategories } from "@/data/marketData";
 import { vendorProfiles } from "@/data/vendorProfiles";
+import { comparisonsFor } from "@/lib/comparisons";
 import { relatedVendors } from "@/lib/relatedVendors";
 import { vendorMeta } from "@/lib/vendorMeta.js";
 import { toVendorSlug } from "@/lib/vendorSlug";
@@ -639,6 +641,7 @@ const VendorDetailPage = () => {
                 currentName={vendor.name}
                 categoryColor={categoryColor}
               />
+              <ComparisonLinks items={comparisonsFor(`${categorySlug}/${vendorSlug}`)} className="container px-6 pb-12" />
             </div>
 
             <AdvisoryCTA

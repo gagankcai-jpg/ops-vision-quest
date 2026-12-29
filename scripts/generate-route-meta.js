@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { compareMeta } from '../src/lib/compareMeta.js';
 import { vendorMeta } from '../src/lib/vendorMeta.js';
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -146,6 +147,11 @@ for (const [id, m] of Object.entries(MARKET_META)) {
     canonical: `${BASE_URL}/market/${id}`,
     jsonld: MARKET_JSONLD[id],
   };
+}
+
+// ── "A vs B" pages ─────────────────────────────────────────────────────────────
+for (const pair of JSON.parse(readFileSync(join(root, 'src/data/comparisons.json'), 'utf8'))) {
+  routes[`compare/${pair.slug}`] = { ...compareMeta(pair), canonical: `${BASE_URL}/compare/${pair.slug}` };
 }
 
 // ── Vendor profile pages ───────────────────────────────────────────────────────

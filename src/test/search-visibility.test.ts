@@ -4,6 +4,8 @@ import { allCategories } from "@/data";
 import { pricingData } from "@/data/pricingData";
 import { shareImage } from "@/components/seo/PageMeta";
 import type { VendorEntry } from "@/components/presentation/CategorySection";
+import { compareMeta } from "@/lib/compareMeta.js";
+import { comparisons, comparisonsIn, relatedComparisons } from "@/lib/comparisons";
 import { relatedVendors } from "@/lib/relatedVendors";
 import { vendorMeta } from "@/lib/vendorMeta.js";
 import { toVendorSlug } from "@/lib/vendorSlug";
@@ -73,4 +75,46 @@ describe("alternatives on vendor pages", () => {
 
 it("never lazy-loads homepage sections, since one failed file would blank the page", () => {
   expect(readFileSync("src/pages/Index.tsx", "utf8")).not.toMatch(/\blazy\(/);
+});
+
+describe("comparison pages", () => {
+  const vendors = new Map<string, VendorEntry>(allCategories.flatMap((c) => lists(c).flat().map((v) => [`${c.id}/${toVendorSlug(v.name)}`, v] as const)));
+
+  it("compares two real, different vendors with pricing, once per pair", () => {
+    const pairs = new Set<string>();
+    for (const c of comparisons) {
+      for (const { key } of [c.a, c.b]) {
+        expect(vendors.has(key), key).toBe(true);
+        expect(pricingData[key], key).toBeDefined();
+      }
+      expect(c.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*-vs-[a-z0-9]+(-[a-z0-9]+)*$/);
+      pairs.add([c.a.key, c.b.key].sort().join());
+    }
+    expect(pairs.size).toBe(comparisons.length);
+    expect(new Set(comparisons.map((c) => c.slug)).size).toBe(comparisons.length);
+  });
+
+  it("keeps figures that go stale out of the written answers", () => {
+    for (const c of comparisons)
+      expect([c.answer, ...c.chooseA, ...c.chooseB].join(" ").replace(/S\/4HANA|Microsoft 365/g, ""), c.slug).not.toMatch(/[$€%]|\b\d/);
+  });
+
+  it("has short, unique titles that match the server metadata", () => {
+    for (const c of comparisons) {
+      const { title, description } = routes[`compare/${c.slug}`];
+      expect({ title, description }).toEqual(compareMeta(c));
+      expect(title.length, title).toBeLessThanOrEqual(60);
+      expect(description.length).toBeLessThanOrEqual(155);
+    }
+    expect(new Set(comparisons.map((c) => compareMeta(c).title)).size).toBe(comparisons.length);
+  });
+
+  it("lists every pair under a market and suggests others to read", () => {
+    expect(allCategories.flatMap((c) => comparisonsIn(c.id))).toHaveLength(comparisons.length);
+    for (const c of comparisons) {
+      const next = relatedComparisons(c);
+      expect(next.length).toBeGreaterThanOrEqual(4);
+      expect(next).not.toContain(c);
+    }
+  });
 });

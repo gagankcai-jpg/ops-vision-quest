@@ -5,9 +5,12 @@ import { allCategories } from "@/data/marketData";
 import { useMarketData } from "@/hooks/useMarketData";
 import { LAST_UPDATED } from "@/data/lastUpdated";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
+import { ComparisonLinks } from "@/components/ComparisonLinks";
 import { PageShell } from "@/components/layout/PageShell";
+import { SectionHeader } from "@/components/layout/SectionHeader";
 import CategorySection from "@/components/presentation/CategorySection";
 import { PageMeta, shareImage } from "@/components/seo/PageMeta";
+import { comparisonsIn } from "@/lib/comparisons";
 
 const SLUG_ORDER = ["aiops", "itom", "rpa", "agentops", "secops"];
 
@@ -151,6 +154,11 @@ const MarketPage = () => {
       </div>
 
       <CategorySection data={data} index={0} />
+
+      <section className="container px-6 pb-16 pt-12">
+        <SectionHeader title="Popular comparisons" />
+        <ComparisonLinks items={comparisonsIn(data.id)} />
+      </section>
 
       <AdvisoryCTA variant="market" slug={data.id} market={data.title} className="container px-6 pb-16" />
 

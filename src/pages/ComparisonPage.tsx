@@ -8,12 +8,14 @@ import {
   ThumbsUp, AlertCircle, Users, Target, Cloud, Server, Layers,
   CheckCircle2, XCircle, CreditCard,
 } from "lucide-react";
+import { ComparisonLinks } from "@/components/ComparisonLinks";
 import { DisclosureNote } from "@/components/DisclosureNote";
 import { PageShell } from "@/components/layout/PageShell";
 import { Surface } from "@/components/ui/surface";
 import { cn } from "@/lib/utils";
 import { allCategories } from "@/data/marketData";
 import { vendorProfiles } from "@/data/vendorProfiles";
+import { comparisonsIn } from "@/lib/comparisons";
 import { toVendorSlug } from "@/lib/vendorSlug";
 import { pricingData } from "@/data/pricingData";
 import type { VendorEntry } from "@/components/presentation/CategorySection";
@@ -256,6 +258,14 @@ function EmptyComparePicker({ onSelect }: { onSelect: (key: string) => void }) {
         <p className="mt-8 text-center text-xs text-muted-foreground">
           Tip: you can also add vendors from a profile page or from any vendor table on the site.
         </p>
+
+        <h2 className="mt-14 font-display text-xl font-semibold text-foreground">Popular comparisons</h2>
+        {allCategories.map((cat) => (
+          <section key={cat.id} className="mt-6">
+            <h3 className="mb-3 text-sm font-medium text-muted-foreground">{cat.title}</h3>
+            <ComparisonLinks items={comparisonsIn(cat.id)} />
+          </section>
+        ))}
       </div>
     </div>
   );

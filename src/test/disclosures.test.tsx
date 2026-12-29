@@ -61,5 +61,5 @@ it("only the vendor and compare pages can read disclosures, so they cannot affec
   const files = (readdirSync("src", { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.startsWith("test"));
   const using = (re: RegExp) => files.filter((f) => re.test(readFileSync(join("src", f), "utf8"))).sort();
   expect(using(/data\/disclosures"/)).toEqual(["components/DisclosureNote.tsx"]);
-  expect(using(/components\/DisclosureNote"/)).toEqual(["pages/ComparisonPage.tsx", "pages/VendorDetailPage.tsx"]);
+  expect(using(/components\/DisclosureNote"/)).toEqual(["pages/ComparePairPage.tsx", "pages/ComparisonPage.tsx", "pages/VendorDetailPage.tsx"]);
 });

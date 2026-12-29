@@ -5,7 +5,7 @@ const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 155;
 
 /** Cut at a word boundary, without a dangling dash or comma. */
-function clip(text, max) {
+export function clip(text, max) {
   if (text.length <= max) return text;
   return text.slice(0, max - 1).replace(/\s+\S*$/, "").replace(/[\s,;:—–-]+$/, "") + "…";
 }

@@ -77,6 +77,10 @@ export const routes: RouteRecord[] = [
         path: "compare",
         lazy: async () => ({ Component: (await import("./pages/ComparisonPage")).default }),
       },
+      {
+        path: "compare/:pair",
+        lazy: async () => ({ Component: (await import("./pages/ComparePairPage")).default }),
+      },
       { path: "*", element: <NotFound /> },
     ],
   },

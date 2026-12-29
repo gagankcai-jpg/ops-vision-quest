@@ -1,0 +1,692 @@
+[
+  {
+    "slug": "datadog-vs-dynatrace",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/datadog",
+      "name": "Datadog"
+    },
+    "b": {
+      "key": "aiops/dynatrace",
+      "name": "Dynatrace"
+    },
+    "answer": "Datadog suits cloud-native teams that want broad integrations and a quick start. Dynatrace suits large enterprises that need automatic root cause analysis and hybrid or on-premises support. Both get expensive at scale, but in different ways: Datadog as you add products and logs, Dynatrace as you add hosts.",
+    "chooseA": [
+      "Your systems run mostly in the cloud or on Kubernetes",
+      "You want one tool for metrics, traces, logs and security",
+      "You need integrations with many different services"
+    ],
+    "chooseB": [
+      "You want the tool to find the root cause for you",
+      "You run a mix of cloud and on-premises systems",
+      "You have an enterprise budget and time to learn a deep product"
+    ]
+  },
+  {
+    "slug": "datadog-vs-new-relic",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/datadog",
+      "name": "Datadog"
+    },
+    "b": {
+      "key": "aiops/new-relic",
+      "name": "New Relic"
+    },
+    "answer": "Datadog has the wider range of products and integrations. New Relic is simpler to budget for, because you pay for users and data instead of hosts. Teams with many hosts and few users often find New Relic cheaper; teams that want the broadest platform tend to choose Datadog.",
+    "chooseA": [
+      "You want infrastructure, logs and security in one broad platform",
+      "You rely on many cloud services and need ready-made integrations",
+      "You can actively manage usage to control the bill"
+    ],
+    "chooseB": [
+      "You have many hosts but only a few people who need full access",
+      "You want a generous free plan to start with",
+      "You want the whole platform without buying separate products"
+    ]
+  },
+  {
+    "slug": "datadog-vs-splunk",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/datadog",
+      "name": "Datadog"
+    },
+    "b": {
+      "key": "aiops/splunk",
+      "name": "Splunk"
+    },
+    "answer": "Datadog is the easier choice for monitoring cloud applications. Splunk is stronger when you need to search huge volumes of machine data, or want security and IT operations on the same data. Splunk usually costs more to run and needs people who know its search language.",
+    "chooseA": [
+      "Your main need is monitoring applications and cloud infrastructure",
+      "You want engineers to serve themselves with little training",
+      "You want published prices and a software-as-a-service product"
+    ],
+    "chooseB": [
+      "Security monitoring matters as much as observability",
+      "You need to run on-premises or in a regulated environment",
+      "You have specialists who can write and maintain searches"
+    ]
+  },
+  {
+    "slug": "grafana-vs-datadog",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/grafana-labs",
+      "name": "Grafana"
+    },
+    "b": {
+      "key": "aiops/datadog",
+      "name": "Datadog"
+    },
+    "answer": "Grafana is open source at its core and costs less, but your team does more of the work. Datadog costs more and does more for you out of the box. Choose Grafana if you already use Prometheus and have the skills; choose Datadog if you want a finished product.",
+    "chooseA": [
+      "You already use Prometheus or other open-source tools",
+      "You want to avoid being tied to one vendor",
+      "Keeping costs down matters more than having everything built in"
+    ],
+    "chooseB": [
+      "You want monitoring that works with little setup",
+      "You need built-in anomaly detection and security monitoring",
+      "You would rather pay more than run and tune the tools yourself"
+    ]
+  },
+  {
+    "slug": "elastic-vs-splunk",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/elastic",
+      "name": "Elastic"
+    },
+    "b": {
+      "key": "aiops/splunk",
+      "name": "Splunk"
+    },
+    "answer": "Elastic is the lower-cost choice for searching logs and security data, especially if your team can manage it. Splunk is more mature and handles almost any data source, but it is one of the most expensive options. Many teams look at Elastic when Splunk bills become too high.",
+    "chooseA": [
+      "You want strong log search at a lower cost",
+      "Your team already knows Elasticsearch and Kibana",
+      "You want to start free and grow from there"
+    ],
+    "chooseB": [
+      "You need the most mature security and IT operations platform",
+      "You collect data in many formats at very large scale",
+      "You already have Splunk skills and content in place"
+    ]
+  },
+  {
+    "slug": "pagerduty-vs-incident-io",
+    "market": "aiops",
+    "a": {
+      "key": "aiops/pagerduty",
+      "name": "PagerDuty"
+    },
+    "b": {
+      "key": "aiops/incident-io",
+      "name": "incident.io"
+    },
+    "answer": "PagerDuty is the established choice for on-call scheduling and alert escalation in large organizations. incident.io is built around Slack and is better at running and learning from the incident itself. If your team lives in Slack, start with incident.io; if you have complex on-call needs, start with PagerDuty.",
+    "chooseA": [
+      "You run large or complicated on-call rotations",
+      "You need integrations with many monitoring tools",
+      "You want alert grouping and automation from the same vendor"
+    ],
+    "chooseB": [
+      "Your engineers already handle incidents in Slack",
+      "You want post-incident reports drafted for you",
+      "You want a simple tool with published prices"
+    ]
+  },
+  {
+    "slug": "servicenow-vs-jira-service-management",
+    "market": "itom",
+    "a": {
+      "key": "itom/servicenow",
+      "name": "ServiceNow"
+    },
+    "b": {
+      "key": "itom/atlassian-jira-sm",
+      "name": "Jira Service Management"
+    },
+    "answer": "ServiceNow is the stronger platform for large enterprises with complex processes across IT, HR and security. Jira Service Management costs far less and suits teams that already work in Jira. The main question is whether you need ServiceNow's depth enough to justify its price and longer rollout.",
+    "chooseA": [
+      "You have thousands of employees and complex IT processes",
+      "You want IT, HR and security workflows on one platform",
+      "You need a deep configuration database and strict controls"
+    ],
+    "chooseB": [
+      "Your developers already use Jira and Confluence",
+      "You want to start free or at a low published price",
+      "You want IT support and software teams to work in one place"
+    ]
+  },
+  {
+    "slug": "freshservice-vs-servicenow",
+    "market": "itom",
+    "a": {
+      "key": "itom/freshservice",
+      "name": "Freshservice"
+    },
+    "b": {
+      "key": "itom/servicenow",
+      "name": "ServiceNow"
+    },
+    "answer": "Freshservice covers most everyday IT service needs, goes live in weeks and has published prices. ServiceNow goes much deeper, but it costs more and takes longer to set up. Mid-sized companies usually do well with Freshservice; large or heavily regulated ones often need ServiceNow.",
+    "chooseA": [
+      "You are a mid-sized company replacing email or an older tool",
+      "You want to be live in weeks, not months",
+      "You want clear pricing and little training"
+    ],
+    "chooseB": [
+      "You need advanced change, asset and configuration management",
+      "You run many IT teams with different processes",
+      "You have the budget and specialists to run a large platform"
+    ]
+  },
+  {
+    "slug": "freshservice-vs-jira-service-management",
+    "market": "itom",
+    "a": {
+      "key": "itom/freshservice",
+      "name": "Freshservice"
+    },
+    "b": {
+      "key": "itom/atlassian-jira-sm",
+      "name": "Jira Service Management"
+    },
+    "answer": "Both are affordable next to the big enterprise platforms. Freshservice is easier for general IT teams and works well out of the box. Jira Service Management is the better fit when IT works closely with software developers, because both sides share the same system.",
+    "chooseA": [
+      "Your service desk supports the whole company, not just developers",
+      "You want the simplest interface for agents and employees",
+      "You want AI ticket handling with little setup"
+    ],
+    "chooseB": [
+      "Your company already runs on Jira and Confluence",
+      "You want to link IT changes to software releases",
+      "You have three agents or fewer and want a free plan"
+    ]
+  },
+  {
+    "slug": "bmc-helix-vs-servicenow",
+    "market": "itom",
+    "a": {
+      "key": "itom/bmc-helix-itsm",
+      "name": "BMC Helix"
+    },
+    "b": {
+      "key": "itom/servicenow",
+      "name": "ServiceNow"
+    },
+    "answer": "Both are enterprise platforms with long projects and high prices. BMC Helix fits organizations that follow ITIL closely or run mainframes. ServiceNow has the larger ecosystem, a more modern interface and wider use beyond IT, which makes it the safer choice for most large companies.",
+    "chooseA": [
+      "You follow ITIL processes closely and need them built in",
+      "You already run BMC Remedy or mainframe systems",
+      "You work in a regulated industry and need on-premises options"
+    ],
+    "chooseB": [
+      "You want one platform for IT, HR and security workflows",
+      "You want the largest choice of partners and integrations",
+      "You plan to use AI across the whole platform"
+    ]
+  },
+  {
+    "slug": "ninjaone-vs-atera",
+    "market": "itom",
+    "a": {
+      "key": "itom/ninjaone",
+      "name": "NinjaOne"
+    },
+    "b": {
+      "key": "itom/atera",
+      "name": "Atera"
+    },
+    "answer": "The biggest difference is how you pay. NinjaOne charges for each device, while Atera charges for each technician with unlimited devices. Atera is often cheaper for a small team looking after many devices. NinjaOne is stronger on patching and endpoint management.",
+    "chooseA": [
+      "Patching and device management are your main needs",
+      "You are an internal IT team as well as, or instead of, a service provider",
+      "You have many technicians and a modest number of devices"
+    ],
+    "chooseB": [
+      "You have a few technicians managing many devices",
+      "You want remote management, ticketing and billing in one product",
+      "You are a small service provider and want predictable costs"
+    ]
+  },
+  {
+    "slug": "jamf-vs-iru-kandji",
+    "market": "itom",
+    "a": {
+      "key": "itom/jamf",
+      "name": "Jamf"
+    },
+    "b": {
+      "key": "itom/iru",
+      "name": "Iru (Kandji)"
+    },
+    "answer": "Jamf goes deepest on Apple devices and suits large Mac, iPhone and iPad fleets. Iru, formerly Kandji, started with Apple too, but now adds Windows, Android, identity and security in one product. Choose Jamf for depth on Apple; choose Iru to replace several tools at once.",
+    "chooseA": [
+      "Your fleet is mostly or entirely Apple",
+      "You need support for new Apple releases as soon as they ship",
+      "You are a school, or a large company with many Apple devices"
+    ],
+    "chooseB": [
+      "You want device management, security and compliance together",
+      "You have some Windows or Android devices alongside Macs",
+      "You are a growing company with a small IT team"
+    ]
+  },
+  {
+    "slug": "uipath-vs-automation-anywhere",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/uipath",
+      "name": "UiPath"
+    },
+    "b": {
+      "key": "rpa/automation-anywhere",
+      "name": "Automation Anywhere"
+    },
+    "answer": "UiPath has the larger ecosystem and the wider range of tools, including process mining and testing. Automation Anywhere was rebuilt for the cloud and is lighter to run. Both target large enterprises at similar budgets, so partner support and hosting needs often decide it.",
+    "chooseA": [
+      "You want the largest choice of partners, skills and ready-made parts",
+      "You need process mining and testing alongside automation",
+      "You need full on-premises or hybrid hosting"
+    ],
+    "chooseB": [
+      "You want a cloud-first platform with less to manage",
+      "You want AI agents for IT and employee support from the same vendor",
+      "You are starting fresh with no older robots to move"
+    ]
+  },
+  {
+    "slug": "uipath-vs-power-automate",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/uipath",
+      "name": "UiPath"
+    },
+    "b": {
+      "key": "rpa/microsoft-power-automate",
+      "name": "Power Automate"
+    },
+    "answer": "Power Automate is the low-cost choice if you already use Microsoft 365. UiPath is the better choice for complex, high-volume automation across many older systems. Many companies use both: Power Automate for everyday approvals and UiPath for the heavy work.",
+    "chooseA": [
+      "You automate complex work across many older or non-Microsoft systems",
+      "You run many unattended robots and need central control",
+      "You have a dedicated automation team"
+    ],
+    "chooseB": [
+      "Your company already runs on Microsoft 365",
+      "You want office staff to build simple workflows themselves",
+      "You want a low published price per user"
+    ]
+  },
+  {
+    "slug": "uipath-vs-blue-prism",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/uipath",
+      "name": "UiPath"
+    },
+    "b": {
+      "key": "rpa/ss-c-blue-prism",
+      "name": "Blue Prism"
+    },
+    "answer": "UiPath is ahead on breadth, ease of use and pace of new features. SS&C Blue Prism remains a solid choice for unattended back-office automation where control and audit trails matter most, such as banking. For most new programs, UiPath is the more common starting point.",
+    "chooseA": [
+      "You want both attended and unattended automation",
+      "You want business users to build some automations",
+      "You want a large pool of skills and partners"
+    ],
+    "chooseB": [
+      "You run high-volume back-office work with no human involved",
+      "You need strict governance and detailed audit trails",
+      "You already have Blue Prism robots that work well"
+    ]
+  },
+  {
+    "slug": "celonis-vs-sap-signavio",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/celonis",
+      "name": "Celonis"
+    },
+    "b": {
+      "key": "rpa/signavio",
+      "name": "SAP Signavio"
+    },
+    "answer": "Celonis is the stronger tool for finding and fixing process problems across many systems. SAP Signavio is the natural choice if you mainly run SAP, especially when you are planning a move to S/4HANA and want to model processes as well as measure them.",
+    "chooseA": [
+      "Your processes cross SAP and many other systems",
+      "You want to act on problems, not only report them",
+      "You have a dedicated process team and an enterprise budget"
+    ],
+    "chooseB": [
+      "You mainly run SAP and are planning an S/4HANA move",
+      "You want to design and document processes with business teams",
+      "You prefer to buy from your existing SAP relationship"
+    ]
+  },
+  {
+    "slug": "n8n-vs-zapier",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/n8n",
+      "name": "n8n"
+    },
+    "b": {
+      "key": "rpa/zapier",
+      "name": "Zapier"
+    },
+    "answer": "Zapier is the easiest way for non-technical people to connect apps. n8n suits technical teams that want to host it themselves, add code or keep data in their own network. n8n usually costs less at high volume, while Zapier has far more ready-made app connections.",
+    "chooseA": [
+      "You have someone technical to set it up",
+      "You need to keep data on your own servers",
+      "You build longer workflows with code or AI steps"
+    ],
+    "chooseB": [
+      "You want to automate everyday tasks without technical help",
+      "You need a connection to a less common app",
+      "You want something working in minutes"
+    ]
+  },
+  {
+    "slug": "make-vs-zapier",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/make",
+      "name": "Make"
+    },
+    "b": {
+      "key": "rpa/zapier",
+      "name": "Zapier"
+    },
+    "answer": "Zapier is simpler and connects to more apps. Make gives you a visual canvas that handles branching and data changes better, and it usually costs less for complex workflows. Start with Zapier for simple tasks; choose Make when your workflows have many steps and conditions.",
+    "chooseA": [
+      "Your workflows branch, loop or reshape data",
+      "You want to see the whole workflow on one canvas",
+      "You want more for your money at higher volumes"
+    ],
+    "chooseB": [
+      "You want the easiest tool to learn",
+      "Your workflows are short and straightforward",
+      "You need the widest choice of app connections"
+    ]
+  },
+  {
+    "slug": "appian-vs-pega",
+    "market": "rpa",
+    "a": {
+      "key": "rpa/appian",
+      "name": "Appian"
+    },
+    "b": {
+      "key": "rpa/pega",
+      "name": "Pega"
+    },
+    "answer": "Both combine case management, workflow and AI for complex processes. Appian is quicker to build with and strong in government. Pega goes deeper on decisions and customer service in banking and insurance, but it costs more, takes longer and needs specialist developers.",
+    "chooseA": [
+      "You want to build process applications quickly with low code",
+      "You work in government or need its security approvals",
+      "You want to connect people, robots and systems in one process"
+    ],
+    "chooseB": [
+      "You handle complex claims, loans or service cases at large scale",
+      "You want automated decisions and customer service together",
+      "You can invest in a long project and specialist skills"
+    ]
+  },
+  {
+    "slug": "servicenow-now-assist-vs-atlassian-intelligence-rovo",
+    "market": "agentops",
+    "a": {
+      "key": "agentops/servicenow-now-assist",
+      "name": "ServiceNow Now Assist"
+    },
+    "b": {
+      "key": "agentops/atlassian-intelligence",
+      "name": "Atlassian Intelligence (Rovo)"
+    },
+    "answer": "The platform you already use should decide this. Now Assist goes further in handling IT requests from start to finish, but it is an extra cost on ServiceNow. Atlassian's AI, now sold as Rovo, comes with paid Jira Service Management plans and is better for summaries, search and drafting.",
+    "chooseA": [
+      "You already run ServiceNow for IT service management",
+      "You want AI to complete requests, not only assist agents",
+      "You need strong controls over what AI can do"
+    ],
+    "chooseB": [
+      "Your teams already work in Jira and Confluence",
+      "You want AI included in your plan, not as a large add-on",
+      "You mainly want faster search, summaries and drafting"
+    ]
+  },
+  {
+    "slug": "servicenow-now-assist-vs-salesforce-agentforce",
+    "market": "agentops",
+    "a": {
+      "key": "agentops/servicenow-now-assist",
+      "name": "ServiceNow Now Assist"
+    },
+    "b": {
+      "key": "agentops/salesforce-agentforce",
+      "name": "Salesforce Agentforce"
+    },
+    "answer": "Now Assist is the better fit for IT and employee support, because it works inside the system that holds your tickets. Agentforce is the better fit for customer-facing sales and service. Agentforce can answer employee requests in Slack, but it is less developed for in-depth IT work.",
+    "chooseA": [
+      "IT and employee support are your main goals",
+      "Your tickets and assets already live in ServiceNow",
+      "You need AI to follow existing IT approval processes"
+    ],
+    "chooseB": [
+      "You want AI agents for customer service or sales",
+      "Your customer data already lives in Salesforce",
+      "You prefer to pay for each conversation"
+    ]
+  },
+  {
+    "slug": "glean-vs-microsoft-copilot",
+    "market": "agentops",
+    "a": {
+      "key": "agentops/glean",
+      "name": "Glean"
+    },
+    "b": {
+      "key": "agentops/microsoft-copilot-for-it",
+      "name": "Microsoft Copilot"
+    },
+    "answer": "Glean searches across all your workplace tools, whoever makes them. Microsoft Copilot works best inside Microsoft 365 and has a published price per user. If most of your work happens in Microsoft apps, start with Copilot; if it is spread over many tools, Glean will find more.",
+    "chooseA": [
+      "Your company uses many tools from different vendors",
+      "Finding information is a bigger problem than writing documents",
+      "You have an enterprise budget for search"
+    ],
+    "chooseB": [
+      "Your staff work mainly in Teams, Outlook, Word and Excel",
+      "You manage devices and cloud with Microsoft tools",
+      "You want a published price per user"
+    ]
+  },
+  {
+    "slug": "moveworks-vs-aisera",
+    "market": "agentops",
+    "a": {
+      "key": "agentops/moveworks",
+      "name": "Moveworks"
+    },
+    "b": {
+      "key": "agentops/aisera",
+      "name": "Aisera"
+    },
+    "answer": "Both answer and resolve employee requests automatically, and both now belong to larger companies. Moveworks is part of ServiceNow, so it fits ServiceNow customers best. Aisera belongs to Automation Anywhere, covers IT, HR and customer service, and may suit mid-sized companies better.",
+    "chooseA": [
+      "You already use ServiceNow or plan to",
+      "You are a large company with many IT support requests",
+      "You want employees to get help inside Slack or Teams"
+    ],
+    "chooseB": [
+      "You want one product for IT, HR and customer service",
+      "You want AI support that also connects to robotic automation",
+      "You prefer not to depend on ServiceNow"
+    ]
+  },
+  {
+    "slug": "aws-bedrock-agents-vs-google-gemini-enterprise",
+    "market": "agentops",
+    "a": {
+      "key": "agentops/aws-bedrock-agents",
+      "name": "AWS Bedrock Agents"
+    },
+    "b": {
+      "key": "agentops/google-gemini-enterprise-agents",
+      "name": "Google Gemini Enterprise"
+    },
+    "answer": "Choose the one that matches your cloud. Bedrock Agents suits engineering teams building custom agents on AWS, with a choice of models and built-in safeguards. Gemini Enterprise adds a ready-made product that office staff can use, priced per seat, alongside Google's tools for developers.",
+    "chooseA": [
+      "Your data and systems already run on AWS",
+      "You have engineers to build and maintain agents",
+      "You want to pay only for what you use"
+    ],
+    "chooseB": [
+      "Your data already sits in Google Cloud or BigQuery",
+      "You want a product employees can use without building it",
+      "You want answers based on Google Search as well as your own data"
+    ]
+  },
+  {
+    "slug": "crowdstrike-vs-sentinelone",
+    "market": "secops",
+    "a": {
+      "key": "secops/crowdstrike",
+      "name": "CrowdStrike"
+    },
+    "b": {
+      "key": "secops/sentinelone",
+      "name": "SentinelOne"
+    },
+    "answer": "Both are leading choices for protecting laptops and servers. CrowdStrike has the broader platform and stronger threat hunting. SentinelOne is known for stopping and undoing attacks automatically, which helps smaller teams. Compare quotes for the exact modules you need, since both sell in bundles.",
+    "chooseA": [
+      "You want endpoint, identity, cloud and log security in one platform",
+      "You value threat intelligence and expert threat hunting",
+      "You have the budget to add modules over time"
+    ],
+    "chooseB": [
+      "You have a small team and want automatic response",
+      "You want one agent to cover endpoint, cloud and identity",
+      "You want a strong alternative to compare on price"
+    ]
+  },
+  {
+    "slug": "microsoft-sentinel-vs-splunk",
+    "market": "secops",
+    "a": {
+      "key": "secops/microsoft-sentinel",
+      "name": "Microsoft Sentinel"
+    },
+    "b": {
+      "key": "aiops/splunk",
+      "name": "Splunk"
+    },
+    "answer": "Microsoft Sentinel is the easier and often cheaper choice if you already use Microsoft 365, Defender and Azure. Splunk is more flexible with data from anywhere and has more ready-made content, but it costs more and needs more specialist skills. Both can become expensive as log volumes grow.",
+    "chooseA": [
+      "Your identity, email and devices already run on Microsoft",
+      "You want a cloud service with nothing to install",
+      "You want to pay as you go at a published price"
+    ],
+    "chooseB": [
+      "Your data comes from many non-Microsoft sources",
+      "You need on-premises or hybrid hosting",
+      "You have skilled analysts and existing Splunk content"
+    ]
+  },
+  {
+    "slug": "google-chronicle-vs-microsoft-sentinel",
+    "market": "secops",
+    "a": {
+      "key": "secops/google-chronicle",
+      "name": "Google Chronicle"
+    },
+    "b": {
+      "key": "secops/microsoft-sentinel",
+      "name": "Microsoft Sentinel"
+    },
+    "answer": "Google Chronicle, now called Google Security Operations, is strongest at searching a full year of data quickly. Microsoft Sentinel is strongest when your security data already comes from Microsoft tools. Google asks you to request a quote, while Microsoft publishes a price per gigabyte.",
+    "chooseA": [
+      "You want a year of searchable data included",
+      "You want Mandiant threat intelligence built in",
+      "You use Google Cloud, or few Microsoft security tools"
+    ],
+    "chooseB": [
+      "You use Microsoft 365, Entra and Defender",
+      "You want to start small and pay for what you use",
+      "You want a larger choice of partners and service providers"
+    ]
+  },
+  {
+    "slug": "palo-alto-xsoar-vs-splunk-soar",
+    "market": "secops",
+    "a": {
+      "key": "secops/palo-alto-networks",
+      "name": "Palo Alto XSOAR"
+    },
+    "b": {
+      "key": "secops/splunk-soar",
+      "name": "Splunk SOAR"
+    },
+    "answer": "Both automate the response to security alerts and both need skilled people to run. XSOAR has more integrations and a larger library of ready-made playbooks. Splunk SOAR is the simpler choice if Splunk already raises your alerts. Smaller teams should also look at Tines or Torq.",
+    "chooseA": [
+      "You use security tools from many vendors",
+      "You want the widest choice of ready-made playbooks",
+      "You already use Palo Alto's Cortex products"
+    ],
+    "chooseB": [
+      "Splunk already collects your security data",
+      "You want alerts to trigger automation directly",
+      "You have people who can write Python playbooks"
+    ]
+  },
+  {
+    "slug": "tines-vs-torq",
+    "market": "secops",
+    "a": {
+      "key": "secops/tines",
+      "name": "Tines"
+    },
+    "b": {
+      "key": "secops/torq",
+      "name": "Torq"
+    },
+    "answer": "Both are modern replacements for older security automation tools. Tines is simple, flexible and has a free plan, so analysts can build workflows themselves. Torq puts more weight on AI that investigates and closes alerts for you, which suits large security teams with high alert volumes.",
+    "chooseA": [
+      "You want analysts to build and own their workflows",
+      "You want to try it free before you buy",
+      "You also want to automate IT work outside security"
+    ],
+    "chooseB": [
+      "You get more alerts than your team can handle",
+      "You want AI to investigate and close routine alerts",
+      "You are a large company with a security operations team"
+    ]
+  },
+  {
+    "slug": "arctic-wolf-vs-expel",
+    "market": "secops",
+    "a": {
+      "key": "secops/arctic-wolf",
+      "name": "Arctic Wolf"
+    },
+    "b": {
+      "key": "secops/expel",
+      "name": "Expel"
+    },
+    "answer": "Both watch your systems around the clock so you don't need your own security operations center. Arctic Wolf brings its own platform and a named team, which suits smaller IT departments. Expel works with the tools you already own and shows you every step, which suits teams with some security staff.",
+    "chooseA": [
+      "You have little or no in-house security staff",
+      "You want a named team that knows your company",
+      "You want one provider to supply both the tools and the people"
+    ],
+    "chooseB": [
+      "You already own security tools you want to keep",
+      "You want to see every alert and decision",
+      "You plan to build your own security team over time"
+    ]
+  }
+]
