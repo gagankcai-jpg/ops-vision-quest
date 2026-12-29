@@ -4629,7 +4629,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "AI classification engine reduces manual tagging and discovery overhead vs. competitors",
         "Multi-cloud coverage (AWS, Azure, GCP) from inception, avoiding vendor lock-in",
-        "Extremely high growth (+a significant share YoY) and strong ARR velocity for data security category"
+        "Well funded: $1B Series H at a $20B valuation (Dec 2026), about $2.4B raised in 2026"
       ],
       "weaknesses": [
         "Narrow focus on data security; less applicable for network/endpoint/identity threats",
@@ -4639,7 +4639,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "opportunities": [
         "Expand to data governance, lineage, and PII/regulatory compliance automation",
         "Integrate with incident response workflows to auto-remediate exposures",
-        "Acquisition target for larger CSPM, DLP, or data platform vendors"
+        "Use Series H funds for acquisitions and international expansion"
       ],
       "threats": [
         "Hyperscalers (AWS, Azure, GCP) integrating competing data discovery natively",
