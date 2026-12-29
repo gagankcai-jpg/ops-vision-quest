@@ -62,8 +62,8 @@ export const offers: Offer[] = [
   {
     id: "custom-market-brief",
     name: "Custom market brief",
-    price: "$3,000 to $4,000",
-    priceNote: "one-off, by scope",
+    price: "$2,000",
+    priceNote: "one-off",
     audience: "Teams entering a market, planning a launch or preparing for a board discussion.",
     deliverables: [
       "A 10 to 15 page brief on the question you set",
