@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import {
   Menu, BarChart3, Cpu, Bot, FileText, LayoutGrid, Download, FileDown,
-  Sparkles, ShieldCheck, Info, DollarSign, Search, ChevronDown, Radio,
+  Sparkles, ShieldCheck, Info, DollarSign, Search, ChevronDown, Radio, Briefcase,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
 // generatePPTX/generatePDF pull in browser-only libs (pptxgen, jspdf, html2canvas).
@@ -41,6 +41,7 @@ const RESOURCES = [
   { label: "Signals", to: "/signals", icon: Radio },
   { label: "Pricing", to: "/pricing", icon: DollarSign },
   { label: "Compare", to: "/compare", icon: LayoutGrid },
+  { label: "Advisory", to: "/advisory", icon: Briefcase },
   { label: "About", to: "/about", icon: Info },
 ];
 
@@ -136,7 +137,7 @@ const Navigation = () => {
             <Logo size={32} id="nav" />
           </a>
 
-          {/* Desktop nav */}
+          {/* Desktop nav. Item icons need 1400px: below that they push Export off screen. */}
           <div className="hidden items-center gap-1 xl:flex">
             {SCROLL_ITEMS.map((item) => (
               <button
@@ -144,14 +145,14 @@ const Navigation = () => {
                 onClick={() => scrollToSection(item.href)}
                 className="inline-flex items-center gap-1.5 rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary/40 hover:text-foreground focus-visible:bg-secondary/40 focus-visible:text-foreground focus-visible:outline-none"
               >
-                <item.icon className="h-4 w-4" />
+                <item.icon className="hidden h-4 w-4 min-[1400px]:block" />
                 {item.label}
               </button>
             ))}
 
             <DropdownMenu>
               <DropdownMenuTrigger className="inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-muted-foreground outline-none transition-colors hover:bg-secondary/40 hover:text-foreground focus-visible:bg-secondary/40 focus-visible:text-foreground">
-                <LayoutGrid className="h-4 w-4" />
+                <LayoutGrid className="hidden h-4 w-4 min-[1400px]:block" />
                 Markets
                 <ChevronDown className="h-3.5 w-3.5 opacity-60" />
               </DropdownMenuTrigger>
@@ -179,7 +180,7 @@ const Navigation = () => {
                   isActive(r.to) ? "text-foreground" : "text-muted-foreground"
                 )}
               >
-                <r.icon className="h-4 w-4" />
+                <r.icon className="hidden h-4 w-4 min-[1400px]:block" />
                 {r.label}
               </Link>
             ))}

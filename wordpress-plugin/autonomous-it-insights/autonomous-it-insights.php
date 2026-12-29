@@ -57,6 +57,7 @@ add_action( 'template_redirect', function() {
         [ $base . '/signals',  '0.8', 'weekly'  ],
         [ $base . '/compare',  '0.7', 'monthly' ],
         [ $base . '/pricing',  '0.6', 'monthly' ],
+        [ $base . '/advisory', '0.6', 'monthly' ],
         [ $base . '/about',    '0.5', 'monthly' ],
     ];
     foreach ( $slugs as $slug ) {
@@ -166,7 +167,7 @@ add_action( 'template_redirect', function() {
     }
 
     // Legacy root-level paths kept for direct-link fallback (e.g. /market/aiops).
-    $spa_prefixes = [ 'market', 'vendor', 'signals', 'compare', 'about', 'pricing' ];
+    $spa_prefixes = [ 'market', 'vendor', 'signals', 'compare', 'about', 'pricing', 'advisory' ];
     $path  = ltrim( $raw_path, '/' );
     $first = strtok( $path, '/' );
     if ( $first && in_array( $first, $spa_prefixes, true ) ) {

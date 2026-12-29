@@ -1,10 +1,12 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { Building2, Rocket, Mail, Linkedin } from "lucide-react";
+import { ArrowRight, Building2, Rocket, Mail, Linkedin } from "lucide-react";
+import { Link } from "react-router-dom";
 import { PageShell } from "@/components/layout/PageShell";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { Surface } from "@/components/ui/surface";
 import { LogoMark } from "@/components/Logo";
+import { POLICY_LINE } from "@/data/offers";
 
 const SERVICES = [
   {
@@ -22,6 +24,7 @@ const SERVICES = [
       "Independent product and GTM advisory for AI-native startups and vendors in the Autonomous IT Ops space — market intelligence, competitive analysis, and positioning strategy to sharpen how you go to market. Advisory, not execution.",
     tags: ["Product Advisory", "GTM Strategy", "Market Intelligence", "Competitive Intel"],
     accent: "text-executive-purple",
+    link: { to: "/advisory", label: "See vendor services and prices" },
   },
 ];
 
@@ -68,8 +71,7 @@ const AboutPage = () => {
 
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               <span className="font-semibold text-foreground">Editorial independence:</span>{" "}
-              vendor coverage, rankings and profiles are based on our own research. We don't accept
-              payment for inclusion, placement or ranking, and advisory clients receive no preferential coverage.
+              vendor coverage, rankings and profiles are based on our own research. {POLICY_LINE}
             </p>
           </motion.div>
         </div>
@@ -125,6 +127,15 @@ const AboutPage = () => {
                       </span>
                     ))}
                   </div>
+                  {svc.link ? (
+                    <Link
+                      to={svc.link.to}
+                      className="mt-5 inline-flex items-center gap-1.5 rounded-sm text-sm font-semibold text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      {svc.link.label}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  ) : null}
                 </Surface>
               </motion.div>
             ))}
