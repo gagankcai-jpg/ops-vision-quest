@@ -87,7 +87,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "aiops/splunk": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "Observability from $15/host/month; log platform by quote",
     typicalACV: "$250K–$3M ARR for enterprise security + observability",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -98,7 +99,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Workload pricing adds compute charges on top of ingest",
       "Post-Cisco acquisition — licensing complexity and premiums increasing",
     ],
-    bottomLine: "Industry benchmark with enterprise complexity — expect multi-year negotiations.",
+    bottomLine: "Observability prices are published; large log and security deals are negotiated.",
   },
 
   "aiops/elastic": {
@@ -141,18 +142,19 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "aiops/resolve-ai": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "$4 per million input tokens, $20 per million output tokens",
     typicalACV: "$200K–$500K for enterprise AI ops agents",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Number of AI agent integrations and runbooks",
-      "Incident volume processed autonomously",
-      "Enterprise connector and data source count",
+      "AI tokens used by each investigation",
+      "Enterprise rates are higher, with a yearly commitment",
+      "Standard plan stops at 100 users and 5 integrations",
     ],
-    bottomLine: "Enterprise AI ops pricing still emerging; expect significant investment.",
+    bottomLine: "Pay-as-you-go rates are published; larger teams need a yearly commitment.",
   },
 
   "aiops/monte-carlo": {
@@ -161,14 +163,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$80K–$300K for mid-enterprise",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Number of monitored data assets, tables, and pipelines",
       "Data warehouse query costs passed through",
       "Enterprise SSO, RBAC, and compliance features are top-tier only",
     ],
-    bottomLine: "Data observability ROI is clear — pricing scales with your data estate size.",
+    bottomLine: "Quotes only. You buy credits that all monitoring draws from.",
   },
 
   "aiops/incident-io": {
@@ -190,35 +192,35 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "aiops/groundcover": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "Free (12-hour retention); Pro $30/host/month",
     typicalACV: "$30K–$150K for cloud-native engineering teams",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Cluster node count and pod density",
-      "Data ingested and retained",
-      "eBPF coverage breadth across services",
+      "Number of hosts, averaged over the month",
+      "Enterprise ($35) and on-premises ($50) cost more per host",
+      "AI operations add-on is $20 more per host",
     ],
-    bottomLine: "Positioned as a 50–70% cheaper Datadog alternative for Kubernetes teams.",
+    bottomLine: "Flat price per host, so the bill does not rise with data volume.",
   },
 
   "aiops/last9": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "From $200/month for 2M metric samples",
+    transparency: "contact-sales",
     typicalACV: "$10K–$80K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
       "Monthly metric samples ingested",
       "Log GB stored and queried",
       "SLO tracking and error budget features in higher tiers",
     ],
-    bottomLine: "Developer-friendly pricing — built for SRE teams watching cloud costs.",
+    bottomLine: "No published prices found on its website in December 2026.",
   },
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -871,25 +873,26 @@ export const pricingData: Record<string, PricingInfo> = {
   },
 
   "aiops/logicmonitor": {
-    pricingModel: "per-seat",
-    transparency: "contact-sales",
+    pricingModel: "consumption",
+    transparency: "public-list",
+    startingPrice: "From $19/hybrid unit/month (Essentials)",
     typicalACV: "$40K–$400K",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Number of monitored devices and dynamic units",
-      "Data retention duration beyond default window",
-      "Add-on modules: LM Envision, AIOps anomaly detection, cloud resource monitoring",
+      "Number of hybrid units: a server or cloud instance counts as one",
+      "Advanced ($37) and Signature ($50) plans cost more per unit",
+      "Telemetry data also uses up units",
     ],
-    bottomLine: "Device-based pricing rewards infrastructure consolidation; cloud resource counts can surprise buyers.",
+    bottomLine: "Published price per monitored resource, with a 14-day trial.",
   },
 
   "aiops/cribl": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "Free (1 GB/day Cribl Stream)",
+    startingPrice: "Free (up to 1 TB/day); $4,800 license for 100 GB/day",
     typicalACV: "$50K–$500K",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -900,7 +903,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment model: Cribl.Cloud versus self-managed adds infrastructure costs",
       "Number of Cribl Edge nodes for distributed collection",
     ],
-    bottomLine: "Cribl ROI story is data reduction savings; total cost depends on volume and competitive SIEM displacement.",
+    bottomLine: "Large free allowance; paid licenses depend on daily data volume.",
   },
 
   "aiops/bigpanda": {
@@ -912,11 +915,11 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Alert volume ingested per month across integrated monitoring tools",
-      "Number of integrated monitoring and observability data sources",
-      "Users: NOC analysts, operators, and service owners",
+      "Credits used across all BigPanda products",
+      "Plans start at 20,000 credits",
+      "Contract length: one to three years",
     ],
-    bottomLine: "Premium for large enterprise NOC use cases — ROI realized through on-call reduction and MTTR improvement.",
+    bottomLine: "Quotes only, sold as credits on one- to three-year terms.",
   },
 
   // ── AIOps Startups ───────────────────────────────────────────────────────
@@ -924,7 +927,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "aiops/rootly": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "$19/user/month",
+    startingPrice: "$20/user/month per product, with a two-week trial",
     typicalACV: "$10K–$80K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -935,13 +938,12 @@ export const pricingData: Record<string, PricingInfo> = {
       "Slack/Teams workspace size driving automation volume",
       "Add-ons: Analytics, AI summaries, custom integrations",
     ],
-    bottomLine: "Affordable Slack-native incident management — low barrier for engineering teams already in Slack.",
+    bottomLine: "Published price per user; incident response and on-call are priced separately.",
   },
 
   "aiops/komodor": {
     pricingModel: "per-seat",
-    transparency: "public-list",
-    startingPrice: "Free tier (up to 10 users)",
+    transparency: "contact-sales",
     typicalACV: "$15K–$100K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -952,13 +954,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of platform engineering and DevOps users",
       "Add-ons: AI-driven root cause analysis, advanced audit trail",
     ],
-    bottomLine: "Purpose-built Kubernetes troubleshooting at low cost — best ROI for high-Kubernetes-cluster-count environments.",
+    bottomLine: "No published prices, but there is a free trial.",
   },
 
   "aiops/better-stack": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "Free tier (10 monitors, 3 team members)",
+    startingPrice: "Free (10 monitors); responders from $29/month billed yearly",
     typicalACV: "$5K–$60K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -969,13 +971,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Log volume ingested and retention period",
       "On-call schedules and team member seats",
     ],
-    bottomLine: "Best-in-class value for SMB and scale-up engineering teams — grows cleanly with the team.",
+    bottomLine: "Useful free plan for personal projects; paid parts are priced separately.",
   },
 
   "aiops/signoz": {
     pricingModel: "open-source-plus",
     transparency: "public-list",
-    startingPrice: "Free (self-hosted open-source)",
+    startingPrice: "Free (self-hosted); cloud from $49/month",
     typicalACV: "$10K–$80K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -986,13 +988,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Self-hosted infrastructure costs (compute + storage) for open-source deployments",
       "Enterprise support and SSO add-ons",
     ],
-    bottomLine: "Open-source optionality keeps costs low — cloud tier adds convenience without punishing ingest discipline.",
+    bottomLine: "Free to self-host; the cloud price includes $49 of usage, then charges by data volume.",
   },
 
   "aiops/dash0": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "Free developer tier",
+    startingPrice: "$0.60 per million spans or logs; 14-day trial",
     typicalACV: "$10K–$60K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -1003,7 +1005,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data retention duration beyond default window",
       "Team seats and collaboration features",
     ],
-    bottomLine: "OpenTelemetry-native observability priced for developer teams — minimal vendor lock-in at competitive TCO.",
+    bottomLine: "Pay only for the data you send; there is no free plan.",
   },
 
   "aiops/traversal": {
@@ -1055,18 +1057,17 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "aiops/neubird": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$15/investigation (AWS Marketplace)",
+    transparency: "contact-sales",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Number of agent investigations (one credit per run)",
-      "Grouped-alert investigations use two credits",
-      "Alert volume: about 1,000 credits/month at 10,000 alerts",
+      "Number of alerts you choose to investigate",
+      "Enterprise terms are quoted individually",
     ],
-    bottomLine: "Pay per investigation, not per GB ingested; cost tracks incident volume.",
+    bottomLine: "Priced in credits per investigation, by quote, with a 14-day trial.",
   },
 
   "aiops/lightrun": {
@@ -2232,13 +2233,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Event Management and Discovery are separate modules with separate licensing",
       "Professional services engagement nearly always required for initial CMDB population",
     ],
-    bottomLine: "Justified only for organisations already on ServiceNow ITSM — standalone AIOps cost far exceeds best-of-breed rivals.",
+    bottomLine: "Quotes only; makes most sense if you already run ServiceNow.",
   },
 
   "aiops/ibm-instana": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$75/host/month",
+    transparency: "public-list",
+    startingPrice: "From $23.10/managed server/month (SaaS)",
     typicalACV: "$80K–$400K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -2249,12 +2250,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Trace volume overages can add significant cost in high-throughput environments",
       "Enterprise on-prem deployment requires IBM support tier uplift",
     ],
-    bottomLine: "Competitive with Dynatrace on per-host cost but IBM enterprise support tiers push total cost up for large deployments.",
+    bottomLine: "Published price per server, with a 14-day trial and a 10-host minimum.",
   },
 
   "aiops/appdynamics": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $6/vCPU/month, billed yearly (Infrastructure)",
     typicalACV: "$200K–$1.5M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -2265,7 +2267,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Business iQ and analytics features are separately licensed premium add-ons",
       "Cisco enterprise agreement bundles can obscure true AppDynamics-specific cost",
     ],
-    bottomLine: "Premium-priced legacy APM — best value bundled into a Cisco EA and justified by Business iQ revenue correlation.",
+    bottomLine: "Entry prices are published; application monitoring starts at $33 per host.",
   },
 
   "aiops/bmc-truesight": {
@@ -2281,13 +2283,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Significant professional services required for implementation and tuning",
       "Annual maintenance and support fees on top of license cost",
     ],
-    bottomLine: "Highest TCO in AIOps — justified only for hybrid mainframe + distributed shops with no viable cloud-native option.",
+    bottomLine: "Quotes only. TrueSight products now continue under the Helix name.",
   },
 
   "aiops/solarwinds": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "$2,955/year (NPM Essentials)",
+    startingPrice: "From $8/node/month (Observability Self-Hosted)",
     typicalACV: "$15K–$150K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["on-prem", "saas", "hybrid"],
@@ -2298,47 +2300,45 @@ export const pricingData: Record<string, PricingInfo> = {
       "Node/element licensing; costs increase as monitored device count grows",
       "Professional services and training fees add 15-30% to first-year cost",
     ],
-    bottomLine: "Most cost-effective enterprise infrastructure monitoring — Gartner-recognised, at a fraction of Datadog cost.",
+    bottomLine: "Low published entry price per node, with a 30-day trial.",
   },
 
   "aiops/sumo-logic": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "Free tier (500MB/day)",
+    transparency: "contact-sales",
     typicalACV: "$50K–$300K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Credits model: each product feature (log analytics, metrics, traces) consumes different credit rates",
-      "Log retention beyond 30 days requires additional credits — compliance use cases add cost",
-      "Spike protection helps but unexpected log volume surges can exhaust credits",
+      "Volume of data ingested",
+      "Volume of data scanned by searches",
+      "Plan level: Essentials or Enterprise Suite",
     ],
-    bottomLine: "Flexible credits keep cost predictable for stable workloads — compliance log retention drives enterprise cost.",
+    bottomLine: "No published prices or free plan now, but there is a free trial.",
   },
 
   "aiops/sysdig": {
     pricingModel: "consumption",
-    transparency: "limited-public",
-    startingPrice: "$20/node/month (Sysdig Monitor)",
+    transparency: "contact-sales",
     typicalACV: "$80K–$500K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Separate licensing for Monitor (observability) and Secure (security) modules",
       "Node count in Kubernetes environments can grow rapidly — autoscaling affects cost",
       "Forensics and capture features are premium tier only",
     ],
-    bottomLine: "High but justifiable for teams needing Kubernetes observability plus runtime security in one agent — no extra CNAPP.",
+    bottomLine: "Quotes only; monitoring and security are sold separately.",
   },
 
   "aiops/coralogix": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$0.15/GB ingested (TCO Optimizer)",
+    startingPrice: "Logs $0.42/GB, traces $0.16/GB, metrics $0.06/GB",
     typicalACV: "$30K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -2349,13 +2349,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "In-stream processing reduces indexed volume — actual cost depends on data type",
       "Archive restore queries incur additional cost for cold-tier data",
     ],
-    bottomLine: "Best cost-per-GB for log-heavy workloads — Splunk or Datadog migrations typically see 50-70% cost reduction.",
+    bottomLine: "Published price per GB with unlimited users, and a 14-day trial.",
   },
 
   "aiops/sentry": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$0 (free tier: 5K errors/month)",
+    startingPrice: "Free (5,000 errors); Team $26/month billed yearly",
     typicalACV: "$10K–$100K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -2366,7 +2366,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Performance monitoring units (transactions) billed separately from errors",
       "Session Replay adds additional storage and processing cost per session captured",
     ],
-    bottomLine: "Most affordable entry to developer-centric error monitoring — free tier covers small apps; paid tiers scale with use.",
+    bottomLine: "Free plan suits one developer; paid plans have unlimited users.",
   },
 
 
@@ -3055,7 +3055,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "aiops/honeycomb": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$100/month for 20M events/month",
+    startingPrice: "Free (20M events/month); Pro from $150/month",
     typicalACV: "$25K–$200K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -3066,7 +3066,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Data retention duration — 60-day vs. 90-day vs. 1-year tiers",
       "Team seat count for collaborative investigation access",
     ],
-    bottomLine: "Event-volume pricing is transparent and predictable — far cheaper than Datadog when teams instrument thoughtfully.",
+    bottomLine: "Generous free plan; the paid price depends on event volume.",
   },
   "aiops/nexthink": {
     pricingModel: "per-seat",
@@ -3081,22 +3081,23 @@ export const pricingData: Record<string, PricingInfo> = {
       "Module add-ons: Adopt, Engage, Act beyond base Experience module",
       "Professional services for initial DEX program rollout and baselining",
     ],
-    bottomLine: "Significant per-endpoint premium vs basic monitoring — justified by ticket reduction and DEX gains at large scale.",
+    bottomLine: "Quotes only, usually for large numbers of employee devices.",
   },
   "aiops/sciencelogic": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $5/device/month (Skylar One)",
     typicalACV: "$100K–$600K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Monitored device count across network, server, storage, and cloud resources",
       "Data collector node count for distributed enterprise and MSP deployments",
       "Professional services for topology discovery and initial AIOps configuration",
     ],
-    bottomLine: "Per-device pricing competitive for large hybrid estates — best value where event correlation cuts NOC cost measurably.",
+    bottomLine: "Entry price per device is published, with a 14-day test drive.",
   },
   "aiops/chronosphere": {
     pricingModel: "consumption",
@@ -3111,11 +3112,12 @@ export const pricingData: Record<string, PricingInfo> = {
       "Trace and log volume ingested through the control plane",
       "Data retention duration across hot, warm, and cold tiers",
     ],
-    bottomLine: "Additive to observability spend but pays back in months for large Datadog customers via 30-60% telemetry savings.",
+    bottomLine: "Quotes only. Now sold by Palo Alto Networks as Cortex XCOR.",
   },
   "aiops/kentik": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $2,000/month, billed yearly (Pro)",
     typicalACV: "$100K–$800K",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
@@ -3126,22 +3128,23 @@ export const pricingData: Record<string, PricingInfo> = {
       "Synthetic test frequency and number of vantage point locations",
       "BGP monitoring node count for routing intelligence features",
     ],
-    bottomLine: "Premium for internet-scale network analytics — justified for ISPs and firms where network performance drives revenue.",
+    bottomLine: "Pro price is published with a 30-day trial; Premier is by quote.",
   },
   "aiops/observe-inc": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "Logs from $0.49/GiB, traces from $0.59/GiB",
     typicalACV: "$75K–$400K",
     marketSegment: ["enterprise", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Snowflake compute credits consumed by Observe queries",
-      "Telemetry data volume stored in Snowflake under the Observe data model",
-      "OPAL pipeline complexity and processing compute usage",
+      "Volume of logs, metrics and traces sent",
+      "Keeping data past 30 days adds $0.01 per GiB a month",
+      "Yearly and volume discounts are quoted",
     ],
-    bottomLine: "Additive to existing Snowflake contracts — Snowflake economics make long retention far cheaper than dedicated stores.",
+    bottomLine: "Published price per GiB with unlimited users and compute included.",
   },
   "aiops/opsramp": {
     pricingModel: "per-seat",
@@ -3156,7 +3159,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Module add-ons: CMDB, service mapping, automation beyond base monitoring",
       "Multi-tenant node count for MSP deployments",
     ],
-    bottomLine: "Per-resource pricing competitive for HPE-heavy environments — hardware telemetry ROI cloud-native rivals cannot match.",
+    bottomLine: "Quotes only, sold as part of HPE.",
   },
   "aiops/turbonomic": {
     pricingModel: "consumption",
@@ -3164,14 +3167,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$150K–$1M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "high",
     keyPricingDrivers: [
       "Managed virtual machine and container count across all clouds and on-premises",
       "Cloud spend volume under management for FinOps optimization",
       "IBM Cloud Pak for Watson AIOps integration licensing",
     ],
-    bottomLine: "High ACV directly offset by documented cloud savings — customers show 3-6x ROI from right-sizing within 12 months.",
+    bottomLine: "Quotes only, with a 30-day free trial.",
   },
   "aiops/catchpoint": {
     pricingModel: "consumption",
@@ -3186,7 +3189,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "BGP monitoring node count for routing intelligence",
       "API transaction volume for third-party API performance monitoring",
     ],
-    bottomLine: "Cost scales with test frequency and vantage points — internet visibility justifies premium for revenue-critical firms.",
+    bottomLine: "Now part of LogicMonitor; expect a quote.",
   },
   "aiops/netscout": {
     pricingModel: "enterprise-license",
@@ -3201,7 +3204,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Traffic volume (Gbps) instrumented across network segments",
       "DDoS protection (Arbor) add-on licensing tier",
     ],
-    bottomLine: "Very-high TCO from hardware probes and services — justified only where packet-level visibility is essential.",
+    bottomLine: "Quotes only; hardware, software and subscription options.",
   },
 
 
@@ -3880,7 +3883,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment model — on-prem and hybrid add professional services and infrastructure cost",
       "APEX Observability bundling vs. standalone Moogsoft licensing from Dell",
     ],
-    bottomLine: "Enterprise-tier pricing bundled into Dell APEX Observability — best value for Dell customers using bundle pricing.",
+    bottomLine: "Quotes only. Moogsoft now points buyers to Dell's AIOps platform.",
   },
 
 

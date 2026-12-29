@@ -13033,7 +13033,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Reduces Splunk and Datadog ingest costs by 40–70% through intelligent filtering and routing",
         "Vendor-agnostic: connects any telemetry source to any destination without lock-in",
         "Cribl Lake offers cost-efficient cold telemetry storage for compliance and retrospective analysis",
-        "Strong enterprise adoption; revenue crossed $200M ARR with 70%+ YoY growth",
+        "Strong enterprise adoption; ARR has passed $300M",
       ],
       weaknesses: [
         "New category requires significant buyer education — 'observability pipeline' not yet universally understood",
@@ -13095,7 +13095,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       weaknesses: [
         "Positioned as a correlation layer, not a full monitoring platform — requires source tool integrations",
         "Competitive pressure from Dynatrace Davis AI offering similar correlation within a unified platform",
-        "Pricing model tied to alert volume can be costly for enterprises with high alert throughput",
+        "Prices are not published, and credit plans need a commitment of one to three years",
         "Smaller brand recognition than ServiceNow or PagerDuty limits enterprise pipeline generation",
       ],
       opportunities: [
@@ -13119,7 +13119,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
     userComplaints: [
       "Initial ML model training period requires 4–6 weeks of data before correlation quality peaks",
-      "Alert volume-based pricing creates cost unpredictability during major incident storms",
+      "Credit-based pricing makes the yearly cost hard to estimate up front",
       "Limited analytics and reporting depth for post-incident root cause analysis",
     ],
     customerProfile: {
@@ -13238,7 +13238,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     userComplaints: [
       "Requires additional observability tools for log analysis and metrics — not a standalone solution",
       "RBAC and multi-team access controls need improvement for large platform engineering organizations",
-      "Free tier limited; pricing can be a barrier for small teams with moderate K8s complexity",
+      "Prices are not published, which makes it harder for small teams to evaluate",
     ],
     customerProfile: {
       segments: ["Kubernetes-Native Engineering Teams", "Mid-Market Platform Engineering", "Cloud-Native Startups"],
