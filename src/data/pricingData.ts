@@ -240,24 +240,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Each module (ITSM, ITOM, ITAM, CSM) licensed separately",
       "Now Assist AI adds 20–40% uplift on top of base platform cost",
     ],
-    bottomLine: "Market leader premium — typically 3–5× the cost of alternatives.",
+    bottomLine: "Quotes only. Usually one of the most expensive options.",
   },
 
   "itom/microsoft": {
     pricingModel: "platform-license",
     transparency: "public-list",
-    startingPrice: "Included with M365 / Azure subscriptions",
+    startingPrice: "System Center from $1,455 per server license; Intune $8/user/month",
     typicalACV: "Bundled; Azure Monitor from $0.31/GB ingested",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Azure Monitor consumption charges at scale",
-      "Intune MAU (monthly active users) licensing",
-      "Copilot for IT add-on $30/user/month on top of M365",
+      "Server cores covered by System Center licenses",
+      "Azure Monitor charges, which grow with data",
+      "Intune add-ons priced per user",
     ],
-    bottomLine: "Lowest TCO for Microsoft shops — ITSM bundled at no extra cost.",
+    bottomLine: "Service Manager is only sold as part of System Center. Intune is priced per user.",
   },
 
   "itom/atlassian-jira-sm": {
@@ -266,15 +266,15 @@ export const pricingData: Record<string, PricingInfo> = {
     startingPrice: "Free (up to 3 agents); from $21.50/agent/month (Standard)",
     typicalACV: "$30K–$300K for enterprise",
     marketSegment: ["smb", "mid-market", "enterprise"],
-    deploymentModel: ["saas", "on-prem"],
+    deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Agent seat count (separate from regular Jira user licenses)",
-      "Data Center license for on-prem starts at $16,500/year",
-      "Premium tier required for advanced AI and automation features",
+      "Number of agents",
+      "Premium plan ($55.28/agent/month at 75 agents) for the virtual agent and advanced assets",
+      "Rovo AI use beyond the monthly allowance",
     ],
-    bottomLine: "Most transparent ITSM pricing — lowest entry cost among category leaders.",
+    bottomLine: "Published per-agent prices, with a free plan for three agents. Cloud only for the long term.",
   },
 
   "itom/bmc-helix-itsm": {
@@ -316,7 +316,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "itom/bettercloud": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "Free (Spend Optimization Basic); other modules by quote",
     typicalACV: "$30K–$150K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -327,7 +328,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Connected SaaS application count",
       "Automation workflow volume and complexity",
     ],
-    bottomLine: "Per-user SaaS management — clear ROI for M365 and Workspace-heavy orgs.",
+    bottomLine: "One basic module is free; everything else is quoted.",
   },
 
 
@@ -337,30 +338,31 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$20K–$100K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
       "Number of employees and managed SaaS licenses",
       "App discovery breadth (OAuth, SSO, agent-based)",
       "License optimization and renewal automation features",
     ],
-    bottomLine: "SaaS waste elimination pays for itself — typically 3–10× ROI in year one.",
+    bottomLine: "Quotes only. Zluri is now part of Infotech.",
   },
 
   "itom/axonius": {
     pricingModel: "consumption",
-    transparency: "contact-sales",
+    transparency: "limited-public",
+    startingPrice: "From $8.55/asset (15,000–24,999 assets)",
     typicalACV: "$80K–$400K for enterprise",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Number of managed devices and assets in scope",
       "Adapter/connector count for discovery sources",
       "Cloud-hosted vs. on-prem deployment overhead",
     ],
-    bottomLine: "Asset visibility at scale — pricing grows linearly with device count.",
+    bottomLine: "Publishes a starting price per asset for larger estates; the rest is quoted.",
   },
 
   "itom/torii": {
@@ -369,14 +371,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$20K–$80K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "low",
     keyPricingDrivers: [
       "Employee count and number of tracked SaaS applications",
       "Automated workflow actions per month",
       "Advanced procurement and renewal intelligence features",
     ],
-    bottomLine: "Affordable SaaS ops automation with strong ROI on license reclamation.",
+    bottomLine: "No published prices; expect a demo and a quote.",
   },
 
   /* ══════════════════════════════════════════════════════════════════════════
@@ -1132,13 +1134,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Device count under management (endpoints, mobile, servers)",
       "Deployment model: SaaS versus on-prem adds licensing complexity",
     ],
-    bottomLine: "Full suite pricing rewards consolidation but module sprawl adds up — careful scoping essential.",
+    bottomLine: "Quotes only; choose modules carefully, since each adds cost.",
   },
 
   "itom/manageengine-sd-plus": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "$13/technician/month (Standard)",
+    startingPrice: "Free (up to 5 technicians); from $13/technician/month",
     typicalACV: "$10K–$100K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -1149,13 +1151,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Add-on modules: asset management, problem management, change management",
       "Requestors are unlimited; pricing is technician-only",
     ],
-    bottomLine: "Best price-to-feature ratio in ITSM — Zoho ecosystem buyers get additional bundling leverage.",
+    bottomLine: "Low published price per technician, with a 30-day trial.",
   },
 
   "itom/solarwinds-service-desk": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "$39/agent/month (Essentials)",
+    startingPrice: "$39/technician/month, billed yearly (Essentials)",
     typicalACV: "$15K–$120K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -1166,7 +1168,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Tier selection: Essentials vs Advanced vs Premier",
       "Asset and discovery node count for ITAM capabilities",
     ],
-    bottomLine: "Straightforward agent-based pricing with strong ITAM bundling — accessible for mid-market IT teams.",
+    bottomLine: "Published price per technician, with a 30-day trial.",
   },
 
   "itom/atera": {
@@ -1188,7 +1190,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "itom/sysaid": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
+    transparency: "public-list",
+    startingPrice: "From $59/agent/month, billed yearly (Professional)",
     typicalACV: "$15K–$150K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -1199,7 +1202,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Deployment model: cloud versus on-prem adds licensing tiers",
       "AI-powered modules: Copilot, ticket classification, automated routing",
     ],
-    bottomLine: "Competitive ITSM with strong AI augmentation — on-prem option appeals to compliance-heavy mid-market buyers.",
+    bottomLine: "Published price per agent, with a 30-day trial.",
   },
 
   // ── ITOM Startups ────────────────────────────────────────────────────────
@@ -1218,13 +1221,13 @@ export const pricingData: Record<string, PricingInfo> = {
       "Number of employees and applications tracked",
       "Optimization advisory and benchmark services included",
     ],
-    bottomLine: "ROI story centers on SaaS waste elimination — buyer needs $5M+ SaaS spend to justify investment.",
+    bottomLine: "Three plans, all by quote.",
   },
 
   "itom/lansweeper": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Free (up to 100 assets, Community)",
+    startingPrice: "Free (100 assets); Starter €270/month for 2,000 assets, billed yearly",
     typicalACV: "$10K–$100K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -1235,24 +1238,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Cloud versus on-prem deployment tier",
       "Add-ons: Risk Insights, Technology Intelligence, Connector integrations",
     ],
-    bottomLine: "Asset discovery at competitive price — free tier drives adoption; enterprise scale is predictably priced.",
+    bottomLine: "Free for small estates; paid plans depend on the number of assets.",
   },
 
   "itom/genuity": {
     pricingModel: "platform-license",
     transparency: "public-list",
-    startingPrice: "$29,999/year (flat)",
+    startingPrice: "From $39.99/month per module, billed yearly",
     typicalACV: "$30K–$60K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Flat annual fee covers unlimited users and assets up to tier",
-      "Add-on: telecom expense management module",
-      "Professional services for initial data import and training",
+      "Number of modules, or the full platform",
+      "Paying monthly instead of yearly costs about 25% more",
+      "Free only if you buy other services through Genuity",
     ],
-    bottomLine: "Radically transparent flat pricing removes per-seat anxiety — best value for cost-conscious IT teams under 500 seats.",
+    bottomLine: "Flat monthly price with unlimited users; all tools cost $99.99 a month.",
   },
 
 
@@ -1283,7 +1286,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Red Hat OpenShift infrastructure",
       "Migration and integration work from Control Desk",
     ],
-    bottomLine: "Makes sense mainly for organisations already committed to Maximo.",
+    bottomLine: "The IT add-on is quoted. Other Maximo packages start just under $40,000 a year.",
   },
 
   "itom/jumpcloud": {
@@ -1366,18 +1369,17 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "itom/cast-ai": {
     pricingModel: "freemium",
-    transparency: "limited-public",
-    startingPrice: "Free monitoring; Growth $1,000/month (AWS)",
+    transparency: "contact-sales",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "CPUs under management, charged on usage",
-      "Number of managed clusters (Growth covers four)",
-      "Enterprise from $5,000/month on AWS Marketplace",
+      "Size of the clusters managed",
+      "Number of clusters",
+      "GPU use",
     ],
-    bottomLine: "Free cost monitoring; paid automation scales with CPUs managed.",
+    bottomLine: "Quotes only now, with a free trial.",
   },
 
   "itom/port": {
@@ -1401,13 +1403,14 @@ export const pricingData: Record<string, PricingInfo> = {
     transparency: "contact-sales",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Number of Microsoft 365 tenants managed",
-      "Users across client tenants",
+      "Number of tenants (at least 20)",
+      "Number of users, for threat detection (at least 50)",
+      "Contracts run for 12 months",
     ],
-    bottomLine: "Built for MSPs managing many Microsoft 365 tenants; pricing by quote.",
+    bottomLine: "Priced per Microsoft 365 tenant by quote, with a two-week trial.",
   },
 
   "itom/controlup": {
@@ -1430,20 +1433,20 @@ export const pricingData: Record<string, PricingInfo> = {
     transparency: "contact-sales",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Computers managed and mobile devices enrolled",
       "Users who need single sign-on",
       "Modules such as endpoint detection and response",
     ],
-    bottomLine: "Modular licensing: pay for the products and devices you choose, by quote.",
+    bottomLine: "Quotes only, billed yearly, with a 14-day trial of most products.",
   },
 
   "itom/action1": {
     pricingModel: "freemium",
     transparency: "limited-public",
-    startingPrice: "Free tier; Enterprise by quote",
+    startingPrice: "Free (first 200 endpoints); larger estates by quote",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
@@ -1452,7 +1455,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Endpoints beyond the free allowance",
       "Contract length and volume",
     ],
-    bottomLine: "Free tier suits small estates; larger ones need a quote.",
+    bottomLine: "Free for 200 endpoints with every feature; beyond that you need a quote.",
   },
 
   "itom/cloudzero": {
@@ -2388,23 +2391,24 @@ export const pricingData: Record<string, PricingInfo> = {
       "Advantage subscription bundle required for current pricing — no module-level purchase",
       "Support tier changes mean reduced access to Broadcom engineers without premium tier",
     ],
-    bottomLine: "Post-Broadcom pricing makes CA Service Desk uncompetitive for new deals — mostly retained by locked-in customers.",
+    bottomLine: "Quotes only; mostly used by existing customers.",
   },
 
   "itom/topdesk": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
+    transparency: "public-list",
+    startingPrice: "From £51/agent/month (Essential)",
     typicalACV: "$30K–$250K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Operator (technician) and self-service (end user) seats priced separately",
-      "ESM modules (HR, facilities) priced as add-ons per module",
-      "Fixed-price implementation removes professional services overage risk",
+      "Number of agents; viewers are free",
+      "Plan level: £51, £72 or £101 per agent a month",
+      "Setup and training services",
     ],
-    bottomLine: "Best total-cost predictability in European mid-market ITSM — fixed implementation fees, transparent per-seat pricing.",
+    bottomLine: "Published price per agent, with unlimited end users and assets.",
   },
 
   "itom/easyvista": {
@@ -2413,30 +2417,30 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$25K–$150K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Named analyst licensing model; end-user self-service portal included",
       "Self Help digital adoption module priced separately",
       "Multi-instance pricing for organisations needing geographic data residency",
     ],
-    bottomLine: "Competitive mid-market ITSM with fast deployment — typically 40-60% lower 3-year cost vs ServiceNow for similar orgs.",
+    bottomLine: "Quotes only; aimed at mid-sized companies.",
   },
 
   "itom/axios-assyst": {
     pricingModel: "per-seat",
-    transparency: "limited-public",
+    transparency: "contact-sales",
     typicalACV: "$20K–$120K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
-    freeTrialOrTier: true,
+    freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Named analyst and end-user seats; asset management module included in standard tier",
       "Business Impact Analysis and financial management included in base platform",
       "Professional services required for CMDB population and discovery configuration",
     ],
-    bottomLine: "Integrated ITSM + ITAM at mid-market pricing — cuts separate asset tool cost and adds unique business impact analysis.",
+    bottomLine: "Quotes only. Now sold as IFS assyst.",
   },
 
 
@@ -3212,7 +3216,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "itom/zendesk": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "$55/agent/month for Suite Team",
+    startingPrice: "Employee service from $29/agent/month, billed yearly",
     typicalACV: "$25K–$300K",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -3223,7 +3227,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "AI Agents automation add-on for autonomous resolution capabilities",
       "Advanced AI package for predictive analytics and intelligent triage",
     ],
-    bottomLine: "Per-agent pricing is simple but AI add-ons can double effective cost — strong mid-market value from the polished UX.",
+    bottomLine: "Published price per agent, with a 14-day trial; AI features cost extra.",
   },
   "itom/connectwise": {
     pricingModel: "per-seat",
@@ -3231,14 +3235,14 @@ export const pricingData: Record<string, PricingInfo> = {
     typicalACV: "$15K–$150K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas", "on-prem"],
-    freeTrialOrTier: false,
+    freeTrialOrTier: true,
     tcoBadge: "medium",
     keyPricingDrivers: [
       "Technician seat count across PSA, Automate RMM, and Manage modules",
       "Managed endpoint count for ConnectWise Automate RMM licensing",
       "Security module add-ons: EDR, MDR, Fortify beyond base PSA+RMM",
     ],
-    bottomLine: "Significant cost but strong MSP economics when PSA + RMM + security replace separate vendors — budget for services.",
+    bottomLine: "Quotes only, but several products have free trials.",
   },
   "itom/ninjaone": {
     pricingModel: "per-seat",
@@ -3269,7 +3273,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Kaseya 365 bundle tier covering RMM, BDR, EDR, and PSA modules",
       "Additional Kaseya IT Complete product add-ons beyond base RMM",
     ],
-    bottomLine: "Competitive cost-per-endpoint but Kaseya 365 bundling adds complexity — evaluate as a full IT Complete stack buy.",
+    bottomLine: "Quotes only; Kaseya now leads with Kaseya 365 and Datto RMM.",
   },
   "itom/teamdynamix": {
     pricingModel: "per-seat",
@@ -3284,38 +3288,38 @@ export const pricingData: Record<string, PricingInfo> = {
       "PPM project management module add-on for portfolio management capabilities",
       "Number of departments in ESM expansion beyond IT service desk",
     ],
-    bottomLine: "Competitive for higher ed and public sector — vertical templates and no-code admin cut cost vs ServiceNow-level tools.",
+    bottomLine: "Quotes only; popular with universities and the public sector.",
   },
   "itom/spiceworks": {
     pricingModel: "freemium",
     transparency: "public-list",
-    startingPrice: "Free",
+    startingPrice: "Free with ads (up to 5 seats); Premium $6/seat/month, billed yearly",
     marketSegment: ["smb"],
     deploymentModel: ["saas", "on-prem"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Ad impressions and data sharing with vendor advertisers (the actual cost model)",
-      "No licensing cost — unlimited agents, tickets, and devices in the free tier",
-      "Optional Spiceworks Cloud-hosted version vs. self-hosted desktop deployment",
+      "More than five technician or admin seats",
+      "Removing ads",
+      "Extra features such as bulk actions and task lists",
     ],
-    bottomLine: "Free in exchange for ads and IT data — lowest possible TCO, but the feature ceiling forces upgrades as orgs grow.",
+    bottomLine: "Free for very small teams; the paid plan removes ads and the seat limit.",
   },
   "itom/haloitsm": {
-    pricingModel: "platform-license",
-    transparency: "limited-public",
-    startingPrice: "£75/agent/month — unlimited agents available",
+    pricingModel: "per-seat",
+    transparency: "public-list",
+    startingPrice: "£69/agent/month for 10 agents, billed yearly",
     typicalACV: "$15K–$150K",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Agent seat count (or flat unlimited license for full team access)",
-      "HaloITSM vs. HaloPSA module selection",
-      "On-premises vs. cloud deployment model",
+      "Number of agents; end users are free",
+      "The price per agent falls as you add more",
+      "Unlimited licenses cost a fixed $1M a year",
     ],
-    bottomLine: "Unlimited agent model — replacing per-seat ServiceNow or Freshservice cuts licence cost 50-70% for equal ITIL depth.",
+    bottomLine: "Published price per agent with every feature included, and a 30-day trial.",
   },
   "itom/invgate-service-desk": {
     pricingModel: "per-seat",
@@ -3330,7 +3334,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "InvGate Assets add-on for asset management and CMDB capabilities",
       "On-premises vs. cloud hosting model",
     ],
-    bottomLine: "Premium-capable ITSM at mid-market pricing — strong for LATAM and EMEA orgs wanting ITIL depth minus ServiceNow cost.",
+    bottomLine: "Quotes only, with a 30-day trial; end users are free.",
   },
 
 

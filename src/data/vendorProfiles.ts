@@ -11933,7 +11933,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     futureAreas: [
       "Rovo agents: fully autonomous AI workers handling routine development and IT operations tasks",
-      "Atlassian Intelligence expansion to Data Center: addressing the cloud-only limitation",
+      "Moving Data Center customers to the cloud before support ends in March 2029",
       "Cross-product reasoning: AI that understands context spanning Jira, Confluence, and Bitbucket",
       "Atlassian Analytics AI: natural-language insights from engineering and IT operations data",
       "Integration hub: AI agents connecting Atlassian data to external enterprise systems",
@@ -19007,7 +19007,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     competitiveEdge: "Spiceworks is the world's largest free IT management platform — providing help desk ticketing, network monitoring, and IT inventory at zero license cost, sustained by advertising from technology vendors, making it the de facto starting point for IT professionals at organizations that cannot justify paid ITSM licensing.",
     swot: {
       strengths: [
-        "Free forever — zero licensing cost removes the budget barrier for small IT organizations",
+        "Free plan for up to five technicians removes the budget barrier for small IT teams",
         "Spiceworks Community is the largest IT professional forum globally with millions of members",
         "Built-in network scanner and device inventory eliminates the need for separate asset management tools",
         "Quick deployment — fully functional help desk operational within 30 minutes",
@@ -19033,7 +19033,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     userLikes: [
-      "Free is genuinely free — no upgrade pressure, no seat limits, no feature gating",
+      "The free plan covers ticketing and reporting for up to five technicians",
       "Community forums provide peer support that rivals paid vendor support for common issues",
       "Network scanner eliminates the need to manually inventory devices",
       "Quick setup — a working help desk in under an hour with no implementation project",
@@ -19060,11 +19060,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
   "itom/haloitsm": {
-    competitiveEdge: "HaloITSM delivers enterprise-grade ITIL 4-certified ITSM at mid-market pricing — a rare combination where organizations get incident, problem, change, CMDB, and service catalog in a single platform for a fraction of ServiceNow cost, with unlimited agent licensing that eliminates the per-seat pricing anxiety that drives ITSM frustration.",
+    competitiveEdge: "ITIL 4-certified service management with every feature included in one published price per agent.",
     swot: {
       strengths: [
         "ITIL 4-certified across all 15 practices — one of the most complete ITIL implementations in the category",
-        "Unlimited agent model eliminates per-seat pricing barrier — entire IT team included in flat fee",
+        "Every feature is included in one published price per agent, with no add-on modules",
         "Built-in CMDB, asset management, and service catalog without additional module licensing",
         "Highly customizable — workflow, forms, SLA, and reporting fully configurable without code",
         "Strong UK and EMEA presence with proven enterprise deployments in regulated industries",
@@ -19089,7 +19089,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     userLikes: [
-      "Unlimited agent licensing is genuinely game-changing — no seat counting or license management",
+      "One price covers every feature, so there are no modules to buy later",
       "ITIL 4 completeness means no compromise on change, problem, or knowledge management",
       "Customization depth rivals ServiceNow at a fraction of the cost and complexity",
       "Support quality is consistently praised — UK-based team with responsive ticket resolution",
@@ -19103,7 +19103,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       segments: ["Mid-Market", "Enterprise"],
       typicalBuyer: "IT Service Manager or CIO at a 500–5,000 employee organization seeking enterprise ITIL without ServiceNow pricing",
       topUseCases: [
-        "Full ITIL 4 implementation replacing legacy service desk tools with flat-fee unlimited agent model",
+        "Full ITIL 4 implementation replacing legacy service desk tools",
         "Multi-department ESM extending ITSM to HR, Facilities, and Finance in one platform",
         "CMDB and asset management integrated with ITSM for full configuration management without extra licensing",
       ],
