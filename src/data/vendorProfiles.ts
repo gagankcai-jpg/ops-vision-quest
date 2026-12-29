@@ -10791,7 +10791,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       strengths: [
         "Natively integrated with Jira Software, Confluence, and Bitbucket — no context switching",
         "Developer-centric experience: familiar Jira UX means zero adoption resistance from engineers",
-        "Opsgenie on-call alerting and incident management built into the platform",
+        "On-call alerting and incident management built into the platform",
         "Competitive pricing: significantly cheaper than ServiceNow at equivalent feature set for mid-market",
         "Atlassian Intelligence AI features embedding across JSM, Confluence, and Jira workflows",
       ],
@@ -10832,7 +10832,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       typicalBuyer: "IT Manager, VP Engineering, or DevOps Lead",
       topUseCases: [
         "IT service desk and incident management tightly integrated with software development workflows",
-        "On-call alerting and incident response via Opsgenie with Jira Software integration",
+        "On-call alerting and incident response linked to Jira Software",
         "Change management and deployment coordination linking IT changes to software releases",
       ],
     },
@@ -11579,7 +11579,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     competitiveEdge: "n8n is the only enterprise workflow automation platform with a fully open-source self-hosted option — giving technical teams the ability to deploy it inside their own infrastructure with zero data leaving their network, at a fraction of Zapier's cost.",
     swot: {
       strengths: [
-        "Fully open-source (fair code license) with self-hosted option for complete data sovereignty",
+        "Source code is available, and you can self-host for free to keep data in your own network",
         "400+ integrations with both consumer SaaS and enterprise APIs including custom HTTP nodes",
         "Code-first extensibility: JavaScript/Python nodes for developers who need unlimited flexibility",
         "n8n Cloud offering for teams who want managed SaaS without self-hosting complexity",
@@ -11705,7 +11705,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     swot: {
       strengths: [
         "Native to the platform that already runs enterprise IT for 80% of Fortune 500 companies",
-        "No separate vendor or integration needed — Now Assist is included in existing ServiceNow licenses",
+        "No separate vendor or integration needed: it works inside the ServiceNow platform",
         "Moveworks integrated as EmployeeWorks (Feb 2026) — conversational AI front door turning natural-language requests into governed end-to-end execution",
         "Generative AI across all modules: ITSM, ITOM, SecOps, HR, and CSM",
         "ServiceNow's enterprise trust and compliance certifications reduce AI adoption friction",
@@ -11713,7 +11713,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       weaknesses: [
         "AI quality bounded by ServiceNow data quality — poor CMDB or knowledge base limits effectiveness",
         "Now Assist features require higher licensing tiers (Pro/Enterprise Plus), raising TCO",
-        "Autonomous Workforce Level 1 AI Specialist in controlled availability — full GA expected Q2 2026; enterprises still early in adoption",
+        "Autonomous agents are new, and most customers are still early in using them",
         "Less differentiated in AI innovation versus pure-play AI startups without platform constraints",
       ],
       opportunities: [
@@ -12922,7 +12922,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "PagerDuty AI (AIOps) reduces noise and surfaces actionable signals from millions of events",
       ],
       weaknesses: [
-        "ARR flat at $496M in Q1 FY27; new CEO John DiLullo takes over as ServiceNow rivalry intensifies",
+        "Revenue growth has slowed to about 1% a year as ServiceNow competes harder",
         "Per-user pricing adds up quickly for large on-call rotations",
         "Incident.io, FireHydrant targeting lower cost-point for startup and growth-stage teams",
         "AIOps features perceived as add-on rather than core capability by some buyers",
@@ -15001,11 +15001,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   },
 
   "secops/google-chronicle": {
-    competitiveEdge: "Google Chronicle (now Google Security Operations) runs on the same petabyte-scale infrastructure Google uses to secure its own planet-scale operations — giving enterprise security teams Google-speed search across a year of unsampled security telemetry at a flat per-user price that makes most Splunk TCO comparisons unfavorable.",
+    competitiveEdge: "Google-speed search across a full year of security data, with Mandiant threat intelligence built in.",
     swot: {
       strengths: [
         "Google-scale infrastructure: sub-second search across a full year of unsampled security telemetry",
-        "Flat per-user/per-device pricing model with unlimited data ingestion — predictable TCO at scale",
+        "Twelve months of searchable retention included at no extra cost",
         "Gemini AI for Security: integrated GenAI threat investigation, summarization, and natural-language hunting",
         "Native integration with Google Threat Intelligence (VirusTotal + Mandiant) for enrichment and IOC correlation",
         "SOAR capabilities from Siemplify acquisition enabling orchestration within the same platform",

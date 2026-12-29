@@ -54,7 +54,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "aiops/dynatrace": {
     pricingModel: "consumption",
     transparency: "limited-public",
-    startingPrice: "$69/month per host (8 GiB, APM + Infra)",
+    startingPrice: "$58/month per 8 GiB host (full-stack)",
     typicalACV: "$200K–$1M+ for enterprise full-stack",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -104,7 +104,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "aiops/elastic": {
     pricingModel: "freemium",
     transparency: "limited-public",
-    startingPrice: "Free (open-source); $95/month (Elastic Cloud Starter)",
+    startingPrice: "Free (open-source); $99/month (Elastic Cloud Standard)",
     typicalACV: "$50K–$300K for enterprise cloud",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -174,7 +174,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "aiops/incident-io": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Free (up to 5 users); $25/user/month (Team)",
+    startingPrice: "Free (Basic); $15/user/month (Team, billed yearly)",
     typicalACV: "$10K–$80K for engineering teams",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -261,7 +261,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "itom/atlassian-jira-sm": {
     pricingModel: "per-seat",
     transparency: "public-list",
-    startingPrice: "Free (up to 3 agents); $22.05/agent/month (Standard)",
+    startingPrice: "Free (up to 3 agents); from $21.50/agent/month (Standard)",
     typicalACV: "$30K–$300K for enterprise",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem"],
@@ -384,7 +384,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "rpa/uipath": {
     pricingModel: "module-based",
     transparency: "limited-public",
-    startingPrice: "Community Edition free; UiPath Pro Cloud from $420/month",
+    startingPrice: "Free (Community); from $25/month (Basic)",
     typicalACV: "$100K–$2M for enterprise automation at scale",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -450,7 +450,6 @@ export const pricingData: Record<string, PricingInfo> = {
   "rpa/appian": {
     pricingModel: "per-seat",
     transparency: "contact-sales",
-    startingPrice: "From ~$75/user/month (Appian Platform)",
     typicalACV: "$100K–$500K for enterprise",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -489,7 +488,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "rpa/n8n": {
     pricingModel: "open-source-plus",
     transparency: "public-list",
-    startingPrice: "Free (self-hosted, open source); from $20/month (Cloud Starter)",
+    startingPrice: "Free (self-hosted); from €20/month (Cloud Starter, billed yearly)",
     typicalACV: "$3K–$50K (cloud); $0 self-hosted",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -577,7 +576,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "agentops/atlassian-intelligence": {
     pricingModel: "per-seat",
     transparency: "limited-public",
-    startingPrice: "Included in Atlassian Premium ($22.05+/agent/month)",
+    startingPrice: "In Jira Service Management Standard, from $21.50/agent/month",
     typicalACV: "Bundled with Atlassian enterprise contract",
     marketSegment: ["smb", "mid-market", "enterprise"],
     deploymentModel: ["saas"],
@@ -585,10 +584,10 @@ export const pricingData: Record<string, PricingInfo> = {
     tcoBadge: "low",
     keyPricingDrivers: [
       "JSM agent count plus Confluence user count for full AI coverage",
-      "Premium tier required — Standard tier excludes AI features",
-      "Rovo (AI search + agents) priced as a separate add-on",
+      "Virtual service agent needs the Premium plan",
+      "Rovo usage above the monthly credit allowance",
     ],
-    bottomLine: "AI ops bundled at no extra cost for Atlassian Premium subscribers.",
+    bottomLine: "Rovo AI comes with paid Atlassian plans; heavy use and the virtual agent cost more.",
   },
 
   "agentops/dynatrace-davis-ai": {
@@ -630,19 +629,19 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "agentops/tines": {
     pricingModel: "module-based",
-    transparency: "public-list",
-    startingPrice: "Free (5 live Stories); from $500/month (Team)",
+    transparency: "limited-public",
+    startingPrice: "Free (3 live workflows); paid plans by quote",
     typicalACV: "$30K–$150K for enterprise",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Number of live automation workflows (Stories)",
+      "Computing capacity used; paid plans allow unlimited workflows",
       "Monthly action run volume above plan limits",
       "Credential store and team collaboration features in higher tiers",
     ],
-    bottomLine: "One of the rare vendors with a published price list — rare transparency in ops automation.",
+    bottomLine: "A free plan to start with; paid plans need a quote.",
   },
 
   "agentops/atomicwork": {
@@ -703,7 +702,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "secops/microsoft-sentinel": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$2.46/GB ingested (Pay-as-you-go) on Azure",
+    startingPrice: "$4.30/GB analyzed (pay-as-you-go, US East)",
     typicalACV: "$50K–$500K for enterprise",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas"],
@@ -772,19 +771,19 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "secops/tines": {
     pricingModel: "module-based",
-    transparency: "public-list",
-    startingPrice: "Free (5 live Stories); from $500/month (Team)",
+    transparency: "limited-public",
+    startingPrice: "Free (3 live workflows); paid plans by quote",
     typicalACV: "$30K–$200K for enterprise security automation",
     marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: true,
     tcoBadge: "low",
     keyPricingDrivers: [
-      "Number of live automation workflows (Stories) across security use cases",
+      "Computing capacity used; paid plans allow unlimited workflows",
       "Monthly action run volume above plan limits",
       "AI Story Builder usage in Enterprise tier",
     ],
-    bottomLine: "Published price list is rare in security tooling — exceptional transparency.",
+    bottomLine: "A free plan to start with; paid plans need a quote.",
   },
 
   "secops/torq": {
@@ -2068,8 +2067,8 @@ export const pricingData: Record<string, PricingInfo> = {
 
   "secops/sentinelone": {
     pricingModel: "per-seat",
-    transparency: "contact-sales",
-    startingPrice: "Core from ~$6/endpoint/month",
+    transparency: "limited-public",
+    startingPrice: "From $179.99/endpoint/year (Singularity Complete)",
     typicalACV: "$50K–$600K",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas"],
@@ -2080,7 +2079,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Add-on modules: Singularity Identity, Cloud Workload, DataLake retention",
       "Purple AI and threat hunting add-ons on Enterprise tiers",
     ],
-    bottomLine: "Competitive per-endpoint pricing at Core tier; XDR and AI capabilities at higher tiers drive enterprise ACV up.",
+    bottomLine: "Published per-endpoint prices for two plans; larger packages and add-ons are quoted.",
   },
 
   "secops/servicenow-secops": {
@@ -2132,20 +2131,19 @@ export const pricingData: Record<string, PricingInfo> = {
   },
 
   "secops/google-chronicle": {
-    pricingModel: "per-seat",
+    pricingModel: "consumption",
     transparency: "contact-sales",
-    startingPrice: "Per-user pricing (contact Google Cloud sales)",
     typicalACV: "$150K–$1.5M",
     marketSegment: ["enterprise", "fortune500"],
     deploymentModel: ["saas"],
     freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Number of users (flat per-user model with unlimited data ingestion)",
+      "Volume of data ingested, within the package you choose",
       "Threat Intelligence add-on: VirusTotal and Mandiant intelligence feeds",
       "Committed use discounts available for multi-year Google Cloud agreements",
     ],
-    bottomLine: "Unlimited-ingest per-user pricing transforms SIEM economics — TCO beats Splunk for high-volume organizations.",
+    bottomLine: "Priced by package and data ingested, with 12 months of retention included; quotes only.",
   },
 
   // ── SecOps Startups ──────────────────────────────────────────────────────
@@ -2637,7 +2635,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "rpa/make": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$0 (free: 1,000 ops/month)",
+    startingPrice: "Free (1,000 credits/month); from $9/month",
     typicalACV: "$2K–$50K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -2654,7 +2652,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "rpa/zapier": {
     pricingModel: "consumption",
     transparency: "public-list",
-    startingPrice: "$0 (free: 100 tasks/month)",
+    startingPrice: "Free (100 tasks/month); from $19.99/month billed yearly",
     typicalACV: "$1K–$25K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
@@ -2710,6 +2708,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "agentops/google-gemini-enterprise-agents": {
     pricingModel: "consumption",
     transparency: "public-list",
+    startingPrice: "From $20/seat/month (Team Standard, billed yearly)",
     typicalACV: "$30K–$500K",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas"],
@@ -2809,7 +2808,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "secops/elastic-security": {
     pricingModel: "consumption",
     transparency: "limited-public",
-    startingPrice: "$95/month for 1 GB/day on Elastic Cloud",
+    startingPrice: "$99/month (Elastic Cloud Standard)",
     typicalACV: "$50K–$500K",
     marketSegment: ["mid-market", "enterprise", "fortune500"],
     deploymentModel: ["saas", "on-prem", "hybrid"],
@@ -3241,7 +3240,7 @@ export const pricingData: Record<string, PricingInfo> = {
   "itom/ninjaone": {
     pricingModel: "per-seat",
     transparency: "limited-public",
-    startingPrice: "$3/device/month",
+    startingPrice: "$1.50–$3.75/device/month by volume",
     typicalACV: "$5K–$75K",
     marketSegment: ["smb", "mid-market"],
     deploymentModel: ["saas"],
