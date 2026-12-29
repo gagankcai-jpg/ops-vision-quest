@@ -8,6 +8,7 @@ import {
   ThumbsUp, AlertCircle, Users, Target, Cloud, Server, Layers,
   CheckCircle2, XCircle, CreditCard,
 } from "lucide-react";
+import { DisclosureNote } from "@/components/DisclosureNote";
 import { PageShell } from "@/components/layout/PageShell";
 import { Surface } from "@/components/ui/surface";
 import { cn } from "@/lib/utils";
@@ -425,6 +426,7 @@ const ComparisonPage = () => {
                     </h2>
                   </Link>
                   <p className="text-xs text-muted-foreground mt-1.5 mb-3 leading-snug line-clamp-2">{v.entry.description}</p>
+                  <DisclosureNote vendorKey={v.key} className="mb-3" />
 
                   <div className="flex flex-wrap gap-2">
                     {v.entry.marketCap && v.entry.marketCap !== "—" && (

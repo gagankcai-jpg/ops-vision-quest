@@ -6,7 +6,7 @@ import { PageMeta } from "@/components/seo/PageMeta";
 import { AmbientBackground } from "@/components/layout/AmbientBackground";
 import { Surface } from "@/components/ui/surface";
 import { LogoMark } from "@/components/Logo";
-import { POLICY_LINE } from "@/data/offers";
+import { DISCLOSURE_LINE, POLICY_LINE } from "@/data/offers";
 
 const SERVICES = [
   {
@@ -71,7 +71,7 @@ const AboutPage = () => {
 
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               <span className="font-semibold text-foreground">Editorial independence:</span>{" "}
-              vendor coverage, rankings and profiles are based on our own research. {POLICY_LINE}
+              vendor coverage, rankings and profiles are based on our own research. {POLICY_LINE} {DISCLOSURE_LINE}
             </p>
           </motion.div>
         </div>

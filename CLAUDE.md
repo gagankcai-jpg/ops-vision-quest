@@ -96,6 +96,14 @@ Each category has:
 - `vendors[]` — 50 established vendors (types: `leader`, `challenger`, `niche`)
 - `startups[]` — 50 startups/emerging vendors (types: `startup`, `emerging`)
 
+### Commercial data — kept apart from market data
+
+- `src/data/offers.ts` — advisory offers and prices, plus the policy lines shown on About and Advisory.
+- `src/data/disclosures.ts` — client and interest disclosures. **Edited by hand only**; `.claude/settings.json`
+  stops Claude editing it. `npm run check:data` fails if a key is not a real vendor.
+- Neither may affect vendor type, order, spotlight cards, the market map or any ranking.
+- This repo is public. Client names and files go in `clients/` or `decisions/private/`, both ignored by git.
+
 ### VendorEntry interface (exported from `CategorySection.tsx`)
 
 ```ts

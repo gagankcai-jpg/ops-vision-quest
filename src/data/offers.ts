@@ -12,6 +12,10 @@ export const CONTACT_EMAIL = "info@aienterpriseit.com";
 export const POLICY_LINE =
   "We don't accept payment for inclusion, placement or ranking, and advisory clients receive no preferential coverage.";
 
+/** How we handle conflicts of interest. Follows POLICY_LINE wherever it appears. */
+export const DISCLOSURE_LINE =
+  "We mark profiles of companies we advise or hold an interest in. Where a contract prevents that, we do not update that company's analysis while we work with them.";
+
 export interface Offer {
   id: string;
   name: string;

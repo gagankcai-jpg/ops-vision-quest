@@ -6,6 +6,7 @@
 import { readFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import { toVendorSlug, validateDisclosures } from './validate-disclosures.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
@@ -32,6 +33,7 @@ function splitRegions(src) {
 }
 
 const errors = [];
+const vendorKeys = new Set();
 
 for (const [slug, rule] of Object.entries(baseline.markets)) {
   let src;
@@ -46,6 +48,7 @@ for (const [slug, rule] of Object.entries(baseline.markets)) {
 
   const established = parseEntries(regions.established);
   const startups = parseEntries(regions.startups);
+  for (const v of [...established, ...startups]) vendorKeys.add(`${slug}/${toVendorSlug(v.name)}`);
 
   // Coverage
   if (established.length < rule.establishedMin)
@@ -81,8 +84,13 @@ for (const [slug, rule] of Object.entries(baseline.markets)) {
   }
 }
 
+// Disclosures must point at real vendors and be complete.
+const disclosed = validateDisclosures(readFileSync(join(root, 'src/data/disclosures.ts'), 'utf8'), vendorKeys);
+errors.push(...disclosed.errors);
+for (const w of disclosed.warnings) console.warn(`⚠ ${w}`);
+
 if (errors.length) {
   console.error('\n✗ data invariant check FAILED:\n  - ' + errors.join('\n  - ') + '\n');
   process.exit(1);
 }
-console.log('✓ data invariant check passed (coverage + rankings within baseline)');
+console.log(`✓ data invariant check passed (coverage + rankings within baseline, ${disclosed.count} disclosures)`);

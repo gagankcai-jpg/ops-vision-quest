@@ -4,7 +4,7 @@ import { PageShell } from "@/components/layout/PageShell";
 import { SectionHeader } from "@/components/layout/SectionHeader";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Surface } from "@/components/ui/surface";
-import { activeOffers, CONTACT_EMAIL, offerMailto, POLICY_LINE } from "@/data/offers";
+import { activeOffers, CONTACT_EMAIL, DISCLOSURE_LINE, offerMailto, POLICY_LINE } from "@/data/offers";
 
 const NOT_FOR_SALE = [
   "A place in our coverage, or a higher rank or tier",
@@ -97,7 +97,8 @@ const AdvisoryPage = () => (
               </li>
             ))}
           </ul>
-          <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted-foreground">{DISCLOSURE_LINE}</p>
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
             Correcting a fact is free for any vendor, client or not. Email{" "}
             <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Correction")}`} className={`rounded-sm text-primary underline underline-offset-4 ${FOCUS}`}>
               {CONTACT_EMAIL}

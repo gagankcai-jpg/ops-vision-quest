@@ -33,3 +33,7 @@ deploy.env
 # Claude Code local settings and Finder/iCloud duplicates (may contain server coordinates)
 .claude/settings.local*.json
 *\ [0-9].json
+
+# Private advisory notes and client files. This repo is public, and the weekly refresh runs `git add -A`.
+decisions/private/
+clients/

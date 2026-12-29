@@ -10,6 +10,7 @@ import {
   GitCompare,
 } from "lucide-react";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
+import { DisclosureNote } from "@/components/DisclosureNote";
 import { PageShell } from "@/components/layout/PageShell";
 import { SectionHeader } from "@/components/layout/SectionHeader";
 import { Surface } from "@/components/ui/surface";
@@ -394,6 +395,7 @@ const VendorDetailPage = () => {
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {vendor.description}
                 </p>
+                <DisclosureNote vendorKey={`${categorySlug}/${vendorSlug}`} className="mt-4 max-w-2xl" />
 
                 {/* Metrics row — Stat primitive */}
                 <div className="mt-6 flex flex-wrap gap-3">
