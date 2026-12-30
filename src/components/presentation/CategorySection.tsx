@@ -135,14 +135,19 @@ function SpotlightCard({
           <dt className="shrink-0 text-muted-foreground">Mkt cap</dt>
           <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.marketCap ?? vendor.metric ?? "—"}</dd>
         </div>
-        <div className="flex items-baseline justify-between gap-3">
-          <dt className="shrink-0 text-muted-foreground">Revenue</dt>
-          <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.revenue ?? "—"}</dd>
-        </div>
-        <div className="flex items-baseline justify-between gap-3">
-          <dt className="shrink-0 text-muted-foreground">Growth</dt>
-          <dd><GrowthPill value={vendor.growth} /></dd>
-        </div>
+        {/* only published figures get a row; most vendors don't report them */}
+        {vendor.revenue && vendor.revenue !== "—" && (
+          <div className="flex items-baseline justify-between gap-3">
+            <dt className="shrink-0 text-muted-foreground">Revenue</dt>
+            <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.revenue}</dd>
+          </div>
+        )}
+        {vendor.growth && vendor.growth !== "—" && (
+          <div className="flex items-baseline justify-between gap-3">
+            <dt className="shrink-0 text-muted-foreground">Growth</dt>
+            <dd><GrowthPill value={vendor.growth} /></dd>
+          </div>
+        )}
       </dl>
 
       {/* recent event strip */}

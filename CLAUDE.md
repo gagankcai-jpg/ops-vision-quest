@@ -28,6 +28,8 @@ The commands below reference them as `$DEPLOY_USER`, `$DEPLOY_HOST`, `$DEPLOY_PO
 **Canonical path: `./scripts/publish.sh`** — it loads `deploy.env`, builds (with the data-invariant
 guard), gates on route count, rsyncs the whole `dist/`, and purges cache. Prefer it over the raw
 commands below.
+After "✓ Published." it runs `scripts/warm-cache.sh`, which loads every page once, one at a time (about 3 minutes).
+Keep it sequential: a few uncached pages at once exhaust the database and return 500.
 
 **The site is statically prerendered (SSG via vite-react-ssg).** `npm run build` produces a full
 `dist/` tree: one prerendered `dist/<route>/index.html` per route (real content + per-route `<head>`),
@@ -152,7 +154,8 @@ interface VendorEntry {
 
 ## VendorComparisonMatrix
 
-Rows are derived from `allCategories` — no separate hardcoded array. String fields (`marketCap`, `revenue`, `growth`) are parsed to numbers for sorting via `parseMarketCapNum`, `parseRevenueNum`, `parseGrowthNum` helpers. All 5 categories and all 5 types are represented. Currently shows ~502 vendors across all markets.
+Rows are derived from `allCategories` — no separate hardcoded array. String fields (`marketCap`, `revenue`, `growth`) are parsed to numbers for sorting via `parseMarketCapNum`, `parseRevenueNum`, `parseGrowthNum` helpers. All 5 categories and all 5 types are represented. Filter limits must come from the data (a fixed ceiling once hid Microsoft and Google).
+The map plots only vendors with both figures published; estimated positions are opt-in. Currently shows ~502 vendors across all markets.
 
 ---
 

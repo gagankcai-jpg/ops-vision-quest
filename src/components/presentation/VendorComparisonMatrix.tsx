@@ -66,6 +66,13 @@ function parseGrowthNum(s?: string): number {
   return m ? parseFloat(m[1]) : 0;
 }
 
+function median(values: number[]): number | null {
+  if (values.length === 0) return null;
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+}
+
 const MONTHS: Record<string, number> = {
   Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5,
   Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11,
@@ -120,6 +127,8 @@ type VendorRow = {
   marketCapNum: number;
   revenueNum: number;
   growthNum: number;
+  /** a published growth rate exists, including zero or a decline */
+  hasGrowth: boolean;
 };
 
 const allVendorRows: VendorRow[] = allCategories.flatMap((cat) => {
@@ -140,6 +149,7 @@ const allVendorRows: VendorRow[] = allCategories.flatMap((cat) => {
     marketCapNum: parseMarketCapNum(v.marketCap),
     revenueNum: parseRevenueNum(v.revenue),
     growthNum: parseGrowthNum(v.growth),
+    hasGrowth: /\d/.test(v.growth ?? ""),
   });
   return [
     ...((cat.vendors ?? []) as Parameters<typeof toRow>[0][]).map(toRow),
@@ -155,6 +165,11 @@ const ALL_TYPES = ["leader", "challenger", "niche", "startup", "emerging"];
 // AND made them unreachable (the slider couldn't reach below 0 or above 100).
 const GROWTH_MIN = Math.min(0, ...allVendorRows.map((v) => v.growthNum));
 const GROWTH_MAX = Math.max(100, ...allVendorRows.map((v) => v.growthNum));
+
+// Same rule for the size filters: a fixed $3.2T ceiling hid Microsoft and Google products
+// once their parents grew past it.
+const MARKET_CAP_MAX = Math.max(...allVendorRows.map((v) => v.marketCapNum));
+const REVENUE_MAX = Math.max(...allVendorRows.map((v) => v.revenueNum));
 
 // Growth (y) axis: log-compress like the revenue (x) axis. Plotted on a linear axis as
 // log10(growth+1) so a few hypergrowth (+200–500%) outliers don't pancake the 0–60% bulk
@@ -260,7 +275,7 @@ const MapDot = (props: { cx?: number; cy?: number; payload?: MarketMapPoint; fil
   );
 };
 
-type ShowMode = "leaders" | "top50" | "all";
+type ShowMode = "leaders" | "published" | "estimated";
 
 function MarketMap({
   data, totalCount, notPlotted, medians, navigate, selectedCategories, onToggleCategory,
@@ -273,23 +288,18 @@ function MarketMap({
   selectedCategories: string[];
   onToggleCategory: (cat: string) => void;
 }) {
-  const [showMode, setShowMode] = useState<ShowMode>("top50");
+  const [showMode, setShowMode] = useState<ShowMode>("published");
   const isMobile = useIsMobile();
 
   /* Apply show-mode declutter on top of upstream filters */
+  const published = data.filter((v) => v.revenueNum > 0 && v.hasGrowth);
   const { visiblePoints, xDomainMin, xMax } = (() => {
-    let rows = data;
-    if (showMode === "leaders") {
-      rows = data.filter((v) => v.type === "leader");
-    } else if (showMode === "top50") {
-      // Rank by whatever scale signal exists (revenue, else market-cap proxy) so growth-only
-      // platform leaders aren't all sorted to the bottom and cut from the Top 50.
-      rows = [...data]
-        .sort((a, b) => (b.revenueNum || b.marketCapNum) - (a.revenueNum || a.marketCapNum))
-        .slice(0, 50);
-    }
-    const realGro = rows.map((v) => v.growthNum).filter((g) => g > 0).sort((a, b) => a - b);
-    const medGro = realGro.length ? realGro[Math.floor(realGro.length / 2)] : 20;
+    // Estimated positions are opt-in: by default only vendors with both figures are plotted.
+    const rows =
+      showMode === "estimated" ? data
+      : showMode === "leaders" ? published.filter((v) => v.type === "leader")
+      : published;
+    const medGro = median(rows.filter((v) => v.hasGrowth).map((v) => v.growthNum)) ?? 20;
 
     // x placement (axis is LINEAR over log10 units — recharts ignores `ticks` on scale="log"):
     //  • disclosed revenue → log10(revenue)
@@ -324,7 +334,7 @@ function MarketMap({
     const pts: MarketMapPoint[] = rows.map((v, i) => {
       const hasRev = v.revenueNum > 0;
       const hasCap = v.marketCapNum > 0;
-      const hasGro = v.growthNum > 0;
+      const hasGro = v.hasGrowth;
       const approx = !hasRev || !hasGro;
       const note = !hasRev
         ? (hasCap
@@ -353,7 +363,7 @@ function MarketMap({
     });
     return {
       visiblePoints: pts,
-      xDomainMin: gutterX - 0.25,
+      xDomainMin: pts.some((p) => p.approx) ? gutterX - 0.25 : xLo - 0.15,
       xMax: Math.max(xHi, gutterX + 0.5),
     };
   })();
@@ -363,7 +373,7 @@ function MarketMap({
     // Median over DISCLOSED values only (ignore imputed zeros) so the quadrant lines
     // reflect the real distribution, not the left/baseline imputation lanes.
     const xs = visiblePoints.map((v) => v.revenueNum).filter((n) => n > 0).sort((a, b) => a - b);
-    const ys = visiblePoints.map((v) => v.growthNum).filter((n) => n > 0).sort((a, b) => a - b);
+    const ys = visiblePoints.filter((v) => v.hasGrowth).map((v) => v.growthNum).sort((a, b) => a - b);
     // x median is expressed in the same log10 units as the plotted points.
     return {
       x: xs.length ? Math.log10(xs[Math.floor(xs.length / 2)]) : (medians.x > 0 ? Math.log10(medians.x) : 0),
@@ -458,7 +468,10 @@ function MarketMap({
             Market map
           </h3>
           <p className="mt-1 text-xs text-muted-foreground">
-            Revenue (x) × growth (y), bubble size = market cap. Click a bubble for the full profile.
+            {showMode === "estimated"
+              ? "Revenue (x) × growth (y), bubble size = market cap. Dashed bubbles are estimated positions."
+              : "Revenue (x) × growth (y), bubble size = market cap. Only vendors with both figures published."}{" "}
+            Click a bubble for the full profile.
           </p>
         </div>
 
@@ -466,8 +479,8 @@ function MarketMap({
         <div className="inline-flex items-center gap-1 rounded-lg border border-border bg-card p-0.5 text-xs">
           {([
             { id: "leaders", label: "Leaders" },
-            { id: "top50",   label: "Top 50" },
-            { id: "all",     label: "All" },
+            { id: "published", label: "Published" },
+            { id: "estimated", label: "+ Estimates" },
           ] as const).map((opt) => (
             <button
               key={opt.id}
@@ -517,8 +530,12 @@ function MarketMap({
       </div>
 
       {visiblePoints.length === 0 ? (
-        <div className="flex h-[440px] items-center justify-center text-sm text-muted-foreground">
-          No vendors with both revenue and growth in the current filter.
+        <div className="flex h-[440px] items-center justify-center px-6 text-center text-sm text-muted-foreground">
+          {totalCount === 0
+            ? "No vendors match the current filter."
+            : showMode === "estimated"
+              ? "None of the matching vendors publish revenue or growth. Open the Table view to see them."
+              : `None of the matching ${showMode === "leaders" ? "leaders" : "vendors"} publish both revenue and growth. Open the Table view to see all ${totalCount} ${totalCount === 1 ? "match" : "matches"}.`}
         </div>
       ) : (
         <div className="relative h-[500px] w-full">
@@ -627,22 +644,21 @@ function MarketMap({
             <span className="block h-2 w-2 rounded-full border border-foreground bg-foreground/40" />
             Leader (brighter ring)
           </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="block h-2.5 w-2.5 rounded-full border border-dashed border-muted-foreground/70 bg-transparent" />
-            Dashed = position estimated (rev/growth not disclosed)
-          </span>
+          {showMode === "estimated" && (
+            <span className="inline-flex items-center gap-1.5">
+              <span className="block h-2.5 w-2.5 rounded-full border border-dashed border-muted-foreground/70 bg-transparent" />
+              Dashed = position estimated (rev/growth not disclosed)
+            </span>
+          )}
         </span>
         <span>
-          <span className="font-semibold tabular-nums text-foreground">{visiblePoints.length}</span> shown of{" "}
-          <span className="tabular-nums">{totalCount - notPlotted}</span> plottable
-          {notPlotted > 0 && (
-            <>
-              {" · "}
-              <span className="tabular-nums text-muted-foreground" title="Vendors with no disclosed revenue or growth — not enough data to place on the map">
-                {notPlotted} lack rev/growth data
-              </span>
-            </>
-          )}
+          <span className="font-semibold tabular-nums text-foreground">{visiblePoints.length}</span> shown
+          {" · "}
+          <span className="tabular-nums">{published.length}</span> publish both figures
+          {" · "}
+          <span className="tabular-nums">{data.length - published.length}</span> only one
+          {" · "}
+          <span className="tabular-nums">{notPlotted}</span> neither
           {" · "}
           <span className="tabular-nums">{totalCount}</span> in filter
         </span>
@@ -728,10 +744,6 @@ const VendorComparisonMatrix = () => {
   const [isFilterOpen, setIsFilterOpen] = useState(false);
   const [viewMode, setViewMode] = useState<"map" | "table">("map");
 
-  const maxMarketCap = 3200;
-  const maxRevenue = 65;
-  const maxGrowth = 250;
-
   const normalizeValue = (value: number, max: number) => (Math.log10(value + 1) / Math.log10(max + 1)) * 100;
   const denormalizeValue = (normalized: number, max: number) => Math.pow(10, (normalized / 100) * Math.log10(max + 1)) - 1;
 
@@ -741,9 +753,9 @@ const VendorComparisonMatrix = () => {
         if (searchQuery && !vendor.name.toLowerCase().includes(searchQuery.toLowerCase())) return false;
         if (!selectedCategories.includes(vendor.categoryLabel)) return false;
         if (!selectedTypes.includes(vendor.type)) return false;
-        const normalizedMC = normalizeValue(vendor.marketCapNum, maxMarketCap);
+        const normalizedMC = normalizeValue(vendor.marketCapNum, MARKET_CAP_MAX);
         if (normalizedMC < marketCapRange[0] || normalizedMC > marketCapRange[1]) return false;
-        const normalizedRev = normalizeValue(vendor.revenueNum, maxRevenue);
+        const normalizedRev = normalizeValue(vendor.revenueNum, REVENUE_MAX);
         if (normalizedRev < revenueRange[0] || normalizedRev > revenueRange[1]) return false;
         if (vendor.growthNum < growthRateRange[0] || vendor.growthNum > growthRateRange[1]) return false;
         return true;
@@ -771,13 +783,11 @@ const VendorComparisonMatrix = () => {
   const aggregateStats = useMemo(() => {
     const total = filteredAndSortedVendors.length;
     const leaders = filteredAndSortedVendors.filter((v) => v.type === "leader").length;
-    const withGrowth = filteredAndSortedVendors.filter((v) => v.growthNum > 0);
-    const avgGrowth = withGrowth.length > 0
-      ? withGrowth.reduce((s, v) => s + v.growthNum, 0) / withGrowth.length
-      : 0;
+    // Median, not mean: a few +300–500% startups would otherwise set the figure.
+    const medianGrowth = median(filteredAndSortedVendors.filter((v) => v.hasGrowth).map((v) => v.growthNum));
     const sixMonthsAgo = Date.now() - 1000 * 60 * 60 * 24 * 30 * 6;
     const recentSignals = filteredAndSortedVendors.filter((v) => v.recentEventTs >= sixMonthsAgo).length;
-    return { total, leaders, avgGrowth, recentSignals };
+    return { total, leaders, medianGrowth, recentSignals };
   }, [filteredAndSortedVendors]);
 
   /* ── Top movers leaderboards (filtered) ────────────────────────────── */
@@ -806,18 +816,18 @@ const VendorComparisonMatrix = () => {
      (the missing axis is imputed + marked "approximate" in MarketMap). Vendors
      with NEITHER signal can't be placed honestly → counted as not-plotted. */
   const mapData = useMemo(
-    () => filteredAndSortedVendors.filter((v) => v.revenueNum > 0 || v.growthNum > 0),
+    () => filteredAndSortedVendors.filter((v) => v.revenueNum > 0 || v.hasGrowth),
     [filteredAndSortedVendors]
   );
   const notPlottedCount = useMemo(
-    () => filteredAndSortedVendors.filter((v) => v.revenueNum <= 0 && v.growthNum <= 0).length,
+    () => filteredAndSortedVendors.filter((v) => v.revenueNum <= 0 && !v.hasGrowth).length,
     [filteredAndSortedVendors]
   );
 
   /* Quadrant medians for the map's reference lines — disclosed values only */
   const mapMedians = useMemo(() => {
     const xs = mapData.map((v) => v.revenueNum).filter((n) => n > 0).sort((a, b) => a - b);
-    const ys = mapData.map((v) => v.growthNum).filter((n) => n > 0).sort((a, b) => a - b);
+    const ys = mapData.filter((v) => v.hasGrowth).map((v) => v.growthNum).sort((a, b) => a - b);
     if (!xs.length || !ys.length) return { x: 0, y: 0 };
     return { x: xs[Math.floor(xs.length / 2)], y: ys[Math.floor(ys.length / 2)] };
   }, [mapData]);
@@ -964,7 +974,7 @@ const VendorComparisonMatrix = () => {
 
           {/* Row 2: category chips */}
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 w-20 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            <span className="mr-1 w-24 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
               Categories
             </span>
             {ALL_CATEGORIES.map((cat) => {
@@ -1013,7 +1023,7 @@ const VendorComparisonMatrix = () => {
 
           {/* Row 3: type chips */}
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 w-20 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            <span className="mr-1 w-24 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
               Type
             </span>
             {ALL_TYPES.map((t) => {
@@ -1067,7 +1077,7 @@ const VendorComparisonMatrix = () => {
                       Market Cap / Valuation
                     </label>
                     <span className="text-xs text-muted-foreground">
-                      {formatMarketCap(denormalizeValue(marketCapRange[0], maxMarketCap))} – {formatMarketCap(denormalizeValue(marketCapRange[1], maxMarketCap))}
+                      {formatMarketCap(denormalizeValue(marketCapRange[0], MARKET_CAP_MAX))} – {formatMarketCap(denormalizeValue(marketCapRange[1], MARKET_CAP_MAX))}
                     </span>
                   </div>
                   <Slider value={marketCapRange} onValueChange={setMarketCapRange} min={0} max={100} step={1} className="w-full" />
@@ -1081,7 +1091,7 @@ const VendorComparisonMatrix = () => {
                       Annual Revenue
                     </label>
                     <span className="text-xs text-muted-foreground">
-                      {formatRevenue(denormalizeValue(revenueRange[0], maxRevenue))} – {formatRevenue(denormalizeValue(revenueRange[1], maxRevenue))}
+                      {formatRevenue(denormalizeValue(revenueRange[0], REVENUE_MAX))} – {formatRevenue(denormalizeValue(revenueRange[1], REVENUE_MAX))}
                     </span>
                   </div>
                   <Slider value={revenueRange} onValueChange={setRevenueRange} min={0} max={100} step={1} className="w-full" />
@@ -1113,9 +1123,13 @@ const VendorComparisonMatrix = () => {
           <Stat icon={<Crown className="h-3.5 w-3.5" />} label="Leaders" value={aggregateStats.leaders} tone="primary" />
           <Stat
             icon={<TrendingUp className="h-3.5 w-3.5" />}
-            label="Avg growth"
+            label="Median growth"
             tone="success"
-            value={aggregateStats.avgGrowth > 0 ? `+${aggregateStats.avgGrowth.toFixed(1)}%` : "—"}
+            value={
+              aggregateStats.medianGrowth === null
+                ? "—"
+                : `${aggregateStats.medianGrowth > 0 ? "+" : ""}${Math.round(aggregateStats.medianGrowth)}%`
+            }
           />
           <Stat
             icon={<Activity className="h-3.5 w-3.5" />}
@@ -1174,7 +1188,8 @@ const VendorComparisonMatrix = () => {
             navigate={navigate}
           />
           <LeaderboardCard
-            title="Largest by ARR"
+            title="Largest by revenue"
+            note="ARR or total revenue, as published"
             icon={<DollarSign className="h-3.5 w-3.5 text-primary" />}
             rows={topByRevenue}
             valueFor={(v) => v.revenue ?? "—"}

@@ -66,8 +66,7 @@ echo "▶ Purging LiteSpeed cache…"
 $SSH "$REMOTE" "wp --path=$WP litespeed-purge all" || echo "   ⚠ purge command exited non-zero (usually the harmless web-server notify step); continuing"
 
 # Pre-warm the cache so the first real visitor after the purge doesn't eat a cold-render
-# 504/timeout. Warm the high-traffic shell routes sequentially (vendor detail pages warm
-# on demand). DEPLOY_SITE_URL overrides the public base if it ever changes.
+# 504/timeout. The high-traffic routes go first; every other page follows after "Published". DEPLOY_SITE_URL overrides the public base if it ever changes.
 echo "▶ Warming cache (key routes)…"
 WARM_BASE="${DEPLOY_SITE_URL:-https://aienterpriseit.com/market-intelligence}"
 for r in "" /market/aiops /market/itom /market/rpa /market/agentops /market/secops /about /pricing /signals /compare; do
@@ -81,3 +80,8 @@ for r in "" /market/aiops /market/itom /market/rpa /market/agentops /market/seco
 done
 
 echo "✓ Published."
+
+# An uncached page needs the database, and the host refuses connections when a few are requested
+# at once (Dec 30 2026: 50 of 550 pages answered 500 to six parallel requests). So rebuild every
+# page now, one at a time. The site is already live here: stopping this step early is harmless.
+./scripts/warm-cache.sh "$WARM_BASE" || echo "   ⚠ some pages did not load; re-run ./scripts/warm-cache.sh"
