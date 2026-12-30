@@ -10665,10 +10665,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   ══════════════════════════════════════════════════════════════════════════ */
 
   "itom/servicenow": {
-    competitiveEdge: "ServiceNow owns the enterprise workflow layer — with 44% market share in ITSM, no vendor can match its breadth of pre-built integrations, compliance frameworks, and AI-embedded workflows across IT, HR, and security operations.",
+    competitiveEdge: "ServiceNow owns the enterprise workflow layer — with 45% of the ITSM applications market in 2025, no vendor can match its breadth of pre-built integrations, compliance frameworks, and AI-embedded workflows across IT, HR, and security operations.",
     swot: {
       strengths: [
-        "44% ITSM market share and dominant installed base across Fortune 500 enterprises",
+        "45% of the ITSM applications market (2025) and dominant installed base across Fortune 500 enterprises",
         "Now Platform provides a single system of record for IT, HR, security, and legal workflows",
         "Otto GenAI natively embedded across all modules — no bolt-on AI layer",
         "Otto unified AI (Knowledge '26) folds Now Assist + Moveworks into single front door for every employee",
@@ -12309,7 +12309,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   },
 
   "secops/microsoft-sentinel": {
-    competitiveEdge: "Microsoft Sentinel is the fastest-growing cloud SIEM in the enterprise — growing +52% YoY by leveraging Security Copilot AI and the unique advantage of native M365 and Defender integration that no other SIEM vendor can match.",
+    competitiveEdge: "Microsoft Sentinel is a Leader in Gartner's 2026 SIEM report, with built-in links to Microsoft 365, Defender and Security Copilot.",
     swot: {
       strengths: [
         "Native Microsoft integration: M365, Entra, Defender, Intune, and Azure all feed data natively",
@@ -12451,7 +12451,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Government sector: IBM's deep federal relationships and compliance expertise driving new contracts",
       ],
       threats: [
-        "Microsoft Sentinel growing at 52% YoY while QRadar's growth is slower in the cloud era",
+        "Microsoft Sentinel gaining ground in the cloud while QRadar grows more slowly",
         "CrowdStrike and Palo Alto displacing QRadar as organizations modernize legacy SIEM",
         "Exabeam and Securonix offering cloud-native alternatives at lower TCO",
         "IBM's multi-product strategic complexity making QRadar roadmap less clear versus focused competitors",

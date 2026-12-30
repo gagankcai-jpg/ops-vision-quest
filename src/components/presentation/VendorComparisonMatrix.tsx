@@ -665,9 +665,10 @@ function MarketMap({
 /* ── Leaderboard card ─────────────────────────────────────────────────── */
 
 function LeaderboardCard({
-  title, icon, rows, valueFor, subtitleFor, navigate, max = 4,
+  title, note, icon, rows, valueFor, subtitleFor, navigate, max = 4,
 }: {
   title: string;
+  note?: string;
   icon: React.ReactNode;
   rows: VendorRow[];
   valueFor: (v: VendorRow) => string;
@@ -682,6 +683,7 @@ function LeaderboardCard({
         {icon}
         <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{title}</h3>
       </div>
+      {note && <p className="mb-1.5 px-1 text-xs text-muted-foreground">{note}</p>}
       {visible.length === 0 ? (
         <p className="py-3 text-center text-xs text-muted-foreground">No data in current filter.</p>
       ) : (
@@ -1176,6 +1178,7 @@ const VendorComparisonMatrix = () => {
         >
           <LeaderboardCard
             title="Fastest growing"
+            note="As reported by the companies"
             icon={<TrendingUp className="h-3.5 w-3.5 text-success" />}
             rows={topByGrowth}
             valueFor={(v) => v.growth ?? "—"}

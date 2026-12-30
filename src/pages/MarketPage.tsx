@@ -30,7 +30,7 @@ const MARKET_JSONLD: Record<string, object> = {
   itom: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "IT Service, Operations & Asset Management Market 2025–2030",
-    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $94B by 2030 at 13% CAGR.",
+    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $79B by 2030 at 13% CAGR.",
     "url": `${BASE_URL}/market/itom`,
     "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
@@ -44,14 +44,14 @@ const MARKET_JSONLD: Record<string, object> = {
   agentops: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "Agentic Operations Market 2025–2030",
-    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT vendors — AI service agents, ops orchestration, and enterprise agent platforms. TAM reaches $8B by 2030 at 45% CAGR — the fastest-growing autonomous IT segment.",
+    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT vendors — AI service agents, ops orchestration, and enterprise agent platforms. TAM reaches $4B by 2030 at 32% CAGR — the fastest-growing autonomous IT segment.",
     "url": `${BASE_URL}/market/agentops`,
     "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
   secops: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "Security Operations Market 2025–2030",
-    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $54B by 2030 at 21% CAGR.",
+    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $47B by 2030 at 24% CAGR.",
     "url": `${BASE_URL}/market/secops`,
     "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },

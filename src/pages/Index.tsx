@@ -57,7 +57,7 @@ const Index = () => {
       {
         "@type": "Dataset",
         "name": "IT Service, Operations & Asset Management Market 2025–2030",
-        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $94B by 2030 at 13% CAGR.",
+        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $79B by 2030 at 13% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/itom",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
         "license": DATA_TERMS_URL,
@@ -73,7 +73,7 @@ const Index = () => {
       {
         "@type": "Dataset",
         "name": "Agentic Operations Market 2025–2030",
-        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT operations vendors. TAM reaches $8B by 2030 at 45% CAGR — the fastest-growing autonomous IT segment.",
+        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT operations vendors. TAM reaches $4B by 2030 at 32% CAGR — the fastest-growing autonomous IT segment.",
         "url": "https://aienterpriseit.com/market-intelligence/market/agentops",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
         "license": DATA_TERMS_URL,
@@ -81,7 +81,7 @@ const Index = () => {
       {
         "@type": "Dataset",
         "name": "Security Operations Market 2025–2030",
-        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $54B by 2030 at 21% CAGR.",
+        "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $47B by 2030 at 24% CAGR.",
         "url": "https://aienterpriseit.com/market-intelligence/market/secops",
         "creator": { "@type": "Organization", "name": "AI Enterprise IT", "url": "https://aienterpriseit.com" },
         "license": DATA_TERMS_URL,

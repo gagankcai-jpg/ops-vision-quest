@@ -84,5 +84,61 @@
     "text": "Palo Alto Networks introduced Idira, an identity security platform built on CyberArk",
     "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-introduces-idira--the-next-generation-identity-security-platform-built-for-the-ai-enterprise",
     "site_event": "May 2026: Palo Alto Networks launched Idira, built on the CyberArk platform"
+  },
+  {
+    "vendor": "secops/varonis",
+    "date": "2026-12-28",
+    "text": "Proofpoint completed its all-cash purchase of Varonis for about $6.3 billion; Varonis is now private",
+    "url": "https://www.thomabravo.com/press-releases/proofpoint-completes-acquisition-of-varonis",
+    "site_event": "Dec 2026: Acquired by Proofpoint in a $6.3B all-cash deal; now private"
+  },
+  {
+    "vendor": "secops/palo-alto-networks",
+    "date": "2026-12-23",
+    "text": "Agreed to buy Terra Security; price not disclosed, with press estimates of about $450M to $550M",
+    "url": "https://dealroom.co/news/184456-palo-alto-to-buy-israels-terra-security-for-450m/",
+    "site_event": "Dec 2026: Agreed to buy Terra Security; price reported at about $450–550M"
+  },
+  {
+    "vendor": "secops/crowdstrike",
+    "date": "2026-11-23",
+    "text": "Agreed to buy Zscaler for $43.9B in stock; expected to close in the second half of its fiscal 2028",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+    "site_event": "Nov 2026: To buy Zscaler in $43.9B all-stock deal; close due Aug 2027–Jan 2028"
+  },
+  {
+    "vendor": "agentops/servicenow-otto",
+    "date": "2026-09-03",
+    "text": "Reported to be buying Sweep for hundreds of millions of dollars; neither company had announced it",
+    "url": "https://www.calcalistech.com/ctechnews/article/r19lbzwdfx",
+    "site_event": "Sep 2026: Reported to buy Sweep, an agentic layer for enterprise systems"
+  },
+  {
+    "vendor": "agentops/bmc-helixgpt",
+    "date": "2026-06-17",
+    "text": "KKR agreed to sell BMC Helix to Montagu, reportedly for $875 million",
+    "url": "https://news.bloomberglaw.com/private-equity/kkr-agrees-to-sell-bmc-helix-to-pe-firm-montagu-for-875-million",
+    "site_event": "Jun 2026: KKR agreed to sell BMC Helix to Montagu, reportedly for $875M"
+  },
+  {
+    "vendor": "aiops/zenoss",
+    "date": "2026-12-16",
+    "text": "Virtana, the parent of Zenoss, added accountability controls for AI agents in IT",
+    "url": "https://itbrief.com.au/story/virtana-adds-ai-agent-accountability-controls-for-it",
+    "site_event": "Dec 2026: Parent Virtana added accountability controls for AI agents in IT"
+  },
+  {
+    "vendor": "rpa/uipath",
+    "date": "2026-12-03",
+    "text": "Third-quarter recurring revenue of $1.998B, up 12%, and revenue of $461M, up 12%",
+    "url": "https://quartr.com/events/uipath-inc-path-q3-2027_332pAca5",
+    "site_event": "Dec 2026: Q3 FY27 ARR $1.998B +12%; rev $461M +12%; Q4 guide $2.045–2.05B ARR"
+  },
+  {
+    "vendor": "agentops/atlassian-intelligence",
+    "date": "2026-11-05",
+    "text": "First-quarter revenue of about $1.77B, up 24%",
+    "url": "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results",
+    "site_event": "Nov 2026: Q1 rev $1.77B +24%; MCP server passes 220 tools"
   }
 ]

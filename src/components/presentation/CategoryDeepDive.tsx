@@ -64,18 +64,18 @@ const CATEGORIES: DeepDiveCategory[] = [
     short: "ITOM",
     scopeName: "ITSM · ITAM · FinOps",
     icon: Cpu,
-    broad25: 52, broad30: 94,
-    narrowBasis: "ITSM + ITOM + ITAM + Cloud FinOps platform software",
+    broad25: 43, broad30: 79,
+    narrowBasis: "ITSM + ITOM + ITAM + Cloud FinOps, without monitoring",
     broadBasis: "Stable — same envelope (ITSM, ITOM, ITAM, FinOps) in both cuts",
-    scopeNote: "Spans ITSM (~$15B), ITOM operations (~$36B), ITAM (~$2B), and Cloud FinOps (~$15B). These segments overlap within the ITOM umbrella — ITOM already counts cloud management and FinOps overlaps it — so they are not additive; the ~$52B is the de-duplicated envelope, not their sum. Excludes APM/observability (AIOps category) and managed services.",
-    description: "The most stable and concentrated category. Mordor Intelligence sizes ITSM at $14.95B in 2026 growing to $32B by 2031 at 16.45% CAGR. ITOM is sized at $36.3B in 2025 forecast to $64.9B by 2030 at 12.30% CAGR. ITAM reaches $3.01B by 2031 at 6.28% CAGR (Mordor 2026). ServiceNow held 45% of the ITSM applications market in 2025 (Apps Run The World). FinOps Foundation State of FinOps 2026 (1,192 respondents, $83B+ cloud spend) reports AI cost management at 98% of FinOps teams, up from 63% in 2025, with nine in ten now asked to manage SaaS spend, expanding FinOps from cloud to total technology value.",
+    scopeNote: "Built from ITSM (~$13B), IT operations without monitoring (~$21B), ITAM (~$2B) and Cloud FinOps (~$14B). FinOps partly overlaps IT operations, so the 2025 total falls between $36B and $50B. We use the middle, $43B. APM and observability are counted in AIOps.",
+    description: "The most stable and concentrated category. Mordor Intelligence sizes ITSM at $14.85B in 2026 growing to $31.71B by 2031 at 16.38% CAGR. It sizes ITOM at $36.3B in 2025 growing to $71.8B by 2031, but that figure includes AIOps and observability. ITAM reaches $3.01B by 2031 at 6.28% CAGR. ServiceNow held 45% of the ITSM applications market in 2025 (Apps Run The World). FinOps Foundation State of FinOps 2026 (1,192 respondents, $83B+ cloud spend) reports AI cost management at 98% of FinOps teams, up from 63% in 2025, with nine in ten now asked to manage SaaS spend, expanding FinOps from cloud to total technology value.",
     keySignals: [
-      "ServiceNow keeps widening ITSM: Armis closed at $7.75B (Apr 2026), Moveworks folded into Otto (May 2026), Sweep closed at ~$400M (Sep 2026)",
-      "Flexera (Gartner Leader for SAM Tools) + Snow Software merger creates largest pure-play ITAM/SAM vendor",
-      "FinOps Foundation 2026: 98% of teams now manage AI spend, and AI value management is the skill they most want to add",
+      "ServiceNow keeps widening ITSM: Armis closed at $7.75B (Apr 2026), Moveworks folded into Otto (May 2026), a reported deal for Sweep (Sep 2026)",
+      "Flexera, which bought Snow Software in 2024, is a Leader in Gartner's 2026 SaaS management report",
+      "FinOps Foundation 2026: 98% of teams now manage AI spend",
       "ITAM + ITSM convergence: enterprises consolidating asset data into CMDB for AI-driven lifecycle decisions",
     ],
-    sources: "Mordor Intelligence (ITSM 2026, ITOM 2025, ITAM 2026), Grand View Research, FinOps Foundation State of FinOps 2026, Apps Run The World (Dec 2026), Gartner Market Guide: Hardware & Software Asset Management Tools (2026)",
+    sources: "Mordor Intelligence (ITSM, ITOM, ITAM and Cloud FinOps, 2026), FinOps Foundation State of FinOps 2026, Apps Run The World (Dec 2026), Gartner Market Guide: Hardware & Software Asset Management Tools (2026)",
   },
   {
     slug: "rpa",
@@ -84,17 +84,17 @@ const CATEGORIES: DeepDiveCategory[] = [
     scopeName: "Automation & Process Intelligence",
     icon: Bot,
     broad25: 28, broad30: 84,
-    narrowBasis: "Automation + process intelligence software, excl. services",
-    broadBasis: "+ implementation and managed services",
-    scopeNote: "Narrow = IPA software (Grand View) + process intelligence (~$1.4B, Gartner-anchored). Broad = Precedence Research RPA incl. services, 2030 interpolated from its 2035 forecast.",
+    narrowBasis: "Automation + process intelligence, including services",
+    broadBasis: "Precedence Research's wider RPA estimate, including services",
+    scopeNote: "Narrow = intelligent process automation (Grand View, over half of it services) + process intelligence (~$1.4B, Gartner-anchored). Broad = Precedence Research RPA incl. services, 2030 interpolated from its 2035 forecast.",
     description: "Automation is converging on process intelligence. Gartner sized process mining software at $1.1B in 2024 (+32%), with Celonis holding ~47% share, and in May 2026 replaced its Process Mining Magic Quadrant with a broader Process Intelligence one (Leaders: Celonis, SAP Signavio, Pega). The thesis: before agents can automate work safely they need a live map of how work actually runs. Celonis (Context Model), Skan AI and ARIS now pitch process data as the context layer for enterprise AI, while UiPath and Automation Anywhere reposition RPA as agent orchestration.",
     keySignals: [
-      "Gartner's first Process Intelligence MQ (May 2026): Celonis, SAP Signavio and Pega named Leaders",
+      "Gartner's first MQ under the Process Intelligence name (May 2026): Celonis, SAP Signavio and Pega named Leaders",
       "Process/task mining repositioned as the context layer for AI agents (Celonis Context Model, Skan AI, ARIS)",
       "Consolidation: Salesforce bought Apromore; SAP owns Signavio; Microsoft folded Minit into Power Automate",
       "Rule-based RPA morphing into agentic orchestration (UiPath Maestro, Automation Anywhere)",
     ],
-    sources: "Grand View Research (IPA, Nov 2024), Gartner (Process Mining market share Aug 2025; Process Intelligence MQ May 2026), Precedence Research",
+    sources: "Grand View Research (IPA, Dec 2026), Gartner (Process Mining market share Aug 2025; Process Intelligence MQ May 2026), Precedence Research",
   },
   {
     slug: "agentops",
@@ -102,18 +102,17 @@ const CATEGORIES: DeepDiveCategory[] = [
     short: "AgentOps",
     scopeName: "Agentic AI for IT Ops",
     icon: Sparkles,
-    broad25: 3, broad30: 40,
-    narrowBasis: "IT slice of horizontal enterprise agents",
-    broadBasis: "+ all horizontal enterprise agents touching IT",
-    scopeNote: "Narrow = disciplined carve-out of IT-specific agents. Broad = all horizontal enterprise agents touching IT workflows.",
-    description: "The newest and fastest-growing category. Grand View sizes overall enterprise agentic AI at $2.58B in 2024 to $24.50B by 2030 at 46.2% CAGR. MarketsandMarkets projects $40B by 2030 at 47% CAGR. The IT operations slice is much smaller: horizontal enterprise agents in customer operations and IT/security together accounted for $2.18B in 2025, with IT representing roughly half. The strongest ROI is being reported in IT operations (35%) and marketing (30%), and 88% of executives plan to increase AI budgets specifically for agentic AI.",
+    broad25: 3.7, broad30: 24.5,
+    narrowBasis: "AI agents for IT teams only",
+    broadBasis: "All enterprise AI agents",
+    scopeNote: "Narrow = agents built for IT work, rounded from the closest published estimates. Broad = agentic AI across all enterprise functions, from Grand View Research.",
+    description: "The newest and fastest-growing category. Grand View sizes enterprise agentic AI across all functions at $2.6B in 2024, growing to $24.5B by 2030 at 46.2% CAGR. The IT slice is much smaller: DataM Intelligence puts AI agents for IT operations at $0.98B in 2025, and Menlo Ventures counts $0.7B spent on AI tools for IT operations that year. In a PwC survey of 300 US executives (May 2025), 88% said they plan to raise AI budgets because of agentic AI.",
     keySignals: [
-      "Fastest-growing category at 45% CAGR (narrow) — did not exist as a named line item two years ago",
-      "IT operations showing highest ROI (35%) of any agentic AI use case",
-      "Narrow vs. broad spread is the widest (5x) — reflects whether you count just IT agents or all enterprise agents",
+      "Fastest-growing category at 32% CAGR (narrow) — did not exist as a named line item two years ago",
+      "Narrow vs. broad spread is the widest (about 6x by 2030) — reflects whether you count just IT agents or all enterprise agents",
       "Vendor taxonomies will keep shifting through 2027 as category boundaries settle",
     ],
-    sources: "Grand View Research, MarketsandMarkets, Omdia, Information Matters",
+    sources: "Grand View Research, DataM Intelligence, Menlo Ventures, PwC",
   },
   {
     slug: "secops",
@@ -121,18 +120,18 @@ const CATEGORIES: DeepDiveCategory[] = [
     short: "SecOps",
     scopeName: "SecOps Platform",
     icon: ShieldCheck,
-    broad25: 38, broad30: 75,
-    narrowBasis: "SIEM + SOAR + XDR core stack",
-    broadBasis: "+ EDR, NDR, UEBA, threat intelligence",
-    scopeNote: "Narrow = SIEM + SOAR + XDR. Broad = adds EDR, NDR, UEBA, threat intelligence, vulnerability management.",
-    description: "The scope question matters most here. Global Growth Insights sizes Security Operations Software at $31.4B in 2025 to $76.2B by 2033 at 11.72% CAGR. Business Research Insights takes a tighter cut at $26.8B in 2024 to $51.68B by 2033. Omdia tracks 10 segments — TH, EDR, NDR, XDR, SIEM, SOAR, RBVM, ASMD, SA & UEBA, and threat intelligence — with forecasts through 2030. The category is being re-segmented: SIEM, SOAR, EDR, XDR, and UEBA are collapsing into unified platforms.",
+    broad25: 28, broad30: 70,
+    narrowBasis: "SIEM + SOAR + XDR, including services",
+    broadBasis: "+ threat intelligence",
+    scopeNote: "Narrow = SIEM + SOAR + XDR. Broad = adds threat intelligence. Vulnerability management is in neither. The threat intelligence figure includes some managed detection services.",
+    description: "The scope question matters most here. In 2025, SIEM was $5.8B and SOAR $2.3B (Grand View Research), and XDR was $7.9B (MarketsandMarkets). Firms that size the whole market differ: Global Growth Insights has $34.6B in 2026 growing to $109.7B by 2036, and Business Research Insights has $31.0B in 2026 growing to $59.7B by 2035. The category is being re-segmented: SIEM, SOAR, EDR, XDR and UEBA are collapsing into unified platforms.",
     keySignals: [
-      "SIEM/XDR/SOAR collapsing into unified platforms — 10 sub-segments converging",
+      "SIEM, XDR and SOAR are collapsing into unified platforms",
       "AI SOC startups (Exaforce, Daylight, Simbian) compete in the narrow SIEM+SOAR+XDR cut; Cribl bought Radiant Security's AI SOC technology in Aug 2026",
       "Use narrow for AI SOC disruption thesis; broad for enterprise buyer budget framing",
-      "CrowdStrike agreed to buy Zscaler for $43.9B (Nov 2026) — a combined $10B+ ARR platform, expected to close in 2027",
+      "CrowdStrike agreed to buy Zscaler for $43.9B (Nov 2026) — a combined $10B+ ARR platform, expected to close between August 2027 and January 2028",
     ],
-    sources: "Global Growth Insights, Business Research Insights, Omdia, MRFR",
+    sources: "Grand View Research, MarketsandMarkets, Global Growth Insights, Business Research Insights",
   },
 ];
 
@@ -216,7 +215,7 @@ const CategoryDeepDive = () => {
             <p className="text-sm font-semibold text-primary mb-2">Narrow cut — when to use</p>
             <p className="text-muted-foreground">
               AI SOC disruption thesis, vendor competitive analysis, isolating the displaceable market.
-              Strips out commoditized adjacencies like EDR, NDR, managed services, broader observability tooling.
+              Leaves out neighbouring markets such as threat intelligence and general-purpose AI agents.
             </p>
           </div>
           <div className="p-6 rounded-2xl bg-card border border-border">
@@ -228,7 +227,7 @@ const CategoryDeepDive = () => {
           </div>
         </div>
 
-        <ScopeTable title="Narrow scope (platform-only)" rows={NARROW} headLast="Scope basis" />
+        <ScopeTable title="Narrow scope" rows={NARROW} headLast="Scope basis" />
         <ScopeTable title="Broad scope (full envelope)" rows={BROAD} headLast="What changes" />
 
         {/* ── Category deep dives ── */}
@@ -336,14 +335,13 @@ const CategoryDeepDive = () => {
             <div className="p-6 md:p-8 rounded-3xl bg-card border border-border">
               <h3 className="text-lg font-semibold text-foreground mb-3">Source triangulation</h3>
               <p className="text-muted-foreground">
-                Each category is sized using 3–5 independent analyst sources (Mordor Intelligence, Grand View Research,
-                MarketsandMarkets, Precedence Research, Omdia, Global Growth Insights, Fortune Business Insights,
-                Business Research Insights, MRFR, Information Matters). We take the midpoint of credible estimates
-                after normalizing for scope differences. Narrow and broad cuts are not different sources — they
-                reflect different category boundary definitions applied to the same underlying data.
-                All figures are in USD. 2025 is the base year; 2030 is the projection year. CAGRs are calculated
-                from the midpoint estimates. Numbers are rounded and should be treated as order-of-magnitude guidance,
-                not precision forecasts.
+                We size each category from published analyst estimates, and name the sources beside it. Where one
+                firm covers our scope we use its figure. Where none does, we add the closest parts and allow for
+                overlap, or take the middle of the range. Narrow and broad cuts draw the boundary differently, and
+                they can use different publishers. Most published figures include related services.
+                All figures are in USD. 2025 is the base year; 2030 is the projection year, and we calculate 2030
+                when a publisher gives a different end year. Numbers are rounded and should be treated as
+                order-of-magnitude guidance, not precision forecasts.
               </p>
             </div>
           </PhoneDisclosure>

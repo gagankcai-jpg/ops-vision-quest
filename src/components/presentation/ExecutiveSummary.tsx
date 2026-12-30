@@ -54,13 +54,13 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
     {
       icon: <Zap className="w-6 h-6" />,
       title: "AI-First Transformation",
-      description: "GenAI is now standard across all five markets. Agentic AI is the fastest-growing segment at 45.0% CAGR — Gartner forecasts 70% of enterprises deploying agentic IT ops by 2029.",
+      description: `GenAI is now standard across all five markets. Agentic AI is the fastest-growing segment at ${source.agentops?.cagr} CAGR. Gartner forecasts 70% of enterprises using agentic AI in IT infrastructure operations by 2029.`,
       color: "hsl(199 89% 48%)",
     },
     {
       icon: <Globe className="w-6 h-6" />,
-      title: "Cloud & SaaS Dominance",
-      description: "Cloud deployments capture 54.5%+ market share across ITSM and RPA. SaaS models enable SME market penetration with 20%+ CAGR in the mid-market segment.",
+      title: "Cloud Leads IT Service",
+      description: "Cloud held about 60% of ITSM spending in 2025, and spending by small and mid-size firms is growing about 18% a year (Mordor Intelligence).",
       color: "hsl(262 83% 74%)",
     },
     {
