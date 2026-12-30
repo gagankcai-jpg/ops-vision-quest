@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync } from "fs";
 import { allCategories } from "@/data";
 import { pricingData } from "@/data/pricingData";
 import { shareImage } from "@/components/seo/PageMeta";
+import { DATA_TERMS_URL } from "@/data/offers";
 import type { VendorEntry } from "@/components/presentation/CategorySection";
 import { compareMeta } from "@/lib/compareMeta.js";
 import { comparisons, comparisonsIn, relatedComparisons } from "@/lib/comparisons";
@@ -123,4 +124,17 @@ it("shows content without waiting for a scroll animation, which left cards blank
   const files = (readdirSync("src", { recursive: true }) as string[]).filter((f) => f.endsWith(".tsx") && !f.startsWith("test"));
   expect(files.length).toBeGreaterThan(50);
   expect(files.filter((f) => readFileSync(`src/${f}`, "utf8").includes("whileInView"))).toEqual([]);
+});
+
+it("gives every dataset a licence that points to our own terms, never an open licence", () => {
+  const page = readFileSync("src/pages/HowWeRankPage.tsx", "utf8");
+  expect(page).toContain(`id="${DATA_TERMS_URL.split("#")[1]}"`);
+  const meta = routeMeta as Record<string, { jsonld?: { license?: string } }>;
+  for (const c of allCategories) expect(meta[`market/${c.id}`].jsonld?.license, c.id).toBe(DATA_TERMS_URL);
+  for (const f of ["MarketPage", "Index"]) {
+    const src = readFileSync(`src/pages/${f}.tsx`, "utf8");
+    expect(src.match(/"@type": "Dataset"/g)).toHaveLength(5);
+    expect(src.match(/"license": DATA_TERMS_URL/g)).toHaveLength(5);
+    expect(src).not.toContain("creativecommons");
+  }
 });

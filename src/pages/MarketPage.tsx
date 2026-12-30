@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Helmet } from "react-helmet-async";
 import { allCategories } from "@/data/marketData";
+import { DATA_TERMS_URL } from "@/data/offers";
 import { useMarketData } from "@/hooks/useMarketData";
 import { LAST_UPDATED } from "@/data/lastUpdated";
 import { AdvisoryCTA } from "@/components/AdvisoryCTA";
@@ -24,35 +25,35 @@ const MARKET_JSONLD: Record<string, object> = {
     "name": "AIOps & Observability Market 2025–2030",
     "description": "Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $100B by 2030 at 22% CAGR.",
     "url": `${BASE_URL}/market/aiops`,
-    "creator": ORG, "provider": ORG,
+    "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
   itom: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "IT Service, Operations & Asset Management Market 2025–2030",
     "description": "Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $94B by 2030 at 13% CAGR.",
     "url": `${BASE_URL}/market/itom`,
-    "creator": ORG, "provider": ORG,
+    "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
   rpa: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "Intelligent Automation & Process Intelligence Market 2025–2030",
     "description": "Market sizing, CAGR projections, and vendor profiles for 100 intelligent automation and process intelligence vendors (RPA, process & task mining, orchestration, document AI). TAM reaches $49.7B by 2030 at 25.4% CAGR.",
     "url": `${BASE_URL}/market/rpa`,
-    "creator": ORG, "provider": ORG,
+    "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
   agentops: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "Agentic Operations Market 2025–2030",
     "description": "Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT vendors — AI service agents, ops orchestration, and enterprise agent platforms. TAM reaches $8B by 2030 at 45% CAGR — the fastest-growing autonomous IT segment.",
     "url": `${BASE_URL}/market/agentops`,
-    "creator": ORG, "provider": ORG,
+    "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
   secops: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "Security Operations Market 2025–2030",
     "description": "Market sizing, CAGR projections, and vendor profiles for 100+ SecOps vendors including SIEM, SOAR, XDR, and threat intelligence. TAM reaches $54B by 2030 at 21% CAGR.",
     "url": `${BASE_URL}/market/secops`,
-    "creator": ORG, "provider": ORG,
+    "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },
 };
 

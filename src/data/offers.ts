@@ -16,6 +16,9 @@ export const POLICY_LINE =
 export const DISCLOSURE_LINE =
   "We mark profiles of companies we advise or hold an interest in. Where a contract prevents that, we do not update that company's analysis while we work with them.";
 
+/** Our terms for reusing site data. Given to Google as each dataset's licence; the section is on HowWeRankPage. */
+export const DATA_TERMS_URL = "https://aienterpriseit.com/market-intelligence/how-we-rank#using-our-data";
+
 export interface Offer {
   id: string;
   name: string;

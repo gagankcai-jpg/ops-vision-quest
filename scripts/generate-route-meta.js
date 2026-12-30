@@ -61,6 +61,7 @@ for (const id of Object.keys(MARKET_META)) {
     description: MARKET_META[id].description,
     url: `${BASE_URL}/market/${id}`,
     creator: ORG, provider: ORG,
+    license: 'https://aienterpriseit.com/market-intelligence/how-we-rank#using-our-data', // DATA_TERMS_URL in src/data/offers.ts
   };
 }
 // JSON-LD descriptions differ slightly from meta descriptions — restore the exact ones.

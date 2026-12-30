@@ -64,6 +64,14 @@ const CHANGES = [
   "When a product is renamed, we keep the old name beside the new one.",
 ];
 
+/* Linked from the datasets' licence field (DATA_TERMS_URL). Keep the id "using-our-data". */
+const DATA_TERMS = [
+  "You're welcome to quote a few facts or figures. Please credit AI Enterprise IT and link to the page.",
+  "You need our permission to republish or resell our lists, rankings or profiles, or to copy them in bulk.",
+  "Some figures come from analyst firms and other sources we name. Their own terms apply to those.",
+  "To ask for permission, email us at the address below.",
+];
+
 const LINK = "underline underline-offset-4 transition-colors hover:text-primary";
 
 const correction = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Ranking question")}&body=${encodeURIComponent(
@@ -164,6 +172,11 @@ const HowWeRankPage = () => (
           We do sell research services to vendors, and we{" "}
           <Link to="/advisory" className={LINK}>publish what they include and cost</Link>.
         </p>
+      </section>
+
+      <section id="using-our-data" className="scroll-mt-24 border-t border-border/60 py-12">
+        <SectionHeader title="Using our data" />
+        <Points items={DATA_TERMS} />
       </section>
 
       <section className="border-t border-border/60 py-12 pb-20">
