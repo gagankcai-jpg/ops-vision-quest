@@ -140,5 +140,19 @@
     "text": "First-quarter revenue of about $1.77B, up 24%",
     "url": "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results",
     "site_event": "Nov 2026: Q1 rev $1.77B +24%; MCP server passes 220 tools"
+  },
+  {
+    "vendor": "aiops/observe-inc",
+    "date": "2026-02-02",
+    "text": "Snowflake completed its purchase of Observe; its quarterly filing puts the value at about $596 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000030/snow-20260430.htm",
+    "site_event": "Feb 2026: Snowflake completed its purchase, valued at about $596M in its filing"
+  },
+  {
+    "vendor": "aiops/kentik",
+    "date": "2026-08-06",
+    "text": "Infoblox announced that it had completed its purchase of Kentik",
+    "url": "https://www.infoblox.com/news/news-events/press-releases/infoblox-completes-kentik-acquisition-to-bring-together-authoritative-dns-asset-visibility-and-real-time-network-intelligence/",
+    "site_event": "Aug 2026: Infoblox completed its purchase; Kentik joins its DNS/DDI platform"
   }
 ]
