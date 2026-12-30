@@ -115,6 +115,8 @@ Each category has:
 - `src/data/eventSources.json` — dated source links for vendor events. Competitor Watch drops anything not listed here.
   When you change a `recentEvent`, add a record: `text` says only what the source supports, `site_event` is the exact new line.
 - `npm run watch:draft -- <client-id> <yyyy-mm>` drafts a client report into `clients/`. It never sends anything.
+- The public ranking method is `src/pages/HowWeRankPage.tsx`. If the criteria change, change that page in the same commit.
+  Tiers must follow the order: leaders first, then challengers, then niche (a test checks this).
 - Offers, disclosures and client work must never affect vendor type, order, spotlight cards, the market map or any ranking.
 - This repo is public. Client names and files go in `clients/` or `decisions/private/`, both ignored by git.
 

@@ -86,3 +86,11 @@ describe("vendor profile text", () => {
     }
   });
 });
+
+it("lists tiers in order, as the How we rank page says", () => {
+  const tier: Record<string, number> = { leader: 0, challenger: 1, niche: 2 };
+  for (const c of allCategories) {
+    const tiers = c.vendors.map((v) => tier[v.type]);
+    expect(tiers, c.id).toEqual([...tiers].sort());
+  }
+});

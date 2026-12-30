@@ -20,7 +20,7 @@ describe("advisory offers", () => {
   });
 
   it("uses the same title and description on the page and in the server metadata", () => {
-    for (const [route, file] of [["advisory", "AdvisoryPage"], ["advisory/sample", "AdvisorySamplePage"]]) {
+    for (const [route, file] of [["advisory", "AdvisoryPage"], ["advisory/sample", "AdvisorySamplePage"], ["how-we-rank", "HowWeRankPage"]]) {
       const page = readFileSync(`src/pages/${file}.tsx`, "utf8");
       const { title, description } = (routeMeta as Record<string, { title: string; description: string }>)[route];
       expect(page).toContain(`title="${title.replace(" | AI Enterprise IT", "")}"`);

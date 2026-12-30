@@ -1,4 +1,5 @@
 import { Brain } from "lucide-react";
+import { Link } from "react-router-dom";
 import { LogoMark } from "@/components/Logo";
 import { COPYRIGHT_YEAR, LAST_UPDATED } from "@/data/lastUpdated";
 import { cn } from "@/lib/utils";
@@ -55,6 +56,10 @@ export function SiteFooter({
               <span className="mx-2 text-border">·</span>
               Sources: Gartner, Forrester, Grand View Research, Mordor Intelligence, MarketsandMarkets & other industry analysts · company filings
             </span>
+            <span className="hidden h-3 w-px bg-border sm:inline-block" />
+            <Link to="/how-we-rank" className="whitespace-nowrap underline underline-offset-4 transition-colors hover:text-foreground">
+              How we rank
+            </Link>
             <span className="hidden h-3 w-px bg-border sm:inline-block" />
             <span className="inline-flex items-center gap-1.5">
               <Brain className="h-3.5 w-3.5" />

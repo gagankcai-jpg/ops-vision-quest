@@ -28,8 +28,8 @@ export function SectionHeader({
   return (
     <div
       className={cn(
-        "mb-6 flex items-end justify-between gap-4",
-        align === "center" ? "flex-col items-center text-center" : "flex-col sm:flex-row",
+        "mb-6 flex justify-between gap-4",
+        align === "center" ? "flex-col items-center text-center" : "flex-col items-start sm:flex-row sm:items-end",
         className
       )}
     >

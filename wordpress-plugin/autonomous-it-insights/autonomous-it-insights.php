@@ -58,6 +58,7 @@ add_action( 'template_redirect', function() {
         [ $base . '/compare',  '0.7', 'monthly' ],
         [ $base . '/pricing',  '0.6', 'monthly' ],
         [ $base . '/advisory', '0.6', 'monthly' ],
+        [ $base . '/how-we-rank', '0.5', 'monthly' ],
         [ $base . '/about',    '0.5', 'monthly' ],
     ];
     foreach ( $slugs as $slug ) {

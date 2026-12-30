@@ -157,7 +157,7 @@ const ComparePairPage = () => {
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-foreground/90 sm:text-lg">{comparison.answer}</p>
           <p className="mt-4 text-sm text-muted-foreground">
             Updated {LAST_UPDATED}. Vendors can't pay to change what we write.{" "}
-            <Link to="/about" className="underline underline-offset-4 hover:text-foreground">How we work</Link>
+            <Link to="/how-we-rank" className="underline underline-offset-4 hover:text-foreground">How we rank</Link>
           </p>
           {vendors.map((v) => <DisclosureNote key={v.key} vendorKey={v.key} className="mt-4 max-w-3xl" />)}
         </header>

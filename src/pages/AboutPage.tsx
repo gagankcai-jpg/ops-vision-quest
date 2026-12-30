@@ -71,7 +71,8 @@ const AboutPage = () => {
 
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               <span className="font-semibold text-foreground">Editorial independence:</span>{" "}
-              vendor coverage, rankings and profiles are based on our own research. {POLICY_LINE} {DISCLOSURE_LINE}
+              vendor coverage, rankings and profiles are based on our own research. {POLICY_LINE} {DISCLOSURE_LINE}{" "}
+              <Link to="/how-we-rank" className="underline underline-offset-4 hover:text-foreground">How we rank vendors</Link>
             </p>
           </motion.div>
         </div>

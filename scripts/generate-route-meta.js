@@ -128,6 +128,11 @@ routes['about'] = {
   description: 'AI Enterprise IT provides analyst-grade market intelligence on autonomous IT — AIOps, ITOM, RPA, AgentOps, and SecOps. 500+ vendors profiled, updated weekly.',
   canonical: `${BASE_URL}/about`,
 };
+routes['how-we-rank'] = {
+  title: 'How We Rank Vendors | AI Enterprise IT',
+  description: 'How AI Enterprise IT ranks 500+ IT vendors: what we look at, what the labels mean, where our facts come from, and why nobody can pay for a place.',
+  canonical: `${BASE_URL}/how-we-rank`,
+};
 routes['advisory'] = {
   title: 'Advisory for Vendors | AI Enterprise IT',
   description: 'Positioning teardowns, monthly competitor tracking and custom market briefs for autonomous IT vendors. Published prices. No paid coverage or rankings.',

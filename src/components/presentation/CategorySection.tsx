@@ -493,7 +493,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
           <SectionHeader
             icon={<Building2 className="h-5 w-5" style={{ color: data.color }} />}
             title="Established Vendors"
-            description={vendors.length > 0 ? `${vendors.length} companies tracked, ranked by market prominence.` : undefined}
+            description={vendors.length > 0 ? <>{vendors.length} companies, ranked by how much they matter in this market. <Link to="/how-we-rank" className="underline underline-offset-4 hover:text-foreground">How we rank</Link></> : undefined}
           />
 
           {topVendors.length > 0 && (
@@ -530,7 +530,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
           <SectionHeader
             icon={<Rocket className="h-5 w-5" style={{ color: data.color }} />}
             title="Startups & Emerging Players"
-            description={startups.length > 0 ? `${startups.length} emerging vendors, ranked by momentum.` : undefined}
+            description={startups.length > 0 ? <>{startups.length} younger companies, ranked by momentum. <Link to="/how-we-rank" className="underline underline-offset-4 hover:text-foreground">How we rank</Link></> : undefined}
           />
 
           {topStartups.length > 0 && (
