@@ -25,6 +25,8 @@ export const agentopsData = {
     "Grand View Research — AI Agents Market (May 2025)",
     "BCC Research — AI Agents Market (Jan 2026)",
     "Gartner Emerging Technology & Trends (2025–2026)",
+    "Gartner — AI Agent Governance (May 2026)",
+    "Gartner — Top AI Trends for IT Operations 2027 (Oct 2026), via DQ India",
   ],
   chartData: [
     { year: "2025", value: 1.2 },
@@ -139,7 +141,7 @@ export const agentopsData = {
     { name: "/dev/agents", type: "startup" as const, marketCap: "Acqui-hired (Meta)", revenue: "Pre-rev", growth: "—", highlight: "Agent OS", description: "Operating system for trusted AI agents across enterprise devices", recentEvent: "Mar 2026: Team acqui-hired by Meta Superintelligence Labs (as Dreamer); tech licensed" },
   ],
   useCases: [
-    { title: "Autonomous Employee IT Support", description: "LLM-powered agents resolve 70%+ of employee IT requests end-to-end via chat and voice" },
+    { title: "Autonomous Employee IT Support", description: "AI agents resolve routine employee IT requests in chat and by voice, and pass the rest to people" },
     { title: "Agentic Service Request Fulfillment", description: "Zero-touch provisioning, access, and onboarding handled by autonomous service-desk agents" },
     { title: "Multi-Agent IT & Enterprise Orchestration", description: "Specialized agents coordinate across ITSM, HR, and finance workflows under governance" },
     { title: "Build-Your-Own Enterprise Agents", description: "Low-code platforms and frameworks to build, deploy, and govern custom IT/enterprise agents" },
@@ -147,16 +149,16 @@ export const agentopsData = {
   ],
   trends: [
     { title: "Multi-Agent Orchestration", description: "Specialized AI agents collaborating in orchestrated workflows across ITSM, monitoring, and security" },
-    { title: "Agent Governance & Control Planes", description: "Enterprises adopting permission-aware control planes to deploy, secure, and audit fleets of AI agents" },
-    { title: "Zero-Touch Service Requests", description: "Fully automated fulfillment for 60–80% of standard IT requests with no human touchpoints" },
-    { title: "Copilot-Embedded Platforms", description: "Every major ITSM and monitoring vendor embedding generative AI copilots into core workflows" },
+    { title: "Agent Governance & Control Planes", description: "Gartner expects 40% of enterprises to demote or retire autonomous agents by 2027, over governance gaps found only after incidents. Tools that limit and audit agents are the response" },
+    { title: "Usage-Based Pricing Becomes a Cost Risk", description: "Through 2027, Gartner expects companies on uncapped token pricing for IT operations agents to exceed cost expectations by over 50% compared with subscription or bundled pricing" },
+    { title: "Agents Built Into Big Platforms", description: "ServiceNow, Microsoft, Salesforce and Workday now ship agents inside their own products. ServiceNow folded Moveworks into Otto in May 2026" },
   ],
   opportunities: [
-    "Enterprise service desk AI replacement ($6B+ addressable)",
-    "Agentic ITSM platform differentiation",
+    "Service desk agents that fully resolve routine requests",
+    "Agent governance: permissions, audit trails and rollback",
+    "Cost control for agent and token usage",
     "Cross-functional agent orchestration (IT + HR + Finance)",
     "Voice-based autonomous IT support",
-    "Autonomous compliance auditing & remediation",
     "Industry-specific pre-trained agentic workflows",
   ],
 };

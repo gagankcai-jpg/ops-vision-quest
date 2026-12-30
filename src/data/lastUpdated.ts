@@ -11,5 +11,7 @@ export const DATA_SOURCES = [
   "MarketsandMarkets",
   "BCC Research",
   "FinOps Foundation — State of FinOps 2026",
+  "Flexera — State of ITAM 2026",
+  "Apps Run The World",
   "Company Financial Reports & SEC Filings",
 ];

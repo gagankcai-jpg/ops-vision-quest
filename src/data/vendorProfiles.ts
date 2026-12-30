@@ -11808,7 +11808,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       topUseCases: [
         "IT helpdesk assistance: Copilot resolving common employee IT questions in Teams",
         "Azure infrastructure investigation: natural-language queries to Azure Monitor and logs",
-        "Security threat investigation: Copilot for Security accelerating SOC analyst workflows",
+        "Security threat investigation: Security Copilot accelerating SOC analyst workflows",
       ],
     },
     futureAreas: [
@@ -12309,11 +12309,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   },
 
   "secops/microsoft-sentinel": {
-    competitiveEdge: "Microsoft Sentinel is the fastest-growing cloud SIEM in the enterprise — growing +52% YoY by leveraging Copilot for Security AI and the unique advantage of native M365 and Defender integration that no other SIEM vendor can match.",
+    competitiveEdge: "Microsoft Sentinel is the fastest-growing cloud SIEM in the enterprise — growing +52% YoY by leveraging Security Copilot AI and the unique advantage of native M365 and Defender integration that no other SIEM vendor can match.",
     swot: {
       strengths: [
         "Native Microsoft integration: M365, Entra, Defender, Intune, and Azure all feed data natively",
-        "Copilot for Security: GPT-4 powered security analysis and incident investigation built into Sentinel",
+        "Security Copilot: GPT-4 powered security analysis and incident investigation built into Sentinel",
         "Consumption-based pricing: pay for what you ingest — no per-seat or upfront capacity commitment",
         "UEBA (User Entity Behavior Analytics) included with no extra license versus competing platforms",
         "Multi-cloud and multi-tenant support for MSSPs and global enterprises managing many environments",
@@ -12326,7 +12326,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       opportunities: [
         "Microsoft-first organizations consolidating SIEM, SOAR, and XDR on the Defender + Sentinel platform",
-        "Copilot for Security expansion: AI analyst that investigates incidents autonomously",
+        "Security Copilot expansion: AI analyst that investigates incidents autonomously",
         "Government: Azure Government + Sentinel FedRAMP High for public sector SIEM consolidation",
         "MSSP market: multi-tenant Sentinel for managed security service providers",
       ],
@@ -12339,7 +12339,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     userLikes: [
       "Microsoft data sources (AD, Exchange, Defender) connect with zero configuration",
-      "Copilot for Security dramatically speeds up incident investigation for less experienced analysts",
+      "Security Copilot dramatically speeds up incident investigation for less experienced analysts",
       "Consumption pricing is fair — small organizations can use enterprise-grade SIEM at low cost",
       "KQL (despite the learning curve) is very powerful for advanced threat hunting",
       "Integration with Defender XDR creates a correlated view spanning endpoint, identity, and email",
@@ -12356,11 +12356,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       topUseCases: [
         "Cloud SIEM with native Microsoft data ingestion for identity, endpoint, and email security",
         "Unified SIEM + SOAR: Sentinel automation rules and playbooks replacing separate SOAR tools",
-        "AI-assisted threat investigation: Copilot for Security reducing analyst investigation time",
+        "AI-assisted threat investigation: Security Copilot reducing analyst investigation time",
       ],
     },
     futureAreas: [
-      "Copilot for Security autonomy: AI that investigates, triages, and remediates threats without analyst",
+      "Security Copilot autonomy: AI that investigates, triages, and remediates threats without analyst",
       "Unified Security Operations Platform: deeper Defender XDR + Sentinel + Intune integration",
       "AI-driven detection: LLM-generated KQL detection rules from threat intelligence feeds",
       "MSSP capabilities: multi-tenant management and white-labeling for security service providers",
@@ -12636,7 +12636,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Tines competing directly in the no-code SOAR market with complementary strengths",
         "Palo Alto XSOAR AI and Splunk SOAR Mission Control AI reducing switching motivation",
         "CrowdStrike Falcon Fusion expanding SOAR-like capabilities natively into the Falcon platform",
-        "Microsoft Sentinel Logic Apps and Copilot for Security competing in M365-centric SOCs",
+        "Microsoft Sentinel Logic Apps and Security Copilot competing in M365-centric SOCs",
       ],
     },
     userLikes: [
@@ -14903,7 +14903,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Federal and regulated industry: FedRAMP authorization opening government SIEM displacement opportunities",
       ],
       threats: [
-        "Microsoft Sentinel with Copilot for Security offering UEBA + SIEM in native Azure at aggressive pricing",
+        "Microsoft Sentinel with Security Copilot offering UEBA + SIEM in native Azure at aggressive pricing",
         "Splunk SIEM post-Cisco acquisition gaining enterprise data platform breadth",
         "CrowdStrike LogScale providing lightweight SIEM alternative integrated with Falcon XDR",
         "Palo Alto XSIAM combining SIEM, SOAR, and XDR into a single AI-driven SOC platform",
@@ -15017,7 +15017,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Federal expansion: FedRAMP High authorization enabling Chronicle in US government security operations",
       ],
       threats: [
-        "Microsoft Sentinel deeply embedded in M365/Azure environments with Copilot for Security",
+        "Microsoft Sentinel deeply embedded in M365/Azure environments with Security Copilot",
         "Splunk post-Cisco acquisition with enterprise data platform narrative competing for same deals",
         "Palo Alto XSIAM with XDR-native data lake and SOAR integration as full SOC platform competitor",
         "AWS Security Lake and native AWS security services reducing Chronicle's appeal for AWS-first organizations",
@@ -17667,7 +17667,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Cloud-native SIEM momentum as legacy on-premises SIEM customers migrate to SaaS",
         "SOAR consolidation — buyers seeking to eliminate standalone SOAR licenses",
         "DevSecOps use cases bridging security analytics and developer log analysis on one platform",
-        "Expansion of AI-driven investigation to compete vs. Microsoft Copilot for Security",
+        "Expansion of AI-driven investigation to compete vs. Microsoft Security Copilot",
       ],
       threats: [
         "Microsoft Sentinel's M365 integration is dominant for cloud-first Microsoft shops",

@@ -28,6 +28,7 @@ export const rpaData = {
     "Grand View Research — Process Mining Software Market (Mar 2025)",
     "Fortune Business Insights — Process Mining Software Market (Mar 2025)",
     "Gartner Market Share: RPA Software Worldwide (2024)",
+    "Gartner — Magic Quadrant for RPA (Jun 2025), via UiPath",
   ],
   chartData: [
     { year: "2025", value: 16.0 },
@@ -153,6 +154,7 @@ export const rpaData = {
     { title: "Process Data as Context for AI Agents", description: "Celonis (Context Model), Skan AI and ARIS pitch a live map of how work runs as what agents need before they can act safely" },
     { title: "RPA Vendors Pivot to Agent Orchestration", description: "UiPath (Maestro) and Automation Anywhere are repositioning from rule-based bots to coordinating agents, robots and people" },
     { title: "Big Platforms Bring Process Mining In-House", description: "Salesforce bought Apromore, SAP owns Signavio, and Microsoft folded Minit into Power Automate" },
+    { title: "Computer-Use Agents Challenge Screen Bots", description: "Agents that read the screen suit interfaces that change often, while RPA still fits stable, high-volume work. Gartner forecast in 2025 that 60% of RPA vendors would offer computer use by 2027" },
   ],
   opportunities: [
     "Process intelligence as the context layer for enterprise AI agents",

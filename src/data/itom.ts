@@ -13,7 +13,7 @@ import { Cpu } from "lucide-react";
 //         Combined non-overlapping (ITSM + pure-ITOM-ops + ITAM + FinOps):
 //         $52B (2025) → $94B (2030) at ~13% CAGR.
 //         ServiceNow GenAI (Now Assist) commands 25-40% price premium; AI driving uplift.
-//         FinOps Foundation State of FinOps 2026: AI cost management at 98% of teams (up from 63%).
+//         FinOps Foundation State of FinOps 2026: AI cost management at 98% of teams (63% in 2025, 31% in 2024).
 export const itomData = {
   id: "itom",
   title: "IT Service, Operations & Asset Management",
@@ -33,6 +33,9 @@ export const itomData = {
     "Gartner Market Share: ITOM Software Worldwide",
     "Gartner Market Guide: Hardware & Software Asset Management Tools (2026)",
     "FinOps Foundation — State of FinOps 2026 Report",
+    "Apps Run The World — ITSM Applications Market (Dec 2026)",
+    "Flexera — State of ITAM Report (Jun 2026)",
+    "Gartner — AI in Infrastructure & Operations (Dec 2026)",
   ],
   chartData: [
     { year: "2025", value: 52.0 },
@@ -147,27 +150,27 @@ export const itomData = {
     { name: "1E", type: "startup" as const, marketCap: "Acq. by TeamViewer ($720M)", revenue: "Est. $100M ARR", growth: "+20% YoY", highlight: "Digital Employee Exp", description: "Digital employee experience platform (Tachyon) — real-time endpoint monitoring and remediation ensuring employees get reliable IT without helpdesk tickets", recentEvent: "Sep 2026: TeamViewer ONE added Automations and enhanced Resolution Center" },
   ],
   useCases: [
-    { title: "IT Service Desk & Incident Management", description: "Centralized ticketing, SLA tracking, and AI-assisted triage — ServiceNow commands ~44% market share; GenAI self-service deflecting 40–60% of L1 tickets" },
-    { title: "Change & Configuration Management", description: "CMDB-driven change control with automated risk scoring and impact assessment — AI models predicting change failure probability before approval" },
-    { title: "Event Management & IT Automation", description: "Automated event correlation, alert suppression, and workload orchestration across hybrid infrastructure; agentic remediation reducing MTTR by 60%+" },
-    { title: "IT Asset & License Management (ITAM)", description: "End-to-end hardware and software asset lifecycle — procurement to retirement — with SAM compliance, SaaS spend governance, and CMDB enrichment; Flexera data shows avg 30% software license waste recoverable through active SAM programs" },
-    { title: "Cloud FinOps & Cost Governance", description: "Multi-cloud cost optimization with showback/chargeback, RI/SP automation, and Kubernetes cost allocation — FinOps Foundation 2026: 90% of teams now govern SaaS spend alongside cloud; AI cost management at 98% of FinOps practices" },
+    { title: "IT Service Desk & Incident Management", description: "Central ticketing, SLA tracking and AI-assisted triage. ServiceNow held 45% of the ITSM applications market in 2025 (Apps Run The World)" },
+    { title: "Change & Configuration Management", description: "CMDB-driven change control with automated risk scoring and impact checks, so risky changes are caught before approval" },
+    { title: "Event Management & IT Automation", description: "Event correlation, alert suppression and job orchestration across hybrid infrastructure, with AI agents starting to handle routine fixes" },
+    { title: "IT Asset & License Management (ITAM)", description: "Hardware and software tracked from purchase to retirement, with license compliance and SaaS spend control. 43% of organizations say wasted SaaS spend rose in the past year (Flexera, 2026)" },
+    { title: "Cloud FinOps & Cost Governance", description: "Cost visibility, chargeback and commitment management across clouds and Kubernetes. 98% of FinOps teams now manage AI spend too (State of FinOps 2026)" },
   ],
   trends: [
-    { title: "GenAI-Embedded ITSM", description: "ServiceNow Otto and peers charging 25–40% premium for AI tiers; natural-language ticket resolution now table stakes; Atlassian Rovo Incident Command and BMC HelixGPT delivering autonomous change risk assessment" },
-    { title: "FinOps Expands to AI & SaaS Spend", description: "FinOps Foundation State of FinOps 2026 (1,192 respondents, $83B+ cloud spend): AI cost management at 98% of teams (up from 63% in 2024); 90% governing SaaS; FinOps mission updated to 'Technology value' — GPU/inference cost governance now a board-level priority" },
-    { title: "ITAM + ITSM Convergence", description: "Gartner 2026 Market Guide for Hardware & Software Asset Management: enterprises consolidating ITAM into ITSM CMDB — ServiceNow HAM/SAM Pro, Flexera, Tanium, and Axonius collapsing siloed repositories into a single AI-driven lifecycle source of truth; HAM now covers IoT and edge devices" },
-    { title: "Agentic IT Operations", description: "Gartner: 70% of enterprises will deploy agentic AI in IT infrastructure ops by 2029, up from <5% in 2025; ServiceNow Otto AI, BMC Helix, and Atlassian Rovo leading autonomous incident-to-resolution workflows" },
-    { title: "Platform Consolidation", description: "CIOs replacing 4–6 point tools with unified ITSM/ITOM/ITAM suites — Mordor Intelligence ITSM 2026: market worth $14.95B at 16.45% CAGR; ServiceNow, BMC, and Ivanti consolidating endpoint, asset, and service management into single platforms" },
+    { title: "AI Built Into the Service Desk", description: "ServiceNow Otto, Atlassian Rovo and Freshservice Freddy put AI agents inside ticket triage, employee answers and incident handling" },
+    { title: "FinOps Expands to AI & SaaS Spend", description: "98% of FinOps teams manage AI spend, up from 63% in 2025 and 31% two years ago. Nine in ten are now asked to manage SaaS as well (State of FinOps 2026, 1,192 respondents)" },
+    { title: "Asset Data Moves Into Service Management", description: "ServiceNow closed its $7.75B Armis purchase in April 2026, and Freshworks agreed to buy Torii in October 2026. Both bring asset or SaaS data closer to the service desk" },
+    { title: "Agentic IT Operations, Slowed by Pilots", description: "Gartner expects 70% of enterprises to use agentic AI in IT infrastructure operations by 2029, up from under 5% in 2025. In December 2026 it said 35% of organizations were still stuck in pilots" },
+    { title: "Platform Consolidation", description: "Buyers are moving from separate tools to single suites covering service, endpoint and asset management, from vendors such as ServiceNow, BMC Helix and Ivanti" },
   ],
   opportunities: [
-    "GenAI self-service portal deflecting 40–60% of L1 tickets",
-    "Agentic ITSM replacing L1 support entirely",
-    "AI cost management for GPU/LLM inference spend (FinOps Foundation 2026: top new FinOps capability)",
-    "ITAM-driven software license reclamation (avg 30% waste per Flexera benchmarks)",
+    "AI self-service for common first-line requests",
+    "Finding and controlling AI software spend: only 31% of organizations can see it accurately (Flexera, 2026)",
+    "Cost control for GPU and AI model usage",
+    "Guardrails and approvals for AI agents that change live systems",
+    "Software license reclamation through active asset management",
+    "SaaS spend governance alongside cloud",
     "Unified endpoint management (UEM) expansion across IoT and edge devices",
     "DevOps / SRE toolchain integration",
-    "Zero-trust security posture automation",
-    "SaaS spend governance — 90% of FinOps teams now managing SaaS alongside cloud (State of FinOps 2026)",
   ],
 };

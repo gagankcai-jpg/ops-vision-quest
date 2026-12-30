@@ -94,3 +94,22 @@ it("lists tiers in order, as the How we rank page says", () => {
     expect(tiers, c.id).toEqual([...tiers].sort());
   }
 });
+
+describe("market insights (use cases, trends, opportunities)", () => {
+  const items = allCategories.flatMap((c) => [
+    ...[...c.useCases, ...c.trends].map((t) => ({ id: `${c.id}: ${t.title}`, title: t.title, text: t.description })),
+    ...c.opportunities.map((o) => ({ id: `${c.id}: ${o}`, title: "", text: o })),
+  ]);
+
+  it("names a source next to every percentage", () => {
+    const unsourced = items.filter((i) => /\d%/.test(i.text) && !/Gartner|Flexera|State of FinOps|Apps Run The World/.test(i.text));
+    expect(unsourced.map((i) => i.id)).toEqual([]);
+  });
+
+  it("stays short enough to read on a phone and fit the exports", () => {
+    for (const i of items) {
+      expect(i.title.length, i.id).toBeLessThanOrEqual(60);
+      expect(i.text.length, i.id).toBeLessThanOrEqual(215);
+    }
+  });
+});

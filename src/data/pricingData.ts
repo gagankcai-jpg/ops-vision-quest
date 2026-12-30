@@ -716,7 +716,7 @@ export const pricingData: Record<string, PricingInfo> = {
     keyPricingDrivers: [
       "Log data ingestion volume (GB/day) is the dominant cost driver",
       "Data retention beyond 90 days billed at archive rates",
-      "Copilot for Security add-on $4/SCU (Security Compute Unit)",
+      "Security Copilot add-on $4/SCU (Security Compute Unit)",
     ],
     bottomLine: "Published price per gigabyte; the bill grows with the volume of logs.",
   },
