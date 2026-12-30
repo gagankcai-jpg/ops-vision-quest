@@ -217,5 +217,26 @@
     "text": "SoundHound, the owner of Amelia, reported third-quarter revenue of $62.4M, up 48.5%",
     "url": "https://finviz.com/news/417613/soundhound-ai-reports-record-q3-revenue-and-guides-to-sustained-adjusted-ebitda-profitability-within-2h-2027",
     "site_event": "Nov 2026: Parent SoundHound posted Q3 revenue of $62.4M, +48.5%"
+  },
+  {
+    "vendor": "secops/panther-labs",
+    "date": "2026-08-03",
+    "text": "Databricks completed its acquisition of Panther, which will become part of its Lakewatch product over time",
+    "url": "https://databricks.com/blog/databricks-completes-acquisition-panther-accelerating-security-lakehouse-era",
+    "site_event": "Aug 2026: Databricks closed its purchase; Panther will move into Lakewatch over time"
+  },
+  {
+    "vendor": "secops/intezer",
+    "date": "2026-09-16",
+    "text": "Intezer said its revenue tripled in the first half of 2026",
+    "url": "https://www.techdogs.com/tech-news/globe-newswire/intezer-triples-h1-revenue-as-enterprises-accelerate-ai-soc-adoption",
+    "site_event": "Sep 2026: Said revenue tripled in the first half of 2026"
+  },
+  {
+    "vendor": "secops/claroty",
+    "date": "2026-01-22",
+    "text": "Claroty raised a $150M Series F; its valuation was reported at about $3 billion",
+    "url": "https://en.globes.co.il/en/article-1001532712",
+    "site_event": "Jan 2026: Raised $150M Series F; valuation reported at about $3B"
   }
 ]

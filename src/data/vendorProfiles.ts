@@ -3158,13 +3158,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Deep expertise in OT/ICS security with specialized threat detection tailored to industrial environments",
-        "Raised a $150M Series F in January 2026",
-        "Private valuation of about $3B reflects investor confidence in differentiated market positioning"
+        "Raised a $150M Series F in January 2026"
       ],
       "weaknesses": [
         "Niche positioning limits addressable market compared to broader security platforms",
         "Smaller scale than established SIEM/XDR leaders may constrain R&D and product breadth",
-        "Estimated $150M ARR suggests limited enterprise penetration outside OT-focused verticals"
+        "Limited reach outside industrial and healthcare networks"
       ],
       "opportunities": [
         "Growing convergence of OT and IT security driving demand for integrated platforms",
@@ -3216,7 +3215,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Narrow focus on ICS/OT limits relevance for organizations without operational technology",
-        "Estimated $100M ARR indicates smaller scale relative to enterprise security leaders",
+        "Smaller than the large enterprise security vendors, even after buying runZero and NetRise",
         "Niche specialization may limit ability to offer comprehensive security portfolio"
       ],
       "opportunities": [
@@ -3264,8 +3263,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Passed $200M ARR in May 2026",
-        "Highest valuation ($2.6B) suggests strong investor confidence and market positioning",
-        "More than $200M ARR reflects broad enterprise adoption"
+        "Valued at $2.6B in March 2024"
       ],
       "weaknesses": [
         "Asset management is foundational layer, not primary security control",
@@ -3370,11 +3368,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Added built-in AI detection and response in September 2026",
-        "AI-powered detection addresses complexity of modern API attack patterns",
-        "Solid valuation ($1.4B) reflects investor confidence in API security market"
+        "AI-powered detection addresses complexity of modern API attack patterns"
       ],
       "weaknesses": [
-        "Estimated $60M ARR suggests niche market positioning with limited enterprise reach",
+        "Focused on API security, with limited reach across wider enterprise security",
         "API security is tactical layer, not primary security control",
         "Requires integration with broader security infrastructure for full value"
       ],
@@ -3423,8 +3420,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Launched Strike48 in January 2026, a separate brand for agentic security",
-        "Cloud-native architecture addresses scalability limitations of legacy SIEM",
-        "Estimated $100M ARR reflects strong adoption among large enterprises"
+        "Cloud-native architecture addresses scalability limitations of legacy SIEM"
       ],
       "weaknesses": [
         "Smaller installed base relative to Splunk, Elastic, and IBM incumbents",
@@ -3529,7 +3525,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Singular focus on ransomware attack chain yields domain expertise and product depth",
         "Autonomous response and behavioral prevention detect novel ransomware before encryption spreads",
-        "Private $1B valuation and strong ARR growth signal market validation and momentum"
+        "Raised $100M at a $1B valuation in November 2024"
       ],
       "weaknesses": [
         "Single-threat specialization limits TAM vs. platform SIEM/XDR consolidation trend",
@@ -3737,7 +3733,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Unique extended TI platform integrating multiple intelligence sources for complete digital risk visibility.",
         "Added human identity exposure monitoring in August 2026",
-        "Cost-effective at estimated $20M ARR positioning versus legacy TI incumbents."
+        "Lower-cost option next to older threat intelligence vendors"
       ],
       "weaknesses": [
         "Early-stage startup with limited brand recognition versus established TI providers.",
@@ -3943,10 +3939,9 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "secops/pentera": {
-    "competitiveEdge": "Autonomous penetration testing with $1B valuation and $100M ARR validating security controls continuously at scale.",
+    "competitiveEdge": "Autonomous penetration testing that checks security controls continuously, at large scale.",
     "swot": {
       "strengths": [
-        "Highest valuation and revenue in cohort ($1B/$100M ARR) reflects significant market leadership and traction.",
         "Passed $100M ARR in January 2026",
         "Autonomous exploitation model reduces reliance on expensive external pentesting and accelerates validation cycles."
       ],
@@ -4105,7 +4100,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Strong developer adoption and open-source community foundation.",
         "Supply chain security positioning aligns with enterprise risk priorities.",
-        "High growth and unicorn valuation signal strong market demand."
+        "Raised a $100M Series D in February 2025"
       ],
       "weaknesses": [
         "Static analysis alone misses runtime and logical vulnerabilities.",
@@ -4310,7 +4305,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Application security posture management from code risk lens—positioning deeper developer visibility than traditional AST/SAST.",
     "swot": {
       "strengths": [
-        "Strong ARR growth and $1B valuation signals market validation for ASPM category",
+        "Reported 104% ARR growth for 2025",
         "Focus on code risk and posture appeals to modern DevSecOps and engineering organizations",
         "Unicorn status attracts enterprise sales capacity and brand credibility"
       ],
@@ -4362,7 +4357,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Broadest ASPM scope (full SDLC) differentiates from point-solution competitors",
-        "Valued at more than $1B; launched agentic workflows for fixing risks in August 2026",
+        "Launched agentic workflows for fixing risks in August 2026",
         "SDLC integration appeals to enterprises seeking consolidated application security posture"
       ],
       "weaknesses": [
@@ -4463,7 +4458,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Cloud-native container and serverless security purpose-built for modern application architectures—not retrofitted from VM-era security.",
     "swot": {
       "strengths": [
-        "Cloud-native focus and $1B valuation signal strong market validation in high-growth segment",
+        "Built for containers and cloud-native applications from the start",
         "Container and serverless coverage spans modern deployment models (Kubernetes, Fargate, Lambda)",
         "Added runtime governance for AI agents in December 2026"
       ],
@@ -5120,7 +5115,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Automates SOC 2 and ISO 27001 preparation, a slow and costly job for growing companies",
-        "Strong market validation evident in valuation ($4.15B) and ARR growth — trusted by thousands of startups and mid-market tech companies",
+        "Passed $400M ARR in December 2026, trusted by thousands of startups and mid-size technology companies",
         "Integrates naturally into security teams' existing tooling stacks (AWS, GitHub, Okta) to centralize evidence collection"
       ],
       "weaknesses": [
@@ -12170,7 +12165,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       strengths: [
         "Falcon platform spans endpoint (EDR/XDR), identity, cloud security (CNAPP), and SIEM in one agent",
         "AI-native from inception: Threat Graph processes 5 trillion events per week with sub-second intelligence",
-        "$5.25B ARR with +24% YoY growth and 97% gross retention demonstrates sustainable leadership at scale",
+        "$6.26B ARR, up 27% (October 2026 quarter)",
         "SGNL acquisition ($740M) closes the identity security gap to compete with Okta and SailPoint",
         "Charlotte AI: GenAI-powered security analyst assistant embedded across all Falcon modules",
       ],
@@ -12471,7 +12466,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     swot: {
       strengths: [
         "Developer-centric design: CLI, IDE plugins, and CI/CD integrations keep security in developer workflow",
-        "$300M+ ARR and $8.6B valuation establishes Snyk as the category leader in developer security",
+        "One of the best-known developer security tools; about $326M ARR (Sacra estimate, 2026)",
         "Covers all major AppSec vectors: open-source SCA, SAST, containers, and IaC in one platform",
         "Invariant Labs acquisition adds LLM security research depth ahead of growing AI application risks",
         "Strong developer community and organic adoption: engineers champion Snyk bottom-up",
@@ -15053,8 +15048,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       threats: [
         "Microsoft Defender for Office 365 Plan 2 bundled in M365 E5 eroding email security budget line",
-        "Proofpoint and Abnormal Security with massive threat intelligence databases and enterprise install bases",
-        "Abnormal Security's AI-native behavioral detection competing in the modern email security narrative",
+        "Proofpoint and Abnormal AI with massive threat intelligence databases and enterprise install bases",
+        "Abnormal AI's AI-native behavioral detection competing in the modern email security narrative",
         "AI-generated phishing evolution outpacing community detection rules if update velocity slows",
       ],
     },
@@ -17511,8 +17506,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "MSSP enablement program to extend reach through managed security channel",
     ],
   },
-  "secops/rsa-netwitness": {
-    competitiveEdge: "RSA NetWitness delivers the deepest packet-level visibility in enterprise SIEM — capturing full session reconstruction and raw packet data that no log-only platform can match — making it the choice for investigators who need to understand exactly what happened, not just what was logged.",
+  "secops/netwitness": {
+    competitiveEdge: "NetWitness delivers the deepest packet-level visibility in enterprise SIEM — capturing full session reconstruction and raw packet data that no log-only platform can match — making it the choice for investigators who need to understand exactly what happened, not just what was logged.",
     swot: {
       strengths: [
         "Full packet capture and session reconstruction delivers forensic-grade evidence",
@@ -17525,7 +17520,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Among the most expensive SIEMs to deploy and operate — infrastructure costs are very high",
         "Complexity requires experienced SecOps engineers — unsuitable for lean SOC teams",
         "Cloud-native SIEM capabilities behind newer competitors like Elastic and Chronicle",
-        "RSA divestiture from Dell created ongoing uncertainty about ownership and roadmap",
+        "Sold by RSA to PartnerOne in March 2025, so its roadmap is still settling",
       ],
       opportunities: [
         "Critical infrastructure and OT security requiring packet-level evidence collection",
@@ -21147,8 +21142,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
-  "secops/abnormal-security": {
-    competitiveEdge: "Abnormal Security is the AI-native email security platform that detects sophisticated business email compromise, vendor fraud, and account takeover attacks that bypass traditional secure email gateways — using behavioral AI to model the communication patterns of every employee and flag deviations that indicate impersonation or compromise.",
+  "secops/abnormal-ai": {
+    competitiveEdge: "Abnormal AI is the AI-native email security platform that detects sophisticated business email compromise, vendor fraud, and account takeover attacks that bypass traditional secure email gateways — using behavioral AI to model the communication patterns of every employee and flag deviations that indicate impersonation or compromise.",
     swot: {
       strengths: [
         "Behavioral AI models every employee's email behavior — detects impersonation attacks traditional rules miss",

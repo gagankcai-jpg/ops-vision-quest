@@ -30,5 +30,7 @@
   "vendor/aiops/bmc-truesight": "vendor/aiops/helix-aiops",
   "vendor/secops/arcsight": "vendor/secops/opentext-esm",
   "vendor/secops/radiant-security": "vendor/aiops/cribl",
-  "vendor/agentops/emergence-ai": "market/agentops"
+  "vendor/agentops/emergence-ai": "market/agentops",
+  "vendor/secops/abnormal-security": "vendor/secops/abnormal-ai",
+  "vendor/secops/rsa-netwitness": "vendor/secops/netwitness"
 }

@@ -2888,7 +2888,7 @@ export const pricingData: Record<string, PricingInfo> = {
     ],
     bottomLine: "Quotes only; expect infrastructure and support costs on top.",
   },
-  "secops/rsa-netwitness": {
+  "secops/netwitness": {
     pricingModel: "enterprise-license",
     transparency: "contact-sales",
     typicalACV: "$300K–$3M+",
@@ -3889,7 +3889,7 @@ export const pricingData: Record<string, PricingInfo> = {
   },
 
 
-  "secops/abnormal-security": {
+  "secops/abnormal-ai": {
     pricingModel: "per-seat",
     transparency: "contact-sales",
     typicalACV: "$50K–$500K",
