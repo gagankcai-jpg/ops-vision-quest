@@ -47,7 +47,7 @@ const RESOURCES = [
 
 const SCROLL_ITEMS = [
   { label: "Summary", href: "#summary", icon: FileText },
-  { label: "Comparison", href: "#comparison", icon: LayoutGrid },
+  { label: "All vendors", href: "#comparison", icon: LayoutGrid },
 ];
 
 /* ─── Component ──────────────────────────────────────────────────────────── */
@@ -157,7 +157,7 @@ const Navigation = () => {
                 <ChevronDown className="h-3.5 w-3.5 opacity-60" />
               </DropdownMenuTrigger>
               <DropdownMenuContent align="start" className="w-60">
-                <DropdownMenuLabel className="text-[11px] uppercase tracking-wider text-muted-foreground">
+                <DropdownMenuLabel className="text-xs uppercase tracking-wider text-muted-foreground">
                   Markets
                 </DropdownMenuLabel>
                 {MARKETS.map((m) => (
@@ -193,7 +193,7 @@ const Navigation = () => {
             >
               <Search className="h-3.5 w-3.5" />
               <span className="whitespace-nowrap">Search</span>
-              <kbd className="ml-1 hidden rounded border border-border/70 bg-background/60 px-1.5 py-0.5 font-mono text-[11px] text-muted-foreground lg:inline">
+              <kbd className="ml-1 hidden rounded border border-border/70 bg-background/60 px-1.5 py-0.5 font-mono text-xs text-muted-foreground lg:inline">
                 ⌘K
               </kbd>
             </button>
@@ -209,7 +209,7 @@ const Navigation = () => {
                 <ChevronDown className="h-3.5 w-3.5 opacity-80" />
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-44">
-                <DropdownMenuLabel className="text-[11px] uppercase tracking-wider text-muted-foreground">
+                <DropdownMenuLabel className="text-xs uppercase tracking-wider text-muted-foreground">
                   Download report
                 </DropdownMenuLabel>
                 <DropdownMenuItem onClick={() => handleExport("pdf")} className="flex items-center gap-2">
@@ -241,7 +241,7 @@ const Navigation = () => {
               </div>
 
               <div className="flex flex-col gap-1 p-4">
-                <p className="px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="px-2 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   On this page
                 </p>
                 {SCROLL_ITEMS.map((item) => (
@@ -255,7 +255,7 @@ const Navigation = () => {
                   </button>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Markets
                 </p>
                 {MARKETS.map((m) => (
@@ -267,13 +267,13 @@ const Navigation = () => {
                   >
                     <m.icon className="h-4 w-4 text-muted-foreground" />
                     {m.short}
-                    <span className="ml-auto text-[11px] text-muted-foreground">
+                    <span className="ml-auto text-xs text-muted-foreground">
                       {m.label}
                     </span>
                   </Link>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Resources
                 </p>
                 {RESOURCES.map((r) => (
@@ -288,7 +288,7 @@ const Navigation = () => {
                   </Link>
                 ))}
 
-                <p className="mt-3 px-2 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                <p className="mt-3 px-2 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                   Tools
                 </p>
                 <button

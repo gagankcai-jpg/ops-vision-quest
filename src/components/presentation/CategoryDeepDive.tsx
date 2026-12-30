@@ -1,6 +1,6 @@
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { BarChart3, Bot, Cpu, ShieldCheck, Sparkles, type LucideIcon } from "lucide-react";
+import { PhoneDisclosure } from "@/components/PhoneDisclosure";
 import { allCategories } from "@/data/marketData";
 import { cagrPct, formatBillions, parseBillions } from "@/lib/marketSizing";
 
@@ -161,31 +161,31 @@ function ScopeTable({ title, rows, headLast }: { title: string; rows: ScopeRow[]
         <table className="w-full text-sm">
           <thead>
             <tr className="bg-card text-muted-foreground">
-              <th className="text-left font-medium px-4 py-3">Category</th>
-              <th className="text-right font-medium px-4 py-3">2025 TAM</th>
-              <th className="text-right font-medium px-4 py-3">2030 TAM</th>
-              <th className="text-right font-medium px-4 py-3">CAGR</th>
-              <th className="text-left font-medium px-4 py-3">{headLast}</th>
+              <th className="text-left font-medium px-2.5 sm:px-4 py-3">Category</th>
+              <th className="text-right font-medium px-2.5 sm:px-4 py-3">2025 TAM</th>
+              <th className="text-right font-medium px-2.5 sm:px-4 py-3">2030 TAM</th>
+              <th className="text-right font-medium px-2.5 sm:px-4 py-3">CAGR</th>
+              <th className="hidden sm:table-cell text-left font-medium px-4 py-3">{headLast}</th>
             </tr>
           </thead>
           <tbody>
             {rows.map((r) => (
               <tr key={r.cat} className="border-t border-border">
-                <td className="px-4 py-3 text-foreground font-medium whitespace-nowrap">{r.cat}</td>
-                <td className="px-4 py-3 text-right text-foreground">{fmt(r.tam25)}</td>
-                <td className="px-4 py-3 text-right text-foreground">{fmt(r.tam30)}</td>
-                <td className="px-4 py-3 text-right text-foreground">{Math.round(r.cagr)}%</td>
-                <td className="px-4 py-3 text-left text-xs text-muted-foreground">{r.basis}</td>
+                <td className="px-2.5 sm:px-4 py-3 text-foreground font-medium sm:whitespace-nowrap">{r.cat}</td>
+                <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{fmt(r.tam25)}</td>
+                <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{fmt(r.tam30)}</td>
+                <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{Math.round(r.cagr)}%</td>
+                <td className="hidden sm:table-cell px-4 py-3 text-left text-xs text-muted-foreground">{r.basis}</td>
               </tr>
             ))}
           </tbody>
           <tfoot>
             <tr className="border-t border-border bg-card/50 font-semibold">
-              <td className="px-4 py-3 text-foreground">Combined</td>
-              <td className="px-4 py-3 text-right text-foreground">{fmt(sum(rows, "tam25"))}</td>
-              <td className="px-4 py-3 text-right text-foreground">{fmt(sum(rows, "tam30"))}</td>
-              <td className="px-4 py-3 text-right text-foreground">{Math.round(cagrPct(sum(rows, "tam25"), sum(rows, "tam30")))}%</td>
-              <td className="px-4 py-3" />
+              <td className="px-2.5 sm:px-4 py-3 text-foreground">Combined</td>
+              <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{fmt(sum(rows, "tam25"))}</td>
+              <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{fmt(sum(rows, "tam30"))}</td>
+              <td className="px-2.5 sm:px-4 py-3 text-right text-foreground">{Math.round(cagrPct(sum(rows, "tam25"), sum(rows, "tam30")))}%</td>
+              <td className="hidden sm:table-cell px-4 py-3" />
             </tr>
           </tfoot>
         </table>
@@ -198,22 +198,18 @@ const CategoryDeepDive = () => {
   const arbitrageDelta = Math.round(sum(BROAD, "tam30") - sum(NARROW, "tam30"));
 
   return (
-    <section id="deep-dive" className="py-24 bg-background relative">
+    <section id="deep-dive" className="py-14 sm:py-24 bg-background relative">
       <div className="container px-6 max-w-6xl">
         {/* ── Narrow vs. broad scope ── */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+        <div
           className="text-center mb-12"
         >
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">Narrow vs. broad scope</h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-xl text-muted-foreground max-w-3xl mx-auto">
             Every TAM number in Autonomous IT Ops depends on where you draw the category boundary.
             We present both cuts so you can choose the right framing for your audience.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-4">
           <div className="p-6 rounded-2xl bg-card border border-border">
@@ -236,31 +232,23 @@ const CategoryDeepDive = () => {
         <ScopeTable title="Broad scope (full envelope)" rows={BROAD} headLast="What changes" />
 
         {/* ── Category deep dives ── */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mt-20 mb-12"
+        <div
+          className="text-center mt-14 sm:mt-20 mb-8 sm:mb-12"
         >
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">Category deep dives</h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-xl text-muted-foreground max-w-3xl mx-auto">
             Each category includes narrow and broad TAM, key market signals, and source citations.
           </p>
-        </motion.div>
+        </div>
 
         <div className="space-y-8">
-          {CATEGORIES.map((cat, i) => {
+          {CATEGORIES.map((cat) => {
             const narrow = narrowOf(cat.slug);
             const color = allCategories.find((c) => c.id === cat.slug)!.color;
             return (
-            <motion.article
+            <article
               key={cat.slug}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: Math.min(i * 0.05, 0.2) }}
-              className="p-6 md:p-8 rounded-3xl bg-card border border-border hover:border-primary/30 transition-all"
+              className="p-5 md:p-8 rounded-3xl bg-card border border-border hover:border-primary/30 transition-all"
             >
               <div className="flex items-center gap-3 mb-6">
                 <span
@@ -270,10 +258,10 @@ const CategoryDeepDive = () => {
                 >
                   <cat.icon className="h-5 w-5" />
                 </span>
-                <h3 className="text-2xl font-semibold text-foreground">{cat.title}</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-foreground">{cat.title}</h3>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mb-6">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-4 mb-5 sm:mb-6">
                 {[
                   { label: "Narrow 2025", value: fmt(narrow.tam25) },
                   { label: "Narrow 2030", value: fmt(narrow.tam30) },
@@ -288,20 +276,22 @@ const CategoryDeepDive = () => {
                 ))}
               </div>
 
-              <div className="rounded-xl bg-primary/5 border border-primary/20 px-4 py-3 text-sm text-muted-foreground mb-4">
-                {cat.scopeNote}
-              </div>
+              <PhoneDisclosure label="Read the details">
+                <div className="rounded-xl bg-primary/5 border border-primary/20 px-4 py-3 text-sm text-muted-foreground mb-4">
+                  {cat.scopeNote}
+                </div>
 
-              <p className="text-muted-foreground mb-5">{cat.description}</p>
+                <p className="text-muted-foreground mb-5">{cat.description}</p>
 
-              <h4 className="text-sm font-semibold text-primary mb-2">Key market signals</h4>
-              <ul className="list-disc pl-5 space-y-1.5 text-muted-foreground mb-5">
-                {cat.keySignals.map((s) => (
-                  <li key={s}>{s}</li>
-                ))}
-              </ul>
+                <h4 className="text-sm font-semibold text-primary mb-2">Key market signals</h4>
+                <ul className="list-disc pl-5 space-y-1.5 text-muted-foreground mb-5">
+                  {cat.keySignals.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </PhoneDisclosure>
 
-              <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3 md:mt-0">
                 <p className="text-xs text-muted-foreground">Sources: {cat.sources}</p>
                 <Link
                   to={`/market/${cat.slug}`}
@@ -310,58 +300,54 @@ const CategoryDeepDive = () => {
                   Explore {cat.short} →
                 </Link>
               </div>
-            </motion.article>
+            </article>
             );
           })}
         </div>
 
         {/* ── Scope arbitrage ── */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mt-20"
+        <div
+          className="mt-14 sm:mt-20"
         >
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">The scope arbitrage zone</h2>
-          <p className="text-xl text-muted-foreground mb-6 max-w-3xl">
+          <p className="text-base sm:text-xl text-muted-foreground mb-6 max-w-3xl">
             The ~${arbitrageDelta}B delta between narrow and broad 2030 TAM is where category definitions
             are actively shifting.
           </p>
-          <div className="p-6 md:p-8 rounded-3xl bg-card border border-border">
-            <h3 className="text-lg font-semibold text-foreground mb-3">Why scope cuts matter</h3>
-            <p className="text-muted-foreground">
-              Observability platforms are absorbing AIOps. SecOps is absorbing telemetry pipelines.
-              Agentic AI is absorbing RPA. ITSM is extending into ITOM and AIOps via ServiceNow's AI Agent Orchestrator.
-              The clean TAM charts are a 2024-era artifact — by 2027 the analyst houses will be forced to re-cut.
-              Whichever platforms own "AI-native ITOM" and "unified SecOps" by 2027 capture both pools.
-            </p>
-          </div>
-        </motion.div>
+          <PhoneDisclosure label="Why the boundary matters">
+            <div className="p-6 md:p-8 rounded-3xl bg-card border border-border">
+              <h3 className="text-lg font-semibold text-foreground mb-3">Why scope cuts matter</h3>
+              <p className="text-muted-foreground">
+                Observability platforms are absorbing AIOps. SecOps is absorbing telemetry pipelines.
+                Agentic AI is absorbing RPA. ITSM is extending into ITOM and AIOps via ServiceNow's AI Agent Orchestrator.
+                The clean TAM charts are a 2024-era artifact — by 2027 the analyst houses will be forced to re-cut.
+                Whichever platforms own "AI-native ITOM" and "unified SecOps" by 2027 capture both pools.
+              </p>
+            </div>
+          </PhoneDisclosure>
+        </div>
 
         {/* ── Methodology ── */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+        <div
           className="mt-16"
         >
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">Methodology</h2>
-          <div className="p-6 md:p-8 rounded-3xl bg-card border border-border">
-            <h3 className="text-lg font-semibold text-foreground mb-3">Source triangulation</h3>
-            <p className="text-muted-foreground">
-              Each category is sized using 3–5 independent analyst sources (Mordor Intelligence, Grand View Research,
-              MarketsandMarkets, Precedence Research, Omdia, Global Growth Insights, Fortune Business Insights,
-              Business Research Insights, MRFR, Information Matters). We take the midpoint of credible estimates
-              after normalizing for scope differences. Narrow and broad cuts are not different sources — they
-              reflect different category boundary definitions applied to the same underlying data.
-              All figures are in USD. 2025 is the base year; 2030 is the projection year. CAGRs are calculated
-              from the midpoint estimates. Numbers are rounded and should be treated as order-of-magnitude guidance,
-              not precision forecasts.
-            </p>
-          </div>
-        </motion.div>
+          <PhoneDisclosure label="How we size each market">
+            <div className="p-6 md:p-8 rounded-3xl bg-card border border-border">
+              <h3 className="text-lg font-semibold text-foreground mb-3">Source triangulation</h3>
+              <p className="text-muted-foreground">
+                Each category is sized using 3–5 independent analyst sources (Mordor Intelligence, Grand View Research,
+                MarketsandMarkets, Precedence Research, Omdia, Global Growth Insights, Fortune Business Insights,
+                Business Research Insights, MRFR, Information Matters). We take the midpoint of credible estimates
+                after normalizing for scope differences. Narrow and broad cuts are not different sources — they
+                reflect different category boundary definitions applied to the same underlying data.
+                All figures are in USD. 2025 is the base year; 2030 is the projection year. CAGRs are calculated
+                from the midpoint estimates. Numbers are rounded and should be treated as order-of-magnitude guidance,
+                not precision forecasts.
+              </p>
+            </div>
+          </PhoneDisclosure>
+        </div>
       </div>
     </section>
   );

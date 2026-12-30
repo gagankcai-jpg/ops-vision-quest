@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate, Link } from "react-router-dom";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   TrendingUp, DollarSign, Target, ChevronDown, ChevronUp,
   Building2, Rocket, ArrowUpRight, Info, ChevronRight,
@@ -85,7 +85,7 @@ function GrowthPill({ value }: { value?: string }) {
   if (!value || value === "—") return <span className="text-muted-foreground">—</span>;
   const isPos = value.startsWith("+");
   return (
-    <span className={cn("tabular-nums font-medium", isPos ? "text-success" : "text-danger")}>
+    <span className={cn("whitespace-nowrap tabular-nums font-medium", isPos ? "text-success" : "text-danger")}>
       {value}
     </span>
   );
@@ -93,19 +93,14 @@ function GrowthPill({ value }: { value?: string }) {
 
 /* ─── Spotlight card (top-5) ─────────────────────────────────────────────── */
 function SpotlightCard({
-  vendor, rank, color, delay, categoryId,
-}: { vendor: VendorEntry; rank: number; color: string; delay: number; categoryId: string }) {
+  vendor, rank, color, categoryId,
+}: { vendor: VendorEntry; rank: number; color: string; categoryId: string }) {
   const navigate = useNavigate();
-  const reduceMotion = useReducedMotion();
   const slug = toVendorSlug(vendor.name);
   const hasProfile = profiledVendorKeys.has(`${categoryId}/${slug}`);
 
   return (
-    <motion.div
-      initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.4, delay }}
+    <div
       onClick={() => hasProfile && navigate(`/vendor/${categoryId}/${slug}`)}
       className={cn(
         "group relative flex flex-col gap-3 rounded-xl border border-border bg-card p-5 transition-all",
@@ -123,10 +118,10 @@ function SpotlightCard({
       {/* header */}
       <div className="mt-1 flex flex-col items-start gap-1.5">
         <h4 className="text-base font-semibold leading-tight text-foreground">{vendor.name}</h4>
-        <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">{vendor.description}</p>
+        <p className="line-clamp-2 text-sm leading-snug text-muted-foreground sm:text-xs">{vendor.description}</p>
         {vendor.highlight && (
           <span
-            className="rounded-full border px-2 py-0.5 text-[11px] font-semibold"
+            className="rounded-full border px-2 py-0.5 text-xs font-semibold"
             style={{ color, borderColor: `${color}40`, backgroundColor: `${color}15` }}
           >
             {vendor.highlight}
@@ -135,7 +130,7 @@ function SpotlightCard({
       </div>
 
       {/* metrics — one per line so long values ("$9.73B NGS ARR") are never cut off */}
-      <dl className="space-y-1 border-t border-border/70 pt-3 text-xs">
+      <dl className="space-y-1 border-t border-border/70 pt-3 text-sm sm:text-xs">
         <div className="flex items-baseline justify-between gap-3">
           <dt className="shrink-0 text-muted-foreground">Mkt cap</dt>
           <dd className="text-right font-semibold tabular-nums text-foreground">{vendor.marketCap ?? vendor.metric ?? "—"}</dd>
@@ -152,24 +147,24 @@ function SpotlightCard({
 
       {/* recent event strip */}
       {vendor.recentEvent && (
-        <div className="flex items-center gap-1.5 border-t border-warning/20 pt-2">
-          <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
-          <span className="line-clamp-2 text-[11px] font-medium leading-snug text-warning">{vendor.recentEvent}</span>
+        <div className="flex items-start gap-1.5 border-t border-warning/20 pt-2">
+          <span className="mt-[5px] h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
+          <span className="line-clamp-2 text-xs font-medium leading-snug text-warning">{vendor.recentEvent}</span>
         </div>
       )}
 
       {/* CTA */}
       {hasProfile ? (
         <div className="mt-auto flex items-center justify-end gap-1 pt-1 text-primary transition-colors group-hover:text-primary/80">
-          <span className="text-[11px] font-medium">View profile</span>
+          <span className="text-xs font-medium">View profile</span>
           <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
         </div>
       ) : (
         <div className="mt-auto flex items-center justify-end gap-1 pt-1 text-muted-foreground">
-          <span className="text-[11px]">No profile</span>
+          <span className="text-xs">No profile</span>
         </div>
       )}
-    </motion.div>
+    </div>
   );
 }
 
@@ -197,14 +192,14 @@ function VendorTable({
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-border bg-muted/30">
-              <th className="w-10 px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">#</th>
-              <th className="min-w-[170px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Company</th>
-              <th className="hidden w-[90px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground sm:table-cell">Type</th>
-              <th className="hidden w-[130px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Mkt Cap / Val</th>
-              <th className="hidden w-[120px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Revenue</th>
-              <th className="hidden w-[100px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground lg:table-cell">Growth</th>
-              <th className="hidden w-[150px] px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground xl:table-cell">Highlight</th>
-              <th className="px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Description</th>
+              <th className="w-10 px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground">#</th>
+              <th className="px-4 py-3 sm:min-w-[170px] text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground">Company</th>
+              <th className="hidden w-[90px] px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground sm:table-cell">Type</th>
+              <th className="hidden w-[130px] px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Mkt Cap / Val</th>
+              <th className="hidden w-[120px] px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground md:table-cell">Revenue</th>
+              <th className="hidden w-[100px] px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground lg:table-cell">Growth</th>
+              <th className="hidden w-[150px] px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground xl:table-cell">Highlight</th>
+              <th className="hidden px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-muted-foreground sm:table-cell">Description</th>
               <th className="w-10 px-4 py-3" aria-label="Profile" />
             </tr>
           </thead>
@@ -226,26 +221,26 @@ function VendorTable({
                     {hasProfile ? (
                       <Link
                         to={`/vendor/${categoryId}/${slug}`}
-                        className="whitespace-nowrap font-semibold text-foreground transition-colors hover:text-primary"
+                        className="font-semibold text-foreground transition-colors hover:text-primary sm:whitespace-nowrap"
                       >
                         {v.name}
                       </Link>
                     ) : (
-                      <div className="whitespace-nowrap font-semibold text-foreground">{v.name}</div>
+                      <div className="font-semibold text-foreground sm:whitespace-nowrap">{v.name}</div>
                     )}
                     {v.recentEvent && (
-                      <div className="mt-0.5 flex items-center gap-1">
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
-                        <span className="text-[11px] font-medium leading-snug text-warning">{v.recentEvent}</span>
+                      <div className="mt-0.5 flex items-start gap-1.5">
+                        <span className="mt-[5px] h-1.5 w-1.5 shrink-0 rounded-full bg-warning" />
+                        <span className="text-xs font-medium leading-snug text-warning">{v.recentEvent}</span>
                       </div>
                     )}
                   </td>
                   <td className="hidden px-4 py-3 sm:table-cell">
-                    <span className={cn("rounded-full border px-2 py-0.5 text-[11px] font-medium", TYPE_BADGE[v.type] ?? TYPE_BADGE.niche)}>
+                    <span className={cn("rounded-full border px-2 py-0.5 text-xs font-medium", TYPE_BADGE[v.type] ?? TYPE_BADGE.niche)}>
                       {TYPE_LABEL[v.type] ?? v.type}
                     </span>
                     {v.segment && (
-                      <div className="mt-1 whitespace-nowrap text-[11px] text-muted-foreground">{v.segment}</div>
+                      <div className="mt-1 whitespace-nowrap text-xs text-muted-foreground">{v.segment}</div>
                     )}
                   </td>
                   <td className="hidden whitespace-nowrap px-4 py-3 text-xs text-muted-foreground tabular-nums md:table-cell">
@@ -260,14 +255,14 @@ function VendorTable({
                   <td className="hidden px-4 py-3 xl:table-cell">
                     {v.highlight ? (
                       <span
-                        className="whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold"
+                        className="whitespace-nowrap rounded-full border px-2 py-0.5 text-xs font-semibold"
                         style={{ color, borderColor: `${color}40`, backgroundColor: `${color}15` }}
                       >
                         {v.highlight}
                       </span>
                     ) : "—"}
                   </td>
-                  <td className="min-w-0 px-4 py-3 text-xs text-muted-foreground">
+                  <td className="hidden min-w-0 px-4 py-3 text-xs text-muted-foreground sm:table-cell">
                     <div className="line-clamp-2 leading-snug" title={v.description}>{v.description}</div>
                   </td>
                   <td className="px-4 py-3 text-center">
@@ -400,7 +395,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
       <div className="container relative z-10 px-6">
         {/* Header */}
         <div className="pt-6 pb-2">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em]" style={{ color: data.color }}>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: data.color }}>
             Market Intelligence
           </p>
           <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -415,7 +410,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
         {/* ── Overview: TAM stats ───────────────────────────────────────── */}
         <section id="overview" className="scroll-mt-32 space-y-10">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-4">
             {[
               { icon: <DollarSign className="h-4 w-4" />, label: "2025 Market Size", value: data.tam2025 },
               { icon: <Target     className="h-4 w-4" />, label: "2030 Projection",  value: data.tam2030 },
@@ -427,7 +422,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.06 }}
               >
-                <Surface variant="default" padding="lg">
+                <Surface variant="default" padding="none" className="p-3 md:p-6">
                   <Stat
                     layout="block"
                     icon={m.icon}
@@ -453,7 +448,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
           {segments.length > 0 && (
             <div>
-              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Coverage by segment
               </p>
               <div className="flex flex-wrap gap-2" role="group" aria-label="Filter vendors by segment">
@@ -498,12 +493,12 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
           {topVendors.length > 0 && (
             <div className="mb-10">
-              <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Top 5 spotlight
               </p>
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
                 {topVendors.map((v, i) => (
-                  <SpotlightCard key={v.name} vendor={v} rank={i + 1} color={data.color} delay={i * 0.06} categoryId={data.id} />
+                  <SpotlightCard key={v.name} vendor={v} rank={i + 1} color={data.color} categoryId={data.id} />
                 ))}
               </div>
             </div>
@@ -511,7 +506,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
           {vendors.length > 5 && (
             <div>
-              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Full list
               </p>
               <VendorTable
@@ -535,12 +530,12 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
           {topStartups.length > 0 && (
             <div className="mb-10">
-              <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Top 5 to watch
               </p>
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
                 {topStartups.map((v, i) => (
-                  <SpotlightCard key={v.name} vendor={v} rank={i + 1} color={data.color} delay={i * 0.06} categoryId={data.id} />
+                  <SpotlightCard key={v.name} vendor={v} rank={i + 1} color={data.color} categoryId={data.id} />
                 ))}
               </div>
             </div>
@@ -548,7 +543,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
 
           {startups.length > 5 && (
             <div>
-              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Full list
               </p>
               <VendorTable
@@ -639,7 +634,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
           <div className="mt-20 border-t border-border/40 pt-6">
             <div className="mb-3 flex items-center gap-2">
               <Info className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                 Data sources &amp; market scope
               </span>
             </div>
@@ -654,7 +649,7 @@ const CategorySection = ({ data }: CategorySectionProps) => {
                 {(data.sources as string[]).map((s, i) => (
                   <span
                     key={i}
-                    className="rounded-md border border-border/40 bg-secondary/20 px-2.5 py-1 text-[11px] text-muted-foreground"
+                    className="rounded-md border border-border/40 bg-secondary/20 px-2.5 py-1 text-xs text-muted-foreground"
                   >
                     {s}
                   </span>

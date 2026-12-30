@@ -233,9 +233,9 @@ function MarketMapTooltip({ active, payload }: { active?: boolean; payload?: { p
         <div>Mkt Cap: <span className="text-foreground tabular-nums">{p.marketCap ?? "—"}{p.marketCapNum === 0 ? " · size est. from revenue" : ""}</span></div>
       </div>
       {p.approx && p.approxNote && (
-        <p className="mt-2 text-[11px] italic text-amber-400/80">{p.approxNote}</p>
+        <p className="mt-2 text-xs italic text-amber-400/80">{p.approxNote}</p>
       )}
-      <p className="mt-2 border-t border-border pt-2 text-[11px] uppercase tracking-wider text-primary">
+      <p className="mt-2 border-t border-border pt-2 text-xs uppercase tracking-wider text-primary">
         Click to open profile
       </p>
     </div>
@@ -474,7 +474,7 @@ function MarketMap({
         </div>
 
         {/* Show-mode toggle (declutter the chart) */}
-        <div className="inline-flex items-center gap-1 rounded-lg border border-border bg-card p-0.5 text-[11px]">
+        <div className="inline-flex items-center gap-1 rounded-lg border border-border bg-card p-0.5 text-xs">
           {([
             { id: "leaders", label: "Leaders" },
             { id: "top50",   label: "Top 50" },
@@ -498,8 +498,8 @@ function MarketMap({
       </div>
 
       {/* Category legend — separate row so labels never collide with chart content */}
-      <div className="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-muted-foreground">
-        <span className="mr-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+      <div className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+        <span className="mr-1 text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
           Filter map
         </span>
         {Object.entries(categoryColors).map(([cat, color]) => {
@@ -608,20 +608,20 @@ function MarketMap({
 
           {/* Quadrant labels — diagonal corners, positioned inside the plot area clear of
               the axis tick rows (bottom-left previously collided with the first x tick) */}
-          <div className="pointer-events-none absolute right-10 top-1 hidden items-center text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:flex">
+          <div className="pointer-events-none absolute right-10 top-1 hidden items-center text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:flex">
             High growth · Large scale ↗
           </div>
-          <div className="pointer-events-none absolute bottom-24 left-32 hidden items-center text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:flex">
+          <div className="pointer-events-none absolute bottom-24 left-32 hidden items-center text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground sm:flex">
             ↙ Slowing · Smaller
           </div>
         </div>
       )}
 
       {/* Footer: bubble-size legend + plot count */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-[11px] text-muted-foreground">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
         <span className="inline-flex flex-wrap items-center gap-3">
           <span className="font-medium uppercase tracking-wider text-muted-foreground">Bubble size</span>
-          <span className="text-[11px] text-muted-foreground">(mkt cap · est. from revenue if undisclosed)</span>
+          <span className="text-xs text-muted-foreground">(mkt cap · est. from revenue if undisclosed)</span>
           <span className="inline-flex items-center gap-1.5">
             <span className="block h-1.5 w-1.5 rounded-full bg-muted-foreground/70" />
             <span className="tabular-nums">$1B</span>
@@ -694,7 +694,7 @@ function LeaderboardCard({
                   onClick={() => navigate(vendorPath(v))}
                   className="group flex w-full items-center gap-2 rounded-md px-1.5 py-1 text-left transition-colors hover:bg-secondary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
-                  <span className="w-3 shrink-0 text-[11px] font-mono font-semibold tabular-nums text-muted-foreground">
+                  <span className="w-3 shrink-0 text-xs font-mono font-semibold tabular-nums text-muted-foreground">
                     {i + 1}
                   </span>
                   <span
@@ -706,12 +706,12 @@ function LeaderboardCard({
                       {v.name}
                     </span>
                     {subtitle && (
-                      <span className="block truncate text-[11px] text-muted-foreground/80">
+                      <span className="block truncate text-xs text-muted-foreground/80">
                         {subtitle}
                       </span>
                     )}
                   </div>
-                  <span className="shrink-0 text-[11px] font-semibold tabular-nums text-foreground">
+                  <span className="shrink-0 text-xs font-semibold tabular-nums text-foreground">
                     {valueFor(v)}
                   </span>
                 </button>
@@ -894,19 +894,16 @@ const VendorComparisonMatrix = () => {
   };
 
   return (
-    <section id="comparison" className="py-24 relative overflow-hidden">
+    <section id="comparison" className="py-14 sm:py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/20 to-background" />
 
       <div className="container px-6 relative z-10">
         {/* Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
           className="mb-6 text-center"
         >
-          <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
             Market intelligence
           </p>
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -915,14 +912,10 @@ const VendorComparisonMatrix = () => {
           <p className="mx-auto mt-3 max-w-3xl text-sm text-muted-foreground sm:text-base">
             Interactive analysis of {allVendorRows.length} vendors across all five Autonomous IT Ops markets — visualize the landscape, then drill in.
           </p>
-        </motion.div>
+        </div>
 
         {/* Filter bar — predictable two-row layout: controls on top, chips below */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.05 }}
+        <div
           className="mb-5 rounded-xl border border-border bg-card/40 p-3 sm:p-4"
         >
           {/* Row 1: search + advanced + clear */}
@@ -955,7 +948,7 @@ const VendorComparisonMatrix = () => {
               <Filter className="h-3.5 w-3.5" />
               Advanced
               {activeFiltersCount > 0 && (
-                <Badge variant="secondary" className="ml-1 px-1.5 py-0 text-[11px]">
+                <Badge variant="secondary" className="ml-1 px-1.5 py-0 text-xs">
                   {activeFiltersCount}
                 </Badge>
               )}
@@ -980,7 +973,7 @@ const VendorComparisonMatrix = () => {
 
           {/* Row 2: category chips */}
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 w-20 shrink-0 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            <span className="mr-1 w-20 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
               Categories
             </span>
             {ALL_CATEGORIES.map((cat) => {
@@ -1020,7 +1013,7 @@ const VendorComparisonMatrix = () => {
             })}
             <button
               onClick={() => setSelectedCategories([...ALL_CATEGORIES])}
-              className="ml-1 text-[11px] font-medium text-muted-foreground underline-offset-2 transition-colors hover:text-foreground hover:underline"
+              className="ml-1 text-xs font-medium text-muted-foreground underline-offset-2 transition-colors hover:text-foreground hover:underline"
               disabled={selectedCategories.length === ALL_CATEGORIES.length}
             >
               {selectedCategories.length === ALL_CATEGORIES.length ? "" : "All"}
@@ -1029,7 +1022,7 @@ const VendorComparisonMatrix = () => {
 
           {/* Row 3: type chips */}
           <div className="mt-2 flex flex-wrap items-center gap-1.5">
-            <span className="mr-1 w-20 shrink-0 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+            <span className="mr-1 w-20 shrink-0 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
               Type
             </span>
             {ALL_TYPES.map((t) => {
@@ -1056,13 +1049,13 @@ const VendorComparisonMatrix = () => {
             })}
             <button
               onClick={() => setSelectedTypes([...ALL_TYPES])}
-              className="ml-1 text-[11px] font-medium text-muted-foreground underline-offset-2 transition-colors hover:text-foreground hover:underline"
+              className="ml-1 text-xs font-medium text-muted-foreground underline-offset-2 transition-colors hover:text-foreground hover:underline"
               disabled={selectedTypes.length === ALL_TYPES.length}
             >
               {selectedTypes.length === ALL_TYPES.length ? "" : "All"}
             </button>
           </div>
-        </motion.div>
+        </div>
 
         {/* Advanced Filters Panel — collapses under the bar above */}
         <AnimatePresence>
@@ -1122,11 +1115,7 @@ const VendorComparisonMatrix = () => {
         </AnimatePresence>
 
         {/* Stats inline strip + view toggle + result count */}
-        <motion.div
-          initial={{ opacity: 0, y: 8 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.1 }}
+        <div
           className="mb-5 flex flex-wrap items-center gap-2 sm:gap-3"
         >
           <Stat icon={<Building2 className="h-3.5 w-3.5" />} label="Tracked" value={aggregateStats.total} />
@@ -1179,14 +1168,10 @@ const VendorComparisonMatrix = () => {
               </button>
             </span>
           </span>
-        </motion.div>
+        </div>
 
         {/* Top movers leaderboards (after filters + stats so the data is framed by user-controlled filters first) */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.15 }}
+        <div
           className="mb-6 grid grid-cols-1 gap-3 md:grid-cols-3"
         >
           <LeaderboardCard
@@ -1211,7 +1196,7 @@ const VendorComparisonMatrix = () => {
             subtitleFor={(v) => v.recentEvent}
             navigate={navigate}
           />
-        </motion.div>
+        </div>
 
         {/* Market Map view */}
         {viewMode === "map" && (
@@ -1241,11 +1226,7 @@ const VendorComparisonMatrix = () => {
         {viewMode === "table" && (
         <>
         {/* Table */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2 }}
+        <div
           className="bg-card border border-border rounded-2xl overflow-hidden"
         >
           <Table>
@@ -1388,7 +1369,7 @@ const VendorComparisonMatrix = () => {
                               e.stopPropagation();
                               navigate(`/compare?v=${profileKey}`);
                             }}
-                            className="inline-flex items-center gap-1 rounded-md border border-border bg-card px-2 py-1 text-[11px] font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                            className="inline-flex items-center gap-1 rounded-md border border-border bg-card px-2 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                             title="Add to compare"
                             aria-label={`Compare ${vendor.name}`}
                           >
@@ -1399,7 +1380,7 @@ const VendorComparisonMatrix = () => {
                             <Link
                               to={profilePath}
                               onClick={(e) => e.stopPropagation()}
-                              className="inline-flex items-center gap-1 rounded-md border border-primary/30 bg-primary/10 px-2 py-1 text-[11px] font-medium text-primary transition-colors hover:border-primary/50 hover:bg-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                              className="inline-flex items-center gap-1 rounded-md border border-primary/30 bg-primary/10 px-2 py-1 text-xs font-medium text-primary transition-colors hover:border-primary/50 hover:bg-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                               title="View full profile"
                             >
                               Profile
@@ -1427,7 +1408,7 @@ const VendorComparisonMatrix = () => {
               )}
             </TableBody>
           </Table>
-        </motion.div>
+        </div>
         </>
         )}
 

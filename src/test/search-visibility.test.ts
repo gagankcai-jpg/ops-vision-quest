@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { existsSync, readFileSync } from "fs";
+import { existsSync, readdirSync, readFileSync } from "fs";
 import { allCategories } from "@/data";
 import { pricingData } from "@/data/pricingData";
 import { shareImage } from "@/components/seo/PageMeta";
@@ -117,4 +117,10 @@ describe("comparison pages", () => {
       expect(next).not.toContain(c);
     }
   });
+});
+
+it("shows content without waiting for a scroll animation, which left cards blank on phones", () => {
+  const files = (readdirSync("src", { recursive: true }) as string[]).filter((f) => f.endsWith(".tsx") && !f.startsWith("test"));
+  expect(files.length).toBeGreaterThan(50);
+  expect(files.filter((f) => readFileSync(`src/${f}`, "utf8").includes("whileInView"))).toEqual([]);
 });

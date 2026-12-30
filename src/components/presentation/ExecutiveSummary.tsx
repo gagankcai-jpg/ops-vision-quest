@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { ComparisonChart } from "./MarketChart";
 import { Lightbulb, Globe, Zap, Shield } from "lucide-react";
 import { allCategories } from "@/data/marketData";
@@ -79,79 +78,67 @@ const ExecutiveSummary = ({ markets }: ExecutiveSummaryProps) => {
   ];
 
   return (
-    <section className="py-24 bg-background relative">
+    <section className="py-14 sm:py-24 bg-background relative">
       <div className="container px-6">
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+        <div
+          className="text-center mb-8 sm:mb-16"
         >
           <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">Executive Summary</h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-base sm:text-xl text-muted-foreground max-w-3xl mx-auto">
             The Autonomous IT Ops stack is converging — AIOps, ITOM, intelligent automation, Agentic Operations, and Security Ops are merging into unified, self-healing enterprise platforms.
           </p>
-        </motion.div>
+        </div>
 
         {/* Combined Market TAM */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="bg-gradient-to-r from-primary/10 via-accent/10 to-executive-green/10 p-8 rounded-3xl border border-border mb-12"
+        <div
+          className="bg-gradient-to-r from-primary/10 via-accent/10 to-executive-green/10 p-5 sm:p-8 rounded-3xl border border-border mb-8 sm:mb-12"
         >
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-6 sm:gap-8 text-center">
             <div>
               <div className="text-sm text-muted-foreground mb-2">Combined TAM 2025</div>
-              <div className="text-4xl font-bold text-foreground">{formatBillions(combined2025)}</div>
+              <div className="text-2xl sm:text-4xl font-bold text-foreground">{formatBillions(combined2025)}</div>
               <div className="text-xs text-muted-foreground mt-1">5 markets</div>
             </div>
             <div>
               <div className="text-sm text-muted-foreground mb-2">Combined TAM 2030</div>
-              <div className="text-4xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">{tam2030Str}</div>
+              <div className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">{tam2030Str}</div>
               <div className="text-xs text-muted-foreground mt-1">projected</div>
             </div>
             <div>
               <div className="text-sm text-muted-foreground mb-2">Total Growth</div>
-              <div className="text-4xl font-bold text-executive-green">+{growthPct}%</div>
+              <div className="text-2xl sm:text-4xl font-bold text-executive-green">+{growthPct}%</div>
               <div className="text-xs text-muted-foreground mt-1">2025–2030</div>
             </div>
             <div>
               <div className="text-sm text-muted-foreground mb-2">Combined CAGR</div>
-              <div className="text-4xl font-bold text-executive-amber">{combinedCAGR.toFixed(1)}%</div>
+              <div className="text-2xl sm:text-4xl font-bold text-executive-amber">{combinedCAGR.toFixed(1)}%</div>
               <div className="text-xs text-muted-foreground mt-1">2025–2030, all markets</div>
             </div>
           </div>
-        </motion.div>
+        </div>
 
         {/* Comparison Chart */}
-        <div className="mb-12">
+        <div className="mb-8 sm:mb-12">
           <ComparisonChart data={comparisonData} />
         </div>
 
         {/* Key Insights */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
           {keyInsights.map((insight, index) => (
-            <motion.div
+            <div
               key={insight.title}
-              initial={{ opacity: 0, x: index % 2 === 0 ? -20 : 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="p-6 rounded-2xl bg-card border border-border hover:border-primary/30 transition-all"
+              className="p-5 sm:p-6 rounded-2xl bg-card border border-border hover:border-primary/30 transition-all"
             >
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
+                className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center mb-3 sm:mb-4"
                 style={{ backgroundColor: `${insight.color}20`, color: insight.color }}
               >
                 {insight.icon}
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">{insight.title}</h3>
-              <p className="text-muted-foreground">{insight.description}</p>
-            </motion.div>
+              <h3 className="text-lg sm:text-xl font-semibold text-foreground mb-2">{insight.title}</h3>
+              <p className="text-sm sm:text-base text-muted-foreground">{insight.description}</p>
+            </div>
           ))}
         </div>
       </div>

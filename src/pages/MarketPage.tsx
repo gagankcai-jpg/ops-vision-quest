@@ -175,7 +175,7 @@ const MarketPage = () => {
             >
               <ChevronLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" />
               <span>
-                <span className="block text-[11px] uppercase tracking-wider text-muted-foreground">
+                <span className="block text-xs uppercase tracking-wider text-muted-foreground">
                   Previous market
                 </span>
                 <span>{prevData.title}</span>
@@ -190,7 +190,7 @@ const MarketPage = () => {
               className="group ml-auto inline-flex items-center gap-2 text-right text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               <span>
-                <span className="block text-[11px] uppercase tracking-wider text-muted-foreground">
+                <span className="block text-xs uppercase tracking-wider text-muted-foreground">
                   Next market
                 </span>
                 <span>{nextData.title}</span>

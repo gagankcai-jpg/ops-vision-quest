@@ -41,7 +41,7 @@ export function Stat({
         )}
         {...props}
       >
-        <div className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+        <div className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-muted-foreground">
           {icon}
           <span>{label}</span>
         </div>

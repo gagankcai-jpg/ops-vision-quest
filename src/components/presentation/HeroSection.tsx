@@ -143,7 +143,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
           initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5"
+          className="mt-10 grid grid-cols-1 gap-3 sm:mt-14 sm:grid-cols-2 sm:gap-4 lg:grid-cols-5"
         >
           {CATEGORIES.map((cat) => {
             const live = markets?.[cat.slug] ?? STATIC_MARKETS[cat.slug];
@@ -156,33 +156,33 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
                 to={`/market/${cat.slug}`}
                 aria-label={`${live?.title ?? cat.title} — ${tam2030} 2030 TAM, explore market`}
                 className={cn(
-                  "group relative flex flex-col gap-3 overflow-hidden rounded-xl border border-border bg-card/60 p-5 backdrop-blur",
+                  "group relative flex flex-col gap-3 overflow-hidden rounded-xl border border-border bg-card/60 p-4 sm:p-5 backdrop-blur",
                   "transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-card hover:shadow-lg",
                   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                 )}
               >
-                <div className="flex items-center justify-between">
+                <div className="hidden items-center justify-between sm:flex">
                   <span className={cn("inline-flex h-9 w-9 items-center justify-center rounded-lg bg-card", cat.accent)}>
                     <cat.icon className="h-4 w-4" />
                   </span>
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                     {cat.short}
                   </span>
                 </div>
 
                 <div>
-                  <p className="text-xs leading-tight text-muted-foreground">
+                  <p className="text-sm font-medium leading-tight text-foreground sm:text-xs sm:font-normal sm:text-muted-foreground">
                     {live?.title ?? cat.title}
                   </p>
-                  <p className="mt-2 font-display text-2xl font-bold tabular-nums text-foreground">
+                  <p className="mt-1.5 font-display text-2xl sm:mt-2 font-bold tabular-nums text-foreground">
                     {tam2030}
                   </p>
-                  <p className="mt-0.5 text-[11px] text-muted-foreground">
+                  <p className="mt-0.5 text-xs text-muted-foreground">
                     2030 TAM{cagr ? ` · ${cagr} CAGR` : ""}
                   </p>
                 </div>
 
-                <div className="-mb-1 h-10 w-full" aria-hidden="true">
+                <div className="-mb-1 hidden h-10 w-full sm:block" aria-hidden="true">
                   <ClientOnly fallback={<div className="h-full w-full" />}>
                   {() => (
                   <ResponsiveContainer width="100%" height="100%">
@@ -208,7 +208,7 @@ const HeroSection = ({ markets, dataDate }: HeroSectionProps) => {
                   </ClientOnly>
                 </div>
 
-                <div className="flex items-center gap-1 text-xs font-medium text-muted-foreground transition-colors group-hover:text-primary">
+                <div className="hidden items-center gap-1 text-xs font-medium text-muted-foreground transition-colors group-hover:text-primary sm:flex">
                   Explore market
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                 </div>

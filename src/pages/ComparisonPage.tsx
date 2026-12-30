@@ -149,9 +149,9 @@ function AddVendorSearch({
               >
                 <div className="flex-1 min-w-0">
                   <span className="text-sm font-medium text-foreground block truncate">{v.vendorName}</span>
-                  <span className="text-[11px] text-muted-foreground">{v.categoryTitle}</span>
+                  <span className="text-xs text-muted-foreground">{v.categoryTitle}</span>
                 </div>
-                <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border shrink-0 ${TYPE_BADGE[v.type] ?? ""}`}>
+                <span className={`text-xs font-semibold px-1.5 py-0.5 rounded-full border shrink-0 ${TYPE_BADGE[v.type] ?? ""}`}>
                   {TYPE_LABEL[v.type] ?? v.type}
                 </span>
               </button>
@@ -240,11 +240,11 @@ function EmptyComparePicker({ onSelect }: { onSelect: (key: string) => void }) {
                       <span className="truncate text-sm font-semibold text-foreground transition-colors group-hover:text-primary">
                         {v.vendorName}
                       </span>
-                      <span className={`shrink-0 rounded-full border px-1.5 py-0.5 text-[11px] font-semibold ${TYPE_BADGE[v.type] ?? ""}`}>
+                      <span className={`shrink-0 rounded-full border px-1.5 py-0.5 text-xs font-semibold ${TYPE_BADGE[v.type] ?? ""}`}>
                         {TYPE_LABEL[v.type] ?? v.type}
                       </span>
                     </div>
-                    <p className="mt-0.5 text-[11px] text-muted-foreground">
+                    <p className="mt-0.5 text-xs text-muted-foreground">
                       {v.categoryTitle}
                     </p>
                   </div>
@@ -415,7 +415,7 @@ const ComparisonPage = () => {
 
                   <div className="mb-3 flex flex-wrap gap-1.5 pr-8">
                     <span
-                      className="text-[11px] font-semibold px-1.5 py-0.5 rounded-full border"
+                      className="text-xs font-semibold px-1.5 py-0.5 rounded-full border"
                       style={{
                         color: v.categoryColor,
                         borderColor: `${v.categoryColor}40`,
@@ -424,7 +424,7 @@ const ComparisonPage = () => {
                     >
                       {v.categoryTitle}
                     </span>
-                    <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[v.entry.type] ?? ""}`}>
+                    <span className={`text-xs font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[v.entry.type] ?? ""}`}>
                       {TYPE_LABEL[v.entry.type] ?? v.entry.type}
                     </span>
                   </div>
@@ -442,14 +442,14 @@ const ComparisonPage = () => {
                     {v.entry.marketCap && v.entry.marketCap !== "—" && (
                       <div className="flex items-center gap-1.5 rounded-md border border-border bg-muted/40 px-2 py-1">
                         <DollarSign className="h-3 w-3 text-muted-foreground" />
-                        <span className="text-[11px] text-muted-foreground">Val</span>
-                        <span className="text-[11px] font-semibold tabular-nums text-foreground">{v.entry.marketCap}</span>
+                        <span className="text-xs text-muted-foreground">Val</span>
+                        <span className="text-xs font-semibold tabular-nums text-foreground">{v.entry.marketCap}</span>
                       </div>
                     )}
                     {v.entry.revenue && v.entry.revenue !== "—" && (
                       <div className="flex items-center gap-1.5 rounded-md border border-border bg-muted/40 px-2 py-1">
                         <BarChart2 className="h-3 w-3 text-muted-foreground" />
-                        <span className="text-[11px] font-semibold tabular-nums text-foreground">{v.entry.revenue}</span>
+                        <span className="text-xs font-semibold tabular-nums text-foreground">{v.entry.revenue}</span>
                       </div>
                     )}
                     {v.entry.growth && v.entry.growth !== "—" && (
@@ -475,38 +475,38 @@ const ComparisonPage = () => {
                     {v.pricing ? (
                       <div className="space-y-2.5">
                         <div className="flex flex-wrap gap-1.5">
-                          <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${MODEL_COLORS[v.pricing.pricingModel]}`}>
+                          <span className={`text-xs font-semibold px-1.5 py-0.5 rounded-full border ${MODEL_COLORS[v.pricing.pricingModel]}`}>
                             {MODEL_LABELS[v.pricing.pricingModel]}
                           </span>
-                          <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${TCO_COLORS[v.pricing.tcoBadge]}`}>
+                          <span className={`text-xs font-semibold px-1.5 py-0.5 rounded-full border ${TCO_COLORS[v.pricing.tcoBadge]}`}>
                             {TCO_LABELS[v.pricing.tcoBadge]}
                           </span>
-                          <span className={`text-[11px] font-medium px-1.5 py-0.5 rounded-full border flex items-center gap-0.5 ${v.pricing.freeTrialOrTier ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400" : "border-border bg-muted/40 text-muted-foreground"}`}>
+                          <span className={`text-xs font-medium px-1.5 py-0.5 rounded-full border flex items-center gap-0.5 ${v.pricing.freeTrialOrTier ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400" : "border-border bg-muted/40 text-muted-foreground"}`}>
                             {v.pricing.freeTrialOrTier ? <CheckCircle2 className="w-2.5 h-2.5" /> : <XCircle className="w-2.5 h-2.5" />}
                             {v.pricing.freeTrialOrTier ? "Free Trial" : "No Free Tier"}
                           </span>
                         </div>
                         {v.pricing.startingPrice && (
                           <div>
-                            <p className="text-[11px] text-muted-foreground uppercase tracking-wide">Starting</p>
+                            <p className="text-xs text-muted-foreground uppercase tracking-wide">Starting</p>
                             <p className="text-xs font-semibold text-foreground">{v.pricing.startingPrice}</p>
                           </div>
                         )}
                         {v.pricing.typicalACV && (
                           <div>
-                            <p className="text-[11px] text-muted-foreground uppercase tracking-wide">Typical ACV</p>
+                            <p className="text-xs text-muted-foreground uppercase tracking-wide">Typical ACV</p>
                             <p className="text-xs font-semibold text-foreground">{v.pricing.typicalACV}</p>
                           </div>
                         )}
                         <div className="flex flex-wrap gap-1">
                           {v.pricing.deploymentModel.map((d) => (
-                            <span key={d} className="text-[11px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground flex items-center gap-0.5">
+                            <span key={d} className="text-xs px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground flex items-center gap-0.5">
                               {d === "saas" ? <Cloud className="w-2.5 h-2.5" /> : d === "on-prem" ? <Server className="w-2.5 h-2.5" /> : <Layers className="w-2.5 h-2.5" />}
                               {DEPLOY_LABELS[d]}
                             </span>
                           ))}
                         </div>
-                        <p className="text-[11px] text-muted-foreground italic">{v.pricing.bottomLine}</p>
+                        <p className="text-xs text-muted-foreground italic">{v.pricing.bottomLine}</p>
                       </div>
                     ) : (
                       <span className="text-xs text-muted-foreground">No pricing data</span>
@@ -641,23 +641,23 @@ const ComparisonPage = () => {
                   <div key={v.key} className="p-4 space-y-2.5">
                     <CellVendor name={v.entry.name} show={nCols > 1} />
                     <div>
-                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Typical Buyer</p>
+                      <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Typical Buyer</p>
                       <p className="text-xs font-medium text-foreground">{v.profile.customerProfile.typicalBuyer}</p>
                     </div>
                     <div>
-                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Segments</p>
+                      <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Segments</p>
                       <div className="flex flex-wrap gap-1">
                         {v.profile.customerProfile.segments.slice(0, 3).map((seg, i) => (
-                          <span key={i} className="text-[11px] px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground">{seg}</span>
+                          <span key={i} className="text-xs px-1.5 py-0.5 rounded border border-border bg-muted/40 text-muted-foreground">{seg}</span>
                         ))}
                       </div>
                     </div>
                     <div>
-                      <p className="text-[11px] text-muted-foreground uppercase tracking-wide mb-1">Top Use Cases</p>
+                      <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Top Use Cases</p>
                       <ol className="space-y-1">
                         {v.profile.customerProfile.topUseCases.slice(0, 3).map((uc, i) => (
                           <li key={i} className="flex items-start gap-1.5 text-xs leading-snug">
-                            <span className="shrink-0 w-4 h-4 rounded-full bg-primary/20 text-primary flex items-center justify-center text-[11px] font-bold">{i + 1}</span>
+                            <span className="shrink-0 w-4 h-4 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold">{i + 1}</span>
                             <span className="text-muted-foreground">{uc}</span>
                           </li>
                         ))}

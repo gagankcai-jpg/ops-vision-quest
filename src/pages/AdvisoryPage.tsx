@@ -26,7 +26,7 @@ const AdvisoryPage = () => (
 
     <section className="border-b border-border/60 pt-16 pb-12 sm:pt-20">
       <div className="container px-6">
-        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
           Advisory for vendors
         </p>
         <h1 className="max-w-4xl font-display text-4xl font-bold tracking-tight text-foreground sm:text-5xl">

@@ -45,13 +45,6 @@ function GrowthValue({ value }: { value?: string }) {
   );
 }
 
-const fadeUp = (delay: number) => ({
-  initial: { opacity: 0, y: 20 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, amount: 0.15 },
-  transition: { duration: 0.4, delay },
-});
-
 /* ─── Bullet list ────────────────────────────────────────────────────────── */
 
 function BulletList({ items, dotClass }: { items: string[]; dotClass: string }) {
@@ -72,7 +65,7 @@ function BulletList({ items, dotClass }: { items: string[]; dotClass: string }) 
 function PricingSection({ pricing }: { pricing: PricingInfo }) {
   return (
     <section id="pricing" className="container scroll-mt-32 px-6 py-12">
-      <motion.div {...fadeUp(0.05)}>
+      <div>
         <SectionHeader
           icon={<CreditCard className="h-5 w-5" />}
           title="Pricing & TCO"
@@ -108,18 +101,18 @@ function PricingSection({ pricing }: { pricing: PricingInfo }) {
           <Surface variant="default" padding="lg" className="space-y-3">
             {pricing.startingPrice && (
               <div>
-                <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Starting Price</p>
+                <p className="mb-1 text-xs uppercase tracking-wider text-muted-foreground">Starting Price</p>
                 <p className="text-sm font-semibold text-foreground">{pricing.startingPrice}</p>
               </div>
             )}
             {pricing.typicalACV && (
               <div>
-                <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Typical ACV (Mid-Enterprise)</p>
+                <p className="mb-1 text-xs uppercase tracking-wider text-muted-foreground">Typical ACV (Mid-Enterprise)</p>
                 <p className="text-sm font-semibold text-foreground">{pricing.typicalACV}</p>
               </div>
             )}
             <div>
-              <p className="mb-1.5 text-[11px] uppercase tracking-wider text-muted-foreground">Market Segments</p>
+              <p className="mb-1.5 text-xs uppercase tracking-wider text-muted-foreground">Market Segments</p>
               <div className="flex flex-wrap gap-1.5">
                 {pricing.marketSegment.map((s) => (
                   <span key={s} className="rounded-md border border-border bg-muted/40 px-2 py-0.5 text-xs text-muted-foreground">
@@ -129,7 +122,7 @@ function PricingSection({ pricing }: { pricing: PricingInfo }) {
               </div>
             </div>
             <div>
-              <p className="mb-1.5 text-[11px] uppercase tracking-wider text-muted-foreground">Deployment</p>
+              <p className="mb-1.5 text-xs uppercase tracking-wider text-muted-foreground">Deployment</p>
               <div className="flex flex-wrap gap-1.5">
                 {pricing.deploymentModel.map((d) => (
                   <span key={d} className="inline-flex items-center gap-1 rounded-md border border-border bg-muted/40 px-2 py-0.5 text-xs text-muted-foreground">
@@ -142,7 +135,7 @@ function PricingSection({ pricing }: { pricing: PricingInfo }) {
           </Surface>
 
           <Surface variant="default" padding="lg">
-            <p className="mb-3 text-[11px] uppercase tracking-wider text-muted-foreground">Key Cost Drivers</p>
+            <p className="mb-3 text-xs uppercase tracking-wider text-muted-foreground">Key Cost Drivers</p>
             <ul className="space-y-2">
               {pricing.keyPricingDrivers.map((driver, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm leading-snug">
@@ -164,7 +157,7 @@ function PricingSection({ pricing }: { pricing: PricingInfo }) {
             Full comparison <ChevronRight className="h-3.5 w-3.5" />
           </Link>
         </Surface>
-      </motion.div>
+      </div>
     </section>
   );
 }
@@ -184,7 +177,7 @@ function RelatedVendors({
 
   return (
     <section id="related" className="container scroll-mt-32 px-6 py-12">
-      <motion.div {...fadeUp(0.1)}>
+      <div>
         <SectionHeader
           icon={<Users className="h-5 w-5" />}
           title={`Alternatives in ${category.title}`}
@@ -201,7 +194,7 @@ function RelatedVendors({
                 <div className="flex items-start justify-between gap-2">
                   <span className="text-sm font-semibold leading-tight text-foreground transition-colors group-hover:text-primary">{v.name}</span>
                   <span
-                    className="shrink-0 rounded-full border px-1.5 py-0.5 text-[11px] font-semibold"
+                    className="shrink-0 rounded-full border px-1.5 py-0.5 text-xs font-semibold"
                     style={{ color: categoryColor, borderColor: `${categoryColor}40`, backgroundColor: `${categoryColor}15` }}
                   >
                     {v.type.charAt(0).toUpperCase() + v.type.slice(1)}
@@ -209,14 +202,14 @@ function RelatedVendors({
                 </div>
                 <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">{v.description}</p>
                 <div className="mt-auto flex items-center gap-1 text-primary transition-colors group-hover:text-primary/80">
-                  <span className="text-[11px] font-medium">View profile</span>
+                  <span className="text-xs font-medium">View profile</span>
                   <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
                 </div>
               </Link>
             );
           })}
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }
@@ -246,7 +239,7 @@ function VendorTOC({ entries }: { entries: TOCEntry[] }) {
 
   return (
     <aside className="sticky top-24 hidden w-52 shrink-0 lg:block">
-      <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
         On this page
       </p>
       <nav className="flex flex-col">
@@ -475,7 +468,7 @@ const VendorDetailPage = () => {
                   <blockquote className="font-serif text-lg italic leading-relaxed text-foreground/90 sm:text-xl">
                     {profile.competitiveEdge}
                   </blockquote>
-                  <figcaption className="mt-2 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                  <figcaption className="mt-2 text-xs uppercase tracking-[0.2em] text-muted-foreground">
                     Analyst take · Competitive edge
                   </figcaption>
                 </figure>
@@ -484,7 +477,7 @@ const VendorDetailPage = () => {
 
             {/* ── SWOT ───────────────────────────────────────── */}
             <section id="swot" className="scroll-mt-32 border-t border-border/60 py-12">
-              <motion.div {...fadeUp(0.05)}>
+              <div>
                 <SectionHeader icon={<ShieldCheck className="h-5 w-5" />} title="SWOT Analysis" />
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <Surface variant="success" padding="lg">
@@ -519,12 +512,12 @@ const VendorDetailPage = () => {
                     <BulletList items={profile.swot.threats} dotClass="bg-warning/70" />
                   </Surface>
                 </div>
-              </motion.div>
+              </div>
             </section>
 
             {/* ── User Sentiment ─────────────────────────────── */}
             <section id="sentiment" className="scroll-mt-32 border-t border-border/60 py-12">
-              <motion.div {...fadeUp(0.05)}>
+              <div>
                 <SectionHeader
                   icon={<ThumbsUp className="h-5 w-5" />}
                   title="User Sentiment"
@@ -547,7 +540,7 @@ const VendorDetailPage = () => {
                     <BulletList items={profile.userComplaints} dotClass="bg-danger" />
                   </Surface>
                 </div>
-              </motion.div>
+              </div>
             </section>
 
             {/* ── Pricing & TCO ──────────────────────────────── */}
@@ -559,7 +552,7 @@ const VendorDetailPage = () => {
 
             {/* ── Customer Profile ───────────────────────────── */}
             <section id="customer" className="scroll-mt-32 border-t border-border/60 py-12">
-              <motion.div {...fadeUp(0.05)}>
+              <div>
                 <SectionHeader icon={<Users className="h-5 w-5" />} title="Customer Profile" />
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   <Surface variant="default" padding="lg" className="space-y-4">
@@ -568,7 +561,7 @@ const VendorDetailPage = () => {
                       <span className="text-sm font-semibold text-executive-purple">Who buys this</span>
                     </div>
                     <div>
-                      <p className="mb-2 text-[11px] uppercase tracking-wider text-muted-foreground">Typical segments</p>
+                      <p className="mb-2 text-xs uppercase tracking-wider text-muted-foreground">Typical segments</p>
                       <div className="flex flex-wrap gap-2">
                         {profile.customerProfile.segments.map((seg, i) => (
                           <span
@@ -581,7 +574,7 @@ const VendorDetailPage = () => {
                       </div>
                     </div>
                     <div>
-                      <p className="mb-1.5 text-[11px] uppercase tracking-wider text-muted-foreground">Typical buyer</p>
+                      <p className="mb-1.5 text-xs uppercase tracking-wider text-muted-foreground">Typical buyer</p>
                       <p className="text-sm font-medium text-foreground">{profile.customerProfile.typicalBuyer}</p>
                     </div>
                   </Surface>
@@ -595,7 +588,7 @@ const VendorDetailPage = () => {
                       {profile.customerProfile.topUseCases.map((uc, i) => (
                         <li key={i} className="flex items-start gap-3 text-sm leading-snug">
                           <span
-                            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold tabular-nums text-background"
+                            className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold tabular-nums text-background"
                             style={{ backgroundColor: categoryColor }}
                           >
                             {i + 1}
@@ -606,12 +599,12 @@ const VendorDetailPage = () => {
                     </ol>
                   </Surface>
                 </div>
-              </motion.div>
+              </div>
             </section>
 
             {/* ── Future Focus ───────────────────────────────── */}
             <section id="future" className="scroll-mt-32 border-t border-border/60 py-12">
-              <motion.div {...fadeUp(0.05)}>
+              <div>
                 <SectionHeader icon={<Zap className="h-5 w-5" />} title="Future Focus Areas" />
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {profile.futureAreas.map((area, i) => (
@@ -622,7 +615,7 @@ const VendorDetailPage = () => {
                       className="flex items-start gap-3"
                     >
                       <span
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold tabular-nums text-background"
+                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold tabular-nums text-background"
                         style={{ backgroundColor: categoryColor }}
                       >
                         {i + 1}
@@ -631,7 +624,7 @@ const VendorDetailPage = () => {
                     </Surface>
                   ))}
                 </div>
-              </motion.div>
+              </div>
             </section>
 
             {/* ── Related ────────────────────────────────────── */}

@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight, Building2, Rocket, Mail, Linkedin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { PageShell } from "@/components/layout/PageShell";
@@ -29,8 +29,6 @@ const SERVICES = [
 ];
 
 const AboutPage = () => {
-  const reduceMotion = useReducedMotion();
-
   return (
     <PageShell footerLogoId="about-footer">
       <PageMeta
@@ -52,7 +50,7 @@ const AboutPage = () => {
               <LogoMark size={48} id="about-hero" />
             </div>
 
-            <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
               About
             </p>
 
@@ -81,14 +79,10 @@ const AboutPage = () => {
       {/* Services */}
       <section className="py-20">
         <div className="container px-6">
-          <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.5 }}
+          <div
             className="mb-12 text-center"
           >
-            <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
               What we do
             </p>
             <h2 className="font-display text-3xl font-semibold text-foreground">
@@ -97,16 +91,12 @@ const AboutPage = () => {
             <p className="mx-auto mt-3 max-w-2xl text-base text-muted-foreground">
               For enterprises on the transformation journey, and for the startups and vendors building the future.
             </p>
-          </motion.div>
+          </div>
 
           <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 md:grid-cols-2">
-            {SERVICES.map((svc, i) => (
-              <motion.div
+            {SERVICES.map((svc) => (
+              <div
                 key={svc.title}
-                initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.5, delay: i * 0.08 }}
               >
                 <Surface variant="default" padding="lg" className="h-full">
                   <div className={`mb-5 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-card ${svc.accent}`}>
@@ -122,7 +112,7 @@ const AboutPage = () => {
                     {svc.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-full border border-border bg-muted/30 px-2.5 py-1 text-[11px] font-medium text-muted-foreground"
+                        className="rounded-full border border-border bg-muted/30 px-2.5 py-1 text-xs font-medium text-muted-foreground"
                       >
                         {tag}
                       </span>
@@ -138,7 +128,7 @@ const AboutPage = () => {
                     </Link>
                   ) : null}
                 </Surface>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
@@ -147,11 +137,7 @@ const AboutPage = () => {
       {/* Contact strip */}
       <section className="border-t border-border/60 bg-card/30 py-20">
         <div className="container px-6">
-          <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.5 }}
+          <div
             className="mx-auto max-w-2xl text-center"
           >
             <h2 className="font-display text-2xl font-semibold text-foreground">
@@ -179,7 +165,7 @@ const AboutPage = () => {
                 LinkedIn
               </a>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
     </PageShell>

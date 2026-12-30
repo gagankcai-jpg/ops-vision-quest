@@ -38,6 +38,11 @@ const FILTER_ITEMS = [
   { id: "secops",   label: "SecOps" },
 ];
 
+const PAGE_SIZE = 40;
+
+/** The month is already the heading: "Dec 2026: Raised $10M" → "Raised $10M". */
+const withoutDate = (event: string) => event.replace(/^[A-Z][a-z]{2} \d{4}:\s*/, "");
+
 /* ─── Main component ─────────────────────────────────────────────────────── */
 
 const SignalsPage = () => {
@@ -45,6 +50,7 @@ const SignalsPage = () => {
   const [searchQuery, setSearchQuery]     = useState<string>("");
   const { data: liveData }                = useMarketData();
   const [showOlder, setShowOlder]         = useState(false);
+  const [limit, setLimit]                 = useState(PAGE_SIZE);
   const navigate                          = useNavigate();
 
   const allSignals = useMemo(() => buildSignals(Object.values(liveData)), [liveData]);
@@ -76,7 +82,7 @@ const SignalsPage = () => {
   // Group by month — "Undated" always last
   const grouped = useMemo(() => {
     const groups = new Map<string, { ts: number; items: SignalEntry[] }>();
-    for (const s of filtered) {
+    for (const s of filtered.slice(0, limit)) {
       const key = formatSignalGroup(s);
       if (!groups.has(key)) groups.set(key, { ts: s.parsedDate, items: [] });
       groups.get(key)!.items.push(s);
@@ -88,6 +94,13 @@ const SignalsPage = () => {
         if (b.label === "Undated") return -1;
         return b.ts - a.ts;
       });
+  }, [filtered, limit]);
+
+  // Month totals count every match, not only those on screen.
+  const monthTotals = useMemo(() => {
+    const totals = new Map<string, number>();
+    for (const s of filtered) totals.set(formatSignalGroup(s), (totals.get(formatSignalGroup(s)) ?? 0) + 1);
+    return totals;
   }, [filtered]);
 
   return (
@@ -105,7 +118,7 @@ const SignalsPage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
           >
-            <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
               Refreshed weekly
             </p>
             <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
@@ -130,10 +143,10 @@ const SignalsPage = () => {
                 <input
                   type="text"
                   value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
+                  onChange={(e) => { setSearchQuery(e.target.value); setLimit(PAGE_SIZE); }}
                   placeholder="Search vendors or events…"
                   aria-label="Search vendors or events"
-                  className="w-full rounded-full border border-border bg-card py-1.5 pl-9 pr-8 text-xs text-foreground placeholder:text-muted-foreground transition-colors focus:border-primary/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  className="w-full rounded-full border border-border bg-card py-2 pl-9 pr-8 text-base sm:py-1.5 sm:text-xs text-foreground placeholder:text-muted-foreground transition-colors focus:border-primary/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 />
                 {searchQuery && (
                   <button
@@ -157,7 +170,7 @@ const SignalsPage = () => {
                       key={f.id}
                       type="button"
                       aria-pressed={active}
-                      onClick={() => setActiveFilter(f.id)}
+                      onClick={() => { setActiveFilter(f.id); setLimit(PAGE_SIZE); }}
                       className={cn(
                         "rounded-full border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                         active
@@ -215,8 +228,8 @@ const SignalsPage = () => {
                       <h2 className="font-display text-base font-semibold tracking-tight text-foreground">
                         {label}
                       </h2>
-                      <span className="rounded-full border border-border bg-muted/30 px-2 py-0.5 text-[11px] font-medium tabular-nums text-muted-foreground">
-                        {items.length} event{items.length !== 1 ? "s" : ""}
+                      <span className="rounded-full border border-border bg-muted/30 px-2 py-0.5 text-xs font-medium tabular-nums text-muted-foreground">
+                        {monthTotals.get(label)} event{monthTotals.get(label) !== 1 ? "s" : ""}
                       </span>
                     </div>
 
@@ -233,7 +246,7 @@ const SignalsPage = () => {
                             padding="md"
                             interactive
                             onClick={() => navigate(vendorLink)}
-                            className="group flex items-start gap-4"
+                            className="group flex items-start gap-3 sm:gap-4"
                           >
                             <div
                               className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border"
@@ -255,14 +268,14 @@ const SignalsPage = () => {
                                 >
                                   {s.vendorName}
                                 </Link>
-                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[11px] font-semibold", sig.className)}>
+                                <span className={cn("rounded-full border px-1.5 py-0.5 text-xs font-semibold", sig.className)}>
                                   {sig.label}
                                 </span>
-                                <span className={cn("rounded-full border px-1.5 py-0.5 text-[11px] font-semibold", TYPE_BADGE[s.type] ?? "")}>
+                                <span className={cn("hidden rounded-full border px-1.5 py-0.5 text-xs font-semibold sm:inline", TYPE_BADGE[s.type] ?? "")}>
                                   {TYPE_LABEL[s.type] ?? s.type}
                                 </span>
                                 <span
-                                  className="rounded-full border px-1.5 py-0.5 text-[11px] font-semibold"
+                                  className="hidden rounded-full border px-1.5 py-0.5 text-xs font-semibold sm:inline"
                                   style={{
                                     color: s.categoryColor,
                                     borderColor: `${s.categoryColor}40`,
@@ -272,11 +285,11 @@ const SignalsPage = () => {
                                   {s.categoryTitle}
                                 </span>
                               </div>
-                              <p className="text-sm leading-snug text-muted-foreground">{s.event}</p>
+                              <p className="text-sm leading-snug text-muted-foreground">{withoutDate(s.event)}</p>
                             </div>
 
                             {s.hasProfile && (
-                              <div className="mt-0.5 flex shrink-0 items-center gap-1 text-[11px] font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">
+                              <div className="mt-0.5 hidden shrink-0 items-center gap-1 text-xs font-medium text-primary opacity-0 sm:flex transition-opacity group-hover:opacity-100">
                                 <User className="h-3 w-3" />
                                 Profile
                               </div>
@@ -290,7 +303,17 @@ const SignalsPage = () => {
               </div>
             </div>
           )}
-          {olderCount > 0 && !searchQuery.trim() && (
+          {filtered.length > limit && (
+            <button
+              type="button"
+              onClick={() => setLimit((n) => n + PAGE_SIZE)}
+              className="mx-auto mt-10 flex items-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-primary/40 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              Show {Math.min(PAGE_SIZE, filtered.length - limit)} more
+              <span className="font-normal text-muted-foreground">({limit} of {filtered.length})</span>
+            </button>
+          )}
+          {filtered.length <= limit && olderCount > 0 && !searchQuery.trim() && (
             <button
               type="button"
               aria-expanded={showOlder}

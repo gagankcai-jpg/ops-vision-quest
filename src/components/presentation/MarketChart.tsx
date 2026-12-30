@@ -3,7 +3,7 @@ import {
   ResponsiveContainer, BarChart, Bar, Legend,
 } from "recharts";
 import { ClientOnly } from "vite-react-ssg";
-import { motion, useReducedMotion } from "framer-motion";
+import { useReducedMotion } from "framer-motion";
 import { Surface } from "@/components/ui/surface";
 
 /*
@@ -52,16 +52,11 @@ interface MarketChartProps {
 const MarketChart = ({ data, title, color, gradientId }: MarketChartProps) => {
   const reduceMotion = useReducedMotion();
   return (
-    <motion.div
-      initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.5 }}
-    >
+    <div>
       <Surface variant="default" padding="lg">
         <div className="mb-4 flex items-baseline justify-between gap-3">
           <h3 className="font-display text-base font-semibold text-foreground sm:text-lg">{title}</h3>
-          <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+          <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
             $B / year
           </span>
         </div>
@@ -114,7 +109,7 @@ const MarketChart = ({ data, title, color, gradientId }: MarketChartProps) => {
           </ClientOnly>
         </div>
       </Surface>
-    </motion.div>
+    </div>
   );
 };
 
@@ -133,18 +128,13 @@ const COMPARISON_BARS = [
 export const ComparisonChart = ({ data }: ComparisonChartProps) => {
   const reduceMotion = useReducedMotion();
   return (
-    <motion.div
-      initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.5 }}
-    >
+    <div>
       <Surface variant="default" padding="lg">
         <div className="mb-1 flex items-baseline justify-between gap-3">
           <h3 className="font-display text-base font-semibold text-foreground sm:text-lg">
             5-Market TAM Comparison
           </h3>
-          <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+          <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
             $B / year
           </span>
         </div>
@@ -199,7 +189,7 @@ export const ComparisonChart = ({ data }: ComparisonChartProps) => {
           </ClientOnly>
         </div>
       </Surface>
-    </motion.div>
+    </div>
   );
 };
 

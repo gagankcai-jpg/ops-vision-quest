@@ -197,7 +197,7 @@ const SearchModal = ({ open, onClose }: SearchModalProps) => {
                     <X className="w-4 h-4" />
                   </button>
                 )}
-                <kbd className="hidden sm:inline text-[11px] font-mono text-muted-foreground border border-border rounded px-1.5 py-0.5">
+                <kbd className="hidden sm:inline text-xs font-mono text-muted-foreground border border-border rounded px-1.5 py-0.5">
                   ESC
                 </kbd>
               </div>
@@ -231,10 +231,10 @@ const SearchModal = ({ open, onClose }: SearchModalProps) => {
                                 <span className="font-semibold text-sm text-foreground leading-tight">
                                   {highlight(r.vendorName, query.trim())}
                                 </span>
-                                <span className={`text-[11px] font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[r.type] ?? ""}`}>
+                                <span className={`text-xs font-semibold px-1.5 py-0.5 rounded-full border ${TYPE_BADGE[r.type] ?? ""}`}>
                                   {TYPE_LABEL[r.type] ?? r.type}
                                 </span>
-                                <span className="text-[11px] text-muted-foreground">
+                                <span className="text-xs text-muted-foreground">
                                   {r.categoryTitle}
                                 </span>
                               </div>
@@ -246,11 +246,11 @@ const SearchModal = ({ open, onClose }: SearchModalProps) => {
                             {/* Profile indicator */}
                             <div className="shrink-0 flex items-center gap-1 mt-1">
                               {r.hasProfile ? (
-                                <span className="text-[11px] font-medium text-sky-400 flex items-center gap-0.5">
+                                <span className="text-xs font-medium text-sky-400 flex items-center gap-0.5">
                                   Profile <ArrowUpRight className="w-3 h-3" />
                                 </span>
                               ) : (
-                                <span className="text-[11px] text-muted-foreground">Market page</span>
+                                <span className="text-xs text-muted-foreground">Market page</span>
                               )}
                             </div>
                           </button>
@@ -261,10 +261,10 @@ const SearchModal = ({ open, onClose }: SearchModalProps) => {
 
                   {/* Footer hint */}
                   <div className="px-5 py-2.5 border-t border-border bg-muted/30 flex items-center justify-between">
-                    <span className="text-[11px] text-muted-foreground">
+                    <span className="text-xs text-muted-foreground">
                       {results.length} result{results.length !== 1 ? "s" : ""} · vendors with profiles open in deep view
                     </span>
-                    <div className="flex items-center gap-2 text-[11px] text-muted-foreground">
+                    <div className="flex items-center gap-2 text-xs text-muted-foreground">
                       <kbd className="font-mono border border-border rounded px-1 py-0.5">↑↓</kbd> navigate
                       <kbd className="font-mono border border-border rounded px-1 py-0.5">↵</kbd> open
                     </div>
