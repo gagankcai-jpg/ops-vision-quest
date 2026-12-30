@@ -56,5 +56,33 @@
     "text": "Launched ARI Mobile, its operational AI agent for iOS and Android",
     "url": "https://sdtimes.com/mobile/insightfinder-launches-ari-mobile-putting-an-action-capable-operational-ai-agent-in-engineers-pockets/",
     "site_event": "Jul 2026: Launched ARI Mobile, an AI agent for handling incidents from a phone"
+  },
+  {
+    "vendor": "secops/dropzone-ai",
+    "date": "2026-11-02",
+    "text": "AI SOC Analyst achieved FedRAMP High (Class D) certification through the 2F Game Warden platform",
+    "url": "https://cioinfluence.com/security/dropzone-ai-achieves-fedramp-high-class-d-certification-through-second-front-opening-federal-agencies-to-agentic-security-operations/",
+    "site_event": "Nov 2026: AI SOC Analyst certified FedRAMP High for US federal use"
+  },
+  {
+    "vendor": "agentops/primo",
+    "date": "2026-09-22",
+    "text": "Raised $8 million in a round led by Headline and Global Founders Capital",
+    "url": "https://www.getprimo.com/blog/primo-raises-8-million-to-deploy-the-first-autonomous-ai-agents-in-it",
+    "site_event": "Sep 2026: Raised $8M led by Headline and Global Founders Capital"
+  },
+  {
+    "vendor": "aiops/cortex-xcor",
+    "date": "2026-10-01",
+    "text": "Palo Alto Networks introduced Cortex XCOR, the new name for Chronosphere, with an AI SRE agent",
+    "url": "https://www.paloaltonetworks.com/blog/2026/10/observabilitys-ai-moment-introducing-cortex-xcor-ai-driven-observability-for-autonomous-response-with-ai-sre.md/",
+    "site_event": "Oct 2026: Relaunched as Cortex XCOR with an AI agent that investigates incidents"
+  },
+  {
+    "vendor": "secops/idira",
+    "date": "2026-05-12",
+    "text": "Palo Alto Networks introduced Idira, an identity security platform built on CyberArk",
+    "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-introduces-idira--the-next-generation-identity-security-platform-built-for-the-ai-enterprise",
+    "site_event": "May 2026: Palo Alto Networks launched Idira, built on the CyberArk platform"
   }
 ]

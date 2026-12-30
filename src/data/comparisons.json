@@ -440,14 +440,14 @@
     "slug": "servicenow-now-assist-vs-atlassian-intelligence-rovo",
     "market": "agentops",
     "a": {
-      "key": "agentops/servicenow-now-assist",
-      "name": "ServiceNow Now Assist"
+      "key": "agentops/servicenow-otto",
+      "name": "ServiceNow Otto"
     },
     "b": {
       "key": "agentops/atlassian-intelligence",
       "name": "Atlassian Intelligence (Rovo)"
     },
-    "answer": "The platform you already use should decide this. Now Assist goes further in handling IT requests from start to finish, but it is an extra cost on ServiceNow. Atlassian's AI, now sold as Rovo, comes with paid Jira Service Management plans and is better for summaries, search and drafting.",
+    "answer": "The platform you already use should decide this. ServiceNow Otto, the new name for Now Assist, goes further in handling IT requests from start to finish, but it costs extra. Atlassian's AI, now sold as Rovo, comes with paid Jira Service Management plans and is better for summaries, search and drafting.",
     "chooseA": [
       "You already run ServiceNow for IT service management",
       "You want AI to complete requests, not only assist agents",
@@ -463,14 +463,14 @@
     "slug": "servicenow-now-assist-vs-salesforce-agentforce",
     "market": "agentops",
     "a": {
-      "key": "agentops/servicenow-now-assist",
-      "name": "ServiceNow Now Assist"
+      "key": "agentops/servicenow-otto",
+      "name": "ServiceNow Otto"
     },
     "b": {
       "key": "agentops/salesforce-agentforce",
       "name": "Salesforce Agentforce"
     },
-    "answer": "Now Assist is the better fit for IT and employee support, because it works inside the system that holds your tickets. Agentforce is the better fit for customer-facing sales and service. Agentforce can answer employee requests in Slack, but it is less developed for in-depth IT work.",
+    "answer": "ServiceNow Otto, the new name for Now Assist, is the better fit for IT and employee support, because it works inside the system that holds your tickets. Agentforce is the better fit for customer-facing sales and service. It can answer employee requests in Slack, but it is less developed for in-depth IT work.",
     "chooseA": [
       "IT and employee support are your main goals",
       "Your tickets and assets already live in ServiceNow",

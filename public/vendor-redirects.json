@@ -23,5 +23,12 @@
   "vendor/secops/revelstoke": "vendor/secops/arctic-wolf",
   "vendor/secops/oort": "market/secops",
   "vendor/aiops/highlight-run": "market/aiops",
-  "vendor/aiops/squadcast": "vendor/aiops/solarwinds-incident-response"
+  "vendor/aiops/squadcast": "vendor/aiops/solarwinds-incident-response",
+  "vendor/agentops/servicenow-now-assist": "vendor/agentops/servicenow-otto",
+  "vendor/aiops/chronosphere": "vendor/aiops/cortex-xcor",
+  "vendor/secops/cyberark": "vendor/secops/idira",
+  "vendor/aiops/bmc-truesight": "vendor/aiops/helix-aiops",
+  "vendor/secops/arcsight": "vendor/secops/opentext-esm",
+  "vendor/secops/radiant-security": "vendor/aiops/cribl",
+  "vendor/agentops/emergence-ai": "market/agentops"
 }

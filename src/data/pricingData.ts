@@ -238,7 +238,7 @@ export const pricingData: Record<string, PricingInfo> = {
     keyPricingDrivers: [
       "Named vs. concurrent user licensing model drives seat costs up",
       "Each module (ITSM, ITOM, ITAM, CSM) licensed separately",
-      "Now Assist AI features cost extra",
+      "Otto AI features cost extra",
     ],
     bottomLine: "Quotes only. Usually one of the most expensive options.",
   },
@@ -286,7 +286,7 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: false,
     tcoBadge: "high",
     keyPricingDrivers: [
-      "Per-user licensing across ITSM, CMDB, ITOM, and TrueSight modules",
+      "Per-user licensing across ITSM, CMDB, and ITOM modules",
       "Professional services for implementation typically 1–2× license cost",
       "HelixGPT AI features priced as a premium add-on",
     ],
@@ -528,7 +528,7 @@ export const pricingData: Record<string, PricingInfo> = {
      AgentOps — Top 5 Leaders
   ══════════════════════════════════════════════════════════════════════════ */
 
-  "agentops/servicenow-now-assist": {
+  "agentops/servicenow-otto": {
     pricingModel: "module-based",
     transparency: "contact-sales",
     typicalACV: "$50K–$500K add-on on existing ServiceNow contract",
@@ -537,7 +537,7 @@ export const pricingData: Record<string, PricingInfo> = {
     freeTrialOrTier: false,
     tcoBadge: "very-high",
     keyPricingDrivers: [
-      "Now Assist SKU count per product area (ITSM, CSM, HR, etc.)",
+      "Number of product areas using Otto (ITSM, CSM, HR, etc.)",
       "Underlying ServiceNow platform contract size (substantial baseline)",
       "Usage-based AI interaction volume in enterprise agreements",
     ],
@@ -807,20 +807,19 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "Quotes only, after a demo.",
   },
 
-  "secops/radiant-security": {
-    pricingModel: "consumption",
+  "secops/dropzone-ai": {
+    pricingModel: "enterprise-license",
     transparency: "contact-sales",
-    typicalACV: "$80K–$300K",
-    marketSegment: ["enterprise"],
+    marketSegment: ["mid-market", "enterprise"],
     deploymentModel: ["saas"],
     freeTrialOrTier: false,
     tcoBadge: "medium",
     keyPricingDrivers: [
-      "Alert volume investigated by the autonomous SOC analyst",
-      "SIEM integration breadth and data source count",
-      "Analyst seat displacement and escalation volume",
+      "Number of employees in your company",
+      "Service providers and federal agencies are priced separately",
+      "Investigations are unlimited within fair use",
     ],
-    bottomLine: "No longer sold on its own; its technology now belongs to Cribl.",
+    bottomLine: "Quotes only, with one price that covers everything, based on company size.",
   },
 
   "secops/stairwell": {
@@ -2275,7 +2274,7 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "Entry prices are published; application monitoring starts at $33 per host.",
   },
 
-  "aiops/bmc-truesight": {
+  "aiops/helix-aiops": {
     pricingModel: "enterprise-license",
     transparency: "contact-sales",
     typicalACV: "$300K–$2M",
@@ -2288,7 +2287,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Significant professional services required for implementation and tuning",
       "Annual maintenance and support fees on top of license cost",
     ],
-    bottomLine: "Quotes only. TrueSight products now continue under the Helix name.",
+    bottomLine: "Quotes only; expect setup services on top.",
   },
 
   "aiops/solarwinds": {
@@ -2874,7 +2873,7 @@ export const pricingData: Record<string, PricingInfo> = {
     ],
     bottomLine: "Quotes only; suits companies already using Fortinet.",
   },
-  "secops/arcsight": {
+  "secops/opentext-esm": {
     pricingModel: "enterprise-license",
     transparency: "contact-sales",
     typicalACV: "$200K–$2M+",
@@ -2884,10 +2883,10 @@ export const pricingData: Record<string, PricingInfo> = {
     tcoBadge: "very-high",
     keyPricingDrivers: [
       "Events per second (EPS) licensing tier for on-premises ESM",
-      "ArcSight Intelligence (UEBA) add-on licensing per user",
+      "Behavior analytics (UEBA) add-on licensing per user",
       "Support and professional services as percentage of license",
     ],
-    bottomLine: "Quotes only. Now called OpenText Enterprise Security Manager.",
+    bottomLine: "Quotes only; expect infrastructure and support costs on top.",
   },
   "secops/rsa-netwitness": {
     pricingModel: "enterprise-license",
@@ -3104,7 +3103,7 @@ export const pricingData: Record<string, PricingInfo> = {
     ],
     bottomLine: "Entry price per device is published, with a 14-day test drive.",
   },
-  "aiops/chronosphere": {
+  "aiops/cortex-xcor": {
     pricingModel: "consumption",
     transparency: "contact-sales",
     typicalACV: "$100K–$600K",
@@ -3117,7 +3116,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Trace and log volume ingested through the control plane",
       "Data retention duration across hot, warm, and cold tiers",
     ],
-    bottomLine: "Quotes only. Now sold by Palo Alto Networks as Cortex XCOR.",
+    bottomLine: "Quotes only, sold by Palo Alto Networks.",
   },
   "aiops/kentik": {
     pricingModel: "consumption",
@@ -3622,7 +3621,7 @@ export const pricingData: Record<string, PricingInfo> = {
     ],
     bottomLine: "Quotes only, based on package and company size.",
   },
-  "secops/cyberark": {
+  "secops/idira": {
     pricingModel: "module-based",
     transparency: "contact-sales",
     typicalACV: "$200K–$2M",
@@ -3635,7 +3634,7 @@ export const pricingData: Record<string, PricingInfo> = {
       "Session recording and monitoring volume",
       "Identity module add-ons: SSO, MFA, Lifecycle Management beyond PAM core",
     ],
-    bottomLine: "Quotes only. Now sold by Palo Alto Networks as Idira.",
+    bottomLine: "Quotes only, sold by Palo Alto Networks.",
   },
   "secops/beyondtrust": {
     pricingModel: "module-based",
@@ -4024,20 +4023,19 @@ export const pricingData: Record<string, PricingInfo> = {
     bottomLine: "You can start for free; larger deals are quoted.",
   },
 
-  "agentops/emergence-ai": {
-    pricingModel: "enterprise-license",
+  "agentops/primo": {
+    pricingModel: "module-based",
     transparency: "contact-sales",
-    typicalACV: "Est. $75K–$400K value-based enterprise engagements (pricing still forming)",
-    marketSegment: ["enterprise", "fortune500"],
-    deploymentModel: ["saas", "on-prem", "hybrid"],
+    marketSegment: ["smb", "mid-market"],
+    deploymentModel: ["saas"],
     freeTrialOrTier: false,
-    tcoBadge: "medium",
+    tcoBadge: "low",
     keyPricingDrivers: [
-      "Value/ROI-based deal structures under test",
-      "Deployment mode: cloud, VPC, or on-prem",
-      "Agent/data-pipeline scale (CRAFT)",
+      "Products chosen: device management, software management or both",
+      "How much you use, billed yearly",
+      "AI agents are free for now",
     ],
-    bottomLine: "No published prices.",
+    bottomLine: "Quotes only, billed yearly; the AI agents are included for now.",
   },
 
   "agentops/composio": {

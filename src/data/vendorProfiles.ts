@@ -56,7 +56,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "threats": [
         "Specialized IT knowledge platforms (Glean, Forethought) offer deeper tool integration",
-        "Native ITSM copilots (ServiceNow Now Assist, Microsoft Copilot) bundle docs + automation",
+        "Native ITSM copilots (ServiceNow Otto, Microsoft Copilot) bundle docs + automation",
         "Teams/SharePoint + Copilot compete on familiarity and Office 365 bundling"
       ]
     },
@@ -315,7 +315,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "SMB service desk market adoption where premium tools are overkill"
       ],
       "threats": [
-        "ServiceNow Now Assist embedding AI deflection into dominant ITSM platform",
+        "ServiceNow Otto embedding AI deflection into dominant ITSM platform",
         "Microsoft Copilot for IT competing in Microsoft-first enterprise environments",
         "Pure-play AI startups (Atomicwork, Leena AI) solving same helpdesk problem"
       ]
@@ -1020,7 +1020,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Narrow, defensible focus on query deflection (chatbot) for IT support—clear ROI on ticket reduction.",
         "Early entry into conversational AI for IT, establishing domain expertise and customer references.",
-        "Likely lower implementation cost vs. platform copilots (ServiceNow Now Assist, Microsoft Copilot)."
+        "Likely lower implementation cost vs. platform copilots (ServiceNow Otto, Microsoft Copilot)."
       ],
       "weaknesses": [
         "Limited scope: deflection chatbot only, lacks integration with incident, change, or CMDB automation.",
@@ -9691,7 +9691,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Compliance-first GTM: Vertical play in Finance, Healthcare, Public Sector — high-regulation, high-margin segments."
       ],
       "threats": [
-        "ServiceNow dominance: its scale and Now Assist AI roadmap outpace smaller vendors on resources and reach.",
+        "ServiceNow dominance: its scale and Otto AI roadmap outpace smaller vendors on resources and reach.",
         "Microsoft Copilot + Dynamics 365: Windows AI integration + Office bundling erode standalone ITSM value.",
         "Consolidation risk: Atlassian (Jira Service Management), BMC (Helix), IBM (Turbonomic) expanding in ITOM; margin pressure.",
         "Switching costs drop: Cloud ITSM commoditizes; customers price-hunt; SaaS churn accelerates in downturns."
@@ -10143,7 +10143,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       threats: [
         "Datadog commoditizing observability at lower price points and faster innovation cycles",
         "OpenTelemetry adoption reducing vendor lock-in and lowering switching costs",
-        "Cloud-native challengers (Grafana, Chronosphere) winning greenfield cloud accounts",
+        "Cloud-native challengers (Grafana, Cortex XCOR) winning greenfield cloud accounts",
         "Cisco's AppDynamics + Splunk bundle competing for the same enterprise wallet",
       ],
     },
@@ -10203,7 +10203,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       threats: [
         "Grafana + Prometheus open-source stack displacing Datadog for cost-conscious platform teams",
         "Dynatrace and New Relic competing on enterprise all-in-one deals with deeper discounts",
-        "Chronosphere (now Palo Alto) and Observe Inc. targeting high-cardinality niche",
+        "Cortex XCOR (formerly Chronosphere) and Observe Inc. targeting high-cardinality niche",
         "AWS / Google / Azure native monitoring improving to capture workloads on their clouds",
       ],
     },
@@ -10670,7 +10670,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       strengths: [
         "44% ITSM market share and dominant installed base across Fortune 500 enterprises",
         "Now Platform provides a single system of record for IT, HR, security, and legal workflows",
-        "Now Assist GenAI natively embedded across all modules — no bolt-on AI layer",
+        "Otto GenAI natively embedded across all modules — no bolt-on AI layer",
         "Otto unified AI (Knowledge '26) folds Now Assist + Moveworks into single front door for every employee",
         "Armis acquisition ($7.75B, closed Apr 2026) extends platform into SecOps and asset discovery",
         "Extensive partner ecosystem and app marketplace (ServiceNow Store) with thousands of integrations",
@@ -10853,7 +10853,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "BMC HelixGPT and Autonomous Digital Enterprise vision embedding AI across all modules",
         "Strong in regulated industries: FSI, healthcare, government with extensive compliance certifications",
         "Mature CMDB and Discovery capabilities with 20+ years of enterprise refinement",
-        "AIOps integration: Helix Operations Management with TrueSight event correlation",
+        "AIOps integration: Helix Operations Management with Helix event correlation",
       ],
       weaknesses: [
         "UI is dated compared to modern SaaS competitors — significant UX debt from legacy codebase",
@@ -11700,8 +11700,8 @@ export const vendorProfiles: Record<string, VendorProfile> = {
      AgentOps — Top 5 Spotlight (Established Vendors)
   ══════════════════════════════════════════════════════════════════════════ */
 
-  "agentops/servicenow-now-assist": {
-    competitiveEdge: "Now Assist embeds GenAI across the entire ServiceNow platform — the enterprise IT backbone — meaning AI augmentation is available to every user without needing a separate tool purchase or workflow change.",
+  "agentops/servicenow-otto": {
+    competitiveEdge: "One AI assistant that works across every ServiceNow product, inside the system that already holds the work.",
     swot: {
       strengths: [
         "Native to the platform that already runs enterprise IT for 80% of Fortune 500 companies",
@@ -11712,32 +11712,32 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       weaknesses: [
         "AI quality bounded by ServiceNow data quality — poor CMDB or knowledge base limits effectiveness",
-        "Now Assist features require higher licensing tiers (Pro/Enterprise Plus), raising TCO",
+        "AI features need higher ServiceNow plans, which raises the total cost",
         "Autonomous agents are new, and most customers are still early in using them",
         "Less differentiated in AI innovation versus pure-play AI startups without platform constraints",
       ],
       opportunities: [
-        "Agentic IT: Now Assist evolving from copilot to autonomous agent handling multi-step IT processes",
+        "Agentic IT: Otto evolving from copilot to autonomous agent handling multi-step IT processes",
         "Workflow AI Fabric: AI deciding which workflows to trigger based on intent, not keyword matching",
-        "Platform expansion: Now Assist extending to non-IT enterprise workflows (HR, legal, finance)",
+        "Platform expansion: Otto extending to non-IT enterprise workflows (HR, legal, finance)",
         "GenAI accelerating ServiceNow adoption for customers who deferred automation projects",
       ],
       threats: [
         "AI-native ITSM startups (Atomicwork, Leena AI) offering lighter-weight autonomous alternatives",
         "Microsoft Copilot for IT embedded in M365 competing with ServiceNow's AI in Microsoft-first shops",
-        "Customers evaluating lower-cost alternatives specifically because Now Assist requires Pro tier",
+        "Customers evaluating lower-cost alternatives specifically because Otto requires Pro tier",
         "LLM commoditization: ServiceNow's AI differentiation may erode as all platforms add similar features",
       ],
     },
     userLikes: [
       "No additional tool purchase — AI augmentation is built into the platform teams already use",
-      "Now Assist case summarization saves technicians significant time on incident documentation",
+      "Otto case summarization saves technicians significant time on incident documentation",
       "Suggested knowledge articles and responses improve first-time resolution rates",
       "AI-powered change management risk scoring reduces manual CAB review effort",
       "Consistent AI experience across ITSM, ITOM, and HR service management",
     ],
     userComplaints: [
-      "Now Assist requires upgrading to Pro or Enterprise Plus licensing — significant additional cost",
+      "Otto requires upgrading to Pro or Enterprise Plus licensing — significant additional cost",
       "AI suggestions are only as good as the knowledge base quality — requires content curation investment",
       "Autonomous resolution features are still limited for complex, multi-step IT processes",
       "Response speed for AI-generated suggestions can be slow on large ServiceNow instances",
@@ -11752,11 +11752,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     futureAreas: [
-      "Autonomous Workforce GA (Q2 2026): Level 1 Service Desk AI Specialist executing full IT request lifecycle without human touch",
+      "AI specialists that handle routine IT requests from start to finish",
       "EmployeeWorks expansion: Moveworks-powered conversational AI covering HR, legal, and facilities alongside IT",
       "AI Control Tower: governance and auditability for all autonomous AI actions across the Now Platform",
       "Domain-specific LLMs: fine-tuned models for ITSM, SecOps, and HR that outperform general-purpose AI",
-      "Cross-domain AI agents: single Now Assist agent spanning IT, HR, and facilities workflows",
+      "Cross-domain AI agents: single Otto agent spanning IT, HR, and facilities workflows",
     ],
   },
 
@@ -11783,7 +11783,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Copilot Studio agents: enterprises building custom autonomous IT agents on Microsoft infrastructure",
       ],
       threats: [
-        "ServiceNow Now Assist competing for IT workflow AI in large ServiceNow deployments",
+        "ServiceNow Otto competing for IT workflow AI in large ServiceNow deployments",
         "AI-native startups (Atomicwork, Leena AI) offering lighter alternatives outside Microsoft ecosystem",
         "Privacy and EU data sovereignty concerns limiting Microsoft AI adoption in regulated markets",
         "ROI skepticism: enterprises paying $30/user/month questioning concrete productivity gains",
@@ -11837,7 +11837,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Deep integration with ServiceNow platform may reduce flexibility for non-ServiceNow customers",
       ],
       opportunities: [
-        "Now Assist integration: Moveworks AI powering the conversational layer of ServiceNow's flagship product",
+        "Otto integration: Moveworks AI powering the conversational layer of ServiceNow's flagship product",
         "Cross-domain expansion: applying Moveworks AI to HR, finance, and legal service requests",
         "International expansion: multilingual AI operations for global enterprise customers",
         "Voice interface: AI agent accessible via voice for hands-free IT support in field operations",
@@ -11845,7 +11845,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       threats: [
         "AI commoditization: competing solutions from Microsoft (Copilot) and Google (Gemini for IT) getting better fast",
         "Customer uncertainty about post-acquisition product independence and pricing",
-        "ServiceNow customers may get Moveworks capabilities via Now Assist without separate purchase",
+        "ServiceNow customers may get Moveworks capabilities via Otto without separate purchase",
         "Freshservice Freddy AI and Atlassian Intelligence offering similar deflection at lower cost",
       ],
     },
@@ -11872,7 +11872,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     futureAreas: [
-      "Full ServiceNow Now Assist integration: Moveworks AI powering all AI capabilities across Now Platform",
+      "Full ServiceNow Otto integration: Moveworks AI powering all AI capabilities across Now Platform",
       "Agentic IT: multi-step autonomous workflows beyond simple ticket resolution",
       "Cross-domain AI: extending to HR, legal, and procurement service automation",
       "Real-time personalization: AI that knows each employee's tools, preferences, and history",
@@ -11893,19 +11893,19 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       weaknesses: [
         "AI capabilities are more productivity-focused than autonomous operations — less ticket deflection than Moveworks",
         "Atlassian Intelligence requires Atlassian Cloud — on-prem/Data Center deployments are excluded",
-        "Enterprise ITSM AI features less mature than ServiceNow Now Assist for complex workflows",
+        "Enterprise ITSM AI features less mature than ServiceNow Otto for complex workflows",
         "Rovo agent platform is early-stage — autonomous agents require significant configuration",
       ],
       opportunities: [
         "Rovo AI agents becoming the primary interface for IT and development workflow automation",
-        "Enterprise ITSM: expanding JSM AI capabilities to compete with ServiceNow Now Assist",
+        "Enterprise ITSM: expanding JSM AI capabilities to compete with ServiceNow Otto",
         "Knowledge graph: Atlassian's cross-product data model as a foundation for AI reasoning",
         "Git + Jira + Confluence AI: end-to-end software delivery intelligence from commit to incident",
       ],
       threats: [
         "Microsoft Copilot competing in M365-dominant organizations where Atlassian has less penetration",
         "GitHub Copilot and Linear competing specifically for developer-centric organizations",
-        "ServiceNow Now Assist defending enterprise ITSM accounts with deeper AI capabilities",
+        "ServiceNow Otto defending enterprise ITSM accounts with deeper AI capabilities",
         "Cloud-only constraint limiting adoption at on-prem-required enterprises",
       ],
     },
@@ -11966,7 +11966,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Datadog, New Relic, and Grafana adding AI correlation capabilities that reduce Davis's differentiation",
         "OpenTelemetry reducing lock-in: teams can switch observability platforms with less friction",
         "AI-native incident management startups (Resolve.AI) offering autonomous remediation as a layer",
-        "Cloud-native observability tools (Groundcover, Chronosphere) winning greenfield accounts",
+        "Cloud-native observability tools (Groundcover, Cortex XCOR) winning greenfield accounts",
       ],
     },
     userLikes: [
@@ -12145,7 +12145,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "SME and mid-market: underserved by both ServiceNow and Moveworks on price",
       ],
       threats: [
-        "ServiceNow Now Assist and Atlassian Intelligence adding equivalent AI capabilities to established platforms",
+        "ServiceNow Otto and Atlassian Intelligence adding equivalent AI capabilities to established platforms",
         "Moveworks (now ServiceNow) with larger customer base and enterprise credibility",
         "Freshservice Freddy AI offering similar mid-market positioning at competitive pricing",
         "Commoditization: every ITSM vendor will claim AI-first positioning within 24 months",
@@ -12670,64 +12670,58 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
-  "secops/radiant-security": {
-    competitiveEdge: "Radiant Security is building the world's first fully autonomous AI SOC analyst — an AI system that investigates every alert from first signal to triage decision without human involvement, radically changing the economics of security operations.",
-    swot: {
-      strengths: [
-        "Fully autonomous alert investigation: AI analyst triage with no human touch for Tier 1 alerts",
-        "Dramatically reduces analyst alert fatigue — machines handle the volume, humans handle the decisions",
-        "100%+ YoY growth demonstrates rapid enterprise validation of the autonomous SOC concept",
-        "Integrates with existing SIEM (Splunk, Sentinel) and EDR platforms as an AI overlay layer",
-        "GenAI-native architecture: built from first principles with LLM reasoning as the core investigation engine",
+  "secops/dropzone-ai": {
+    "competitiveEdge": "Investigates every alert and shows its evidence, so analysts can check each verdict before acting.",
+    "swot": {
+      "strengths": [
+        "Says more than 400 security teams run it in production",
+        "100+ integrations, including Splunk, CrowdStrike, Microsoft Defender and Google SecOps",
+        "AI SOC Analyst is certified FedRAMP High, which opens US federal work",
+        "ECS reports 70% of its alerts handled automatically, across 30,000+ a month",
+        "Each customer gets a separate instance, hosted in their own region"
       ],
-      weaknesses: [
-        "Very early stage — limited enterprise reference customers and support maturity",
-        "Autonomous AI decisions on security actions create liability and trust concerns",
-        "Dependent on quality of existing security data — gaps in telemetry reduce AI accuracy",
-        "Competes against both SOAR vendors and AIOps vendors simultaneously",
+      "weaknesses": [
+        "Works alongside a SIEM and does not replace one",
+        "No published prices or free trial",
+        "Very few independent reviews: four on Gartner Peer Insights",
+        "Several integrations are still marked beta"
       ],
-      opportunities: [
-        "SOC analyst shortage: the cybersecurity skills gap creates massive demand for AI analyst augmentation",
-        "MSSP market: autonomous analyst enabling smaller security teams to handle enterprise volume",
-        "Cost reduction play: replacing costly Tier 1 analyst headcount with AI at a fraction of the cost",
-        "Platform layer: Radiant AI as the intelligence layer sitting above any SIEM or EDR",
+      "opportunities": [
+        "US federal agencies, through FedRAMP and a partnership with Leidos",
+        "Managed security providers that need to handle more alerts per analyst",
+        "Moving from investigating alerts into threat hunting"
       ],
-      threats: [
-        "CrowdStrike Charlotte AI, Palo Alto Cortex AI, and Microsoft Copilot for Security adding autonomous triage",
-        "Enterprise security buyers skeptical about trusting AI for autonomous security decisions",
-        "SOAR vendors adding AI investigation capabilities to their existing platforms",
-        "Funding risk: early-stage startups in competitive markets face intense pressure",
-      ],
+      "threats": [
+        "7AI and Exaforce have raised more money for similar products",
+        "CrowdStrike, Microsoft and Palo Alto Networks are adding AI analysts to their platforms",
+        "Buyers may prefer AI built into the SIEM they already own"
+      ]
     },
-    userLikes: [
-      "Alert investigation is genuinely autonomous — analysts arrive to work with pre-triaged, contextualized alerts",
-      "Dramatically reduces the time analysts spend on repetitive Tier 1 investigations",
-      "AI investigation reports are clear and well-structured — easy to audit and understand",
-      "Team is highly responsive and works closely with early customers to improve accuracy",
-      "Vision of the autonomous SOC is compelling and the technology is evolving rapidly",
+    "userLikes": [
+      "Zapier reports 85% less manual investigation",
+      "Indiana Farm Bureau Insurance reports responding five times faster",
+      "Assala Energy reports every alert is now investigated"
     ],
-    userComplaints: [
-      "Early-stage reliability: AI occasionally misclassifies novel threat patterns",
-      "Integration setup requires significant security operations expertise",
-      "Limited self-service documentation and onboarding materials",
-      "Procurement and security review is extensive for an AI with access to security telemetry",
+    "userComplaints": [
+      "Too few independent reviews to show common complaints; ask for customer references"
     ],
-    customerProfile: {
-      segments: ["SOC Teams Overwhelmed by Alert Volume", "Forward-Thinking CISOs Building AI-Native Security Ops", "Organizations Seeking to Reduce Tier 1 Analyst Headcount"],
-      typicalBuyer: "CISO, SOC Director, or Head of Detection and Response",
-      topUseCases: [
-        "Autonomous alert triage: AI investigates every alert and provides triage recommendation at human quality",
-        "Analyst workload reduction: AI handles Tier 1 volume so human analysts focus on complex threats",
-        "24/7 security coverage: AI analyst active around the clock without fatigue or shift gaps",
+    "customerProfile": {
+      "segments": [
+        "Enterprises with an in-house security team",
+        "Managed security providers",
+        "US federal agencies"
       ],
+      "typicalBuyer": "CISO or SOC manager",
+      "topUseCases": [
+        "Investigating every security alert, day and night",
+        "Reducing repetitive work for junior analysts",
+        "Proactive threat hunting"
+      ]
     },
-    futureAreas: [
-      "Full autonomous response: AI not just investigating but executing containment actions autonomously",
-      "MSSP platform: multi-tenant autonomous analyst for managed security service providers",
-      "SOC metrics: measuring AI analyst performance versus human analyst benchmarks for ROI reporting",
-      "Custom threat model training: fine-tuning the AI analyst on organization-specific threat patterns",
-      "Proactive threat hunting: AI autonomously hunting for indicators of compromise beyond alert-driven investigation",
-    ],
+    "futureAreas": [
+      "AI agent for threat intelligence, listed for 2027",
+      "AI agent that writes and tunes detection rules"
+    ]
   },
 
   "secops/stairwell": {
@@ -12814,7 +12808,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       threats: [
         "Datadog, Dynatrace, and Grafana all adding high-cardinality support and SLO features",
-        "Chronosphere (Palo Alto) specifically targeting high-cardinality metrics at enterprise scale",
+        "Cortex XCOR (Palo Alto) specifically targeting high-cardinality metrics at enterprise scale",
         "Cloud-native startups with similar positioning (Coralogix, Observe Inc.) competing for same budget",
         "Limited capital versus well-funded incumbents extending into SRE workflows",
       ],
@@ -13565,7 +13559,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       opportunities: [
         "Existing SolarWinds monitoring customers represent natural ITSM upgrade path",
         "Mid-market consolidation: replacing 2–3 legacy tools with integrated monitoring + ITSM",
-        "AI features roadmap to close gap with Freshservice Freddy and ServiceNow Now Assist",
+        "AI features roadmap to close gap with Freshservice Freddy and ServiceNow Otto",
         "Partner channel development for MSPs managing mid-enterprise ITSM deployments",
       ],
       threats: [
@@ -13671,7 +13665,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "On-premise and cloud deployment options for data-sovereignty-sensitive organizations",
       ],
       weaknesses: [
-        "AI capabilities less advanced than ServiceNow Now Assist for complex workflow automation",
+        "AI capabilities less advanced than ServiceNow Otto for complex workflow automation",
         "Limited marketplace ecosystem for third-party integrations compared to platform leaders",
         "Brand awareness lower than major competitors, hindering pipeline in competitive deals",
         "Advanced reporting and analytics customization requires technical implementation effort",
@@ -14218,7 +14212,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Government and federal market where IBM's compliance pedigree is a competitive advantage",
       ],
       threats: [
-        "ServiceNow Now Assist and Atlassian Intelligence with native platform advantages in ITSM",
+        "ServiceNow Otto and Atlassian Intelligence with native platform advantages in ITSM",
         "Microsoft Copilot for IT dominating the Microsoft-centric enterprise agentic market",
         "Newer AI-first vendors like Moveworks achieving better UX with faster time-to-value",
         "OpenAI Operator and Anthropic Claude becoming direct enterprise automation platforms",
@@ -14326,13 +14320,13 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Less specialized AI training data than Moveworks for specific IT resolution patterns",
       ],
       opportunities: [
-        "Mid-market ITSM AI: companies priced out of ServiceNow Now Assist at enterprise pricing",
+        "Mid-market ITSM AI: companies priced out of ServiceNow Otto at enterprise pricing",
         "Freshworks cross-sell: integrating ITSM AI with Freshdesk CX and Freshsales for unified AI",
         "Infrastructure discovery AI: intelligent CMDB population reducing manual config management",
         "Employee experience: expanding Freddy AI beyond IT to HR and facilities self-service",
       ],
       threats: [
-        "ServiceNow launching mid-market editions making Now Assist more accessible",
+        "ServiceNow launching mid-market editions making Otto more accessible",
         "Jira Service Management intelligence features closing the AI gap in the mid-market",
         "Atlassian Intelligence leveraging developer-centric AI to expand into broader ITSM",
         "Microsoft Copilot for Teams-based ITSM workflows competing in Microsoft-centric mid-market",
@@ -14446,7 +14440,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Government and defense market where on-premise air-gap deployment is mandatory",
       ],
       threats: [
-        "ServiceNow Now Assist dominating enterprise ITSM AI for ServiceNow-centric organizations",
+        "ServiceNow Otto dominating enterprise ITSM AI for ServiceNow-centric organizations",
         "Microsoft Copilot for IT embedded in M365 reducing need for standalone virtual assistant platforms",
         "Newer specialized platforms (Moveworks, Aisera) with deeper ITSM domain training",
         "Hyperscaler virtual assistant services (AWS Lex, Google Dialogflow) commoditizing basic bot infra",
@@ -14497,7 +14491,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       weaknesses: [
         "Brand awareness lower than Moveworks and Aisera in enterprise procurement evaluations",
         "Complex enterprise customization requires professional services investment",
-        "Competing against ServiceNow Now Assist in the same ITSM AI territory",
+        "Competing against ServiceNow Otto in the same ITSM AI territory",
         "Resolution quality for highly technical IT issues requires additional tuning",
       ],
       opportunities: [
@@ -14507,7 +14501,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Vertical AI: pre-trained models for manufacturing, retail, and logistics employee support",
       ],
       threats: [
-        "ServiceNow Now Assist (Moveworks) dominating across the same enterprise ITSM AI market",
+        "ServiceNow Otto (with Moveworks) dominating across the same enterprise ITSM AI market",
         "Microsoft Copilot embedding in Teams and M365 workflows without additional cost",
         "Freshservice Freddy AI offering similar deflection rates at lower total cost for mid-market",
         "Aisera combining AI resolution with RPA execution for broader automation",
@@ -14564,7 +14558,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Global enterprise expansion with additional language models for non-English workforce",
       ],
       threats: [
-        "ServiceNow Now Assist directly competing as ServiceNow's own native AI assistant",
+        "ServiceNow Otto directly competing as ServiceNow's own native AI assistant",
         "Microsoft Copilot embedding Teams-based IT support reducing standalone virtual agent need",
         "Atlassian Intelligence in Jira SM for DevOps-centric organizations",
         "Commoditization as LLMs make basic IT Q&A resolution table stakes",
@@ -14622,7 +14616,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       threats: [
         "Microsoft Copilot for IT directly competing as Microsoft's own Teams-native automation tool",
-        "ServiceNow Now Assist embedding in Teams reducing differentiation for ServiceNow customers",
+        "ServiceNow Otto embedding in Teams reducing differentiation for ServiceNow customers",
         "Microsoft building more native IT automation into Teams, reducing third-party tool need",
         "Slack-based competitors growing as Slack-first organizations expand",
       ],
@@ -14837,7 +14831,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Vulnerability Response module closes the loop from scanner finding to patched asset without manual handoff",
         "Risk-based prioritization using CMDB business context — not just CVSS score — for remediation triage",
         "Single platform for security, IT, and operations teams reduces tool sprawl for ServiceNow-heavy enterprises",
-        "Now Assist AI generating remediation summaries and suggested responses accelerates analyst workflows",
+        "Otto AI generating remediation summaries and suggested responses accelerates analyst workflows",
       ],
       weaknesses: [
         "Requires deep ServiceNow investment — value is diminished for organizations without mature CMDB and ITSM",
@@ -14847,7 +14841,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       opportunities: [
         "Unified risk: connecting security risk scores to enterprise GRC risk registry for board-level reporting",
-        "AI-driven triage: Now Assist automating alert enrichment, case summarization, and remediation suggestions",
+        "AI-driven triage: Otto automating alert enrichment, case summarization, and remediation suggestions",
         "CIEM and cloud exposure management integrations as cloud asset coverage expands in CMDB",
         "Identity security integration: connecting identity risk data to the security workflow for access revocation automation",
       ],
@@ -14862,7 +14856,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Vulnerability-to-patch workflow is fully automated once ServiceNow ITSM is mature — no manual handoff",
       "Business context from CMDB means remediation prioritization reflects actual risk, not just CVSS scores",
       "Single pane of glass for security and IT operations teams reduces meeting overhead on remediation tracking",
-      "Now Assist summarizations reduce time-to-resolution for Level 1 security analysts handling case queues",
+      "Otto summarizations reduce time-to-resolution for Level 1 security analysts handling case queues",
     ],
     userComplaints: [
       "Requires mature ServiceNow CMDB implementation to deliver full value — poor CMDB data degrades prioritization accuracy",
@@ -14879,7 +14873,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     futureAreas: [
-      "AI-native security workflows: Now Assist automating end-to-end triage and remediation suggestion generation",
+      "AI-native security workflows: Otto automating end-to-end triage and remediation suggestion generation",
       "Cloud security posture integration: CSPM findings feeding directly into ServiceNow remediation workflows",
       "Supply chain risk: vendor security risk management integrated with procurement and contract workflows",
       "Identity threat response: connecting Okta/Azure AD access anomalies to automated deprovisioning workflows",
@@ -15308,7 +15302,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Dependent on ServiceNow platform upgrades — AIOps capabilities lag standalone vendors",
       ],
       opportunities: [
-        "Now Assist AI expansion into proactive change risk and capacity planning",
+        "Otto AI expansion into proactive change risk and capacity planning",
         "CMDB as the single source of truth for enterprise AI agents needing service topology",
         "Displacement of legacy BMC and CA customers with end-of-life contracts",
         "Federal and regulated-industry growth driven by FedRAMP certification",
@@ -15341,7 +15335,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     futureAreas: [
-      "Now Assist for ITOM: AI-generated incident summaries and root-cause recommendations",
+      "Otto for ITOM: AI-generated incident summaries and root-cause recommendations",
       "RPA + ITOM convergence: automated remediation triggered by CMDB drift detection",
       "Expanding Health Log Analytics to cover Kubernetes and container workloads natively",
       "Predictive CI failure scoring powered by historical incident and change correlation",
@@ -15462,12 +15456,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ],
   },
 
-  "aiops/bmc-truesight": {
-    competitiveEdge: "BMC TrueSight is the only AIOps platform built specifically for hybrid enterprise environments spanning mainframe, distributed, and cloud — critical for large organisations that cannot abandon legacy infrastructure.",
+  "aiops/helix-aiops": {
+    competitiveEdge: "AIOps for companies that run mainframe, on-premises and cloud systems side by side.",
     swot: {
       strengths: [
         "Unmatched mainframe + distributed + cloud coverage in a single AIOps platform",
-        "TrueSight Intelligence AI identifies patterns across millions of events for enterprises",
+        "Finds patterns across millions of events for enterprises",
         "40+ years of ITOM domain expertise embedded in product and services",
         "Strong ITSM/CMDB integration with Remedy and Helix for closed-loop automation",
         "Proven in the world's largest financial and government environments",
@@ -15485,9 +15479,9 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "AIOps for mainframe is a white space — no credible cloud-native challenger exists",
       ],
       threats: [
-        "ServiceNow ITOM + cloud monitoring tools replacing TrueSight in modernisation projects",
+        "ServiceNow and cloud monitoring tools replacing older TrueSight installs",
         "Customers moving to cloud-native stacks and reducing mainframe footprints",
-        "Private equity ownership (KKR) creating uncertainty about product investment",
+        "A new owner, Montagu, and a split from BMC make long-term plans less certain",
         "Talent risk: fewer engineers specialising in mainframe operations technology",
       ],
     },
@@ -15905,7 +15899,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Strong Dutch/European customer community and annual TOPdesk events",
     ],
     userComplaints: [
-      "Limited AI features compared to ServiceNow Now Assist or Freshservice Freddy",
+      "Limited AI features compared to ServiceNow Otto or Freshservice Freddy",
       "Reporting and BI capabilities require additional tooling for advanced analytics",
       "Partner ecosystem thinner outside Netherlands and Belgium",
     ],
@@ -16064,7 +16058,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       opportunities: [
         "Cross-sell to 7,500+ ServiceNow enterprise customers who don't yet use RPA",
-        "AI + RPA convergence as Now Assist handles NL inputs and triggers bot execution",
+        "AI + RPA convergence as Otto handles NL inputs and triggers bot execution",
         "Legacy system automation for mainframe and SAP systems via RPA layer",
         "Hyperautomation platform positioning: single vendor for all automation types",
       ],
@@ -16096,7 +16090,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
     },
     futureAreas: [
-      "Now Assist AI + RPA hybrid: NL-triggered bot execution from conversational prompts",
+      "Otto AI + RPA hybrid: NL-triggered bot execution from conversational prompts",
       "Expanded AI agent capabilities replacing repetitive bot steps with intelligent decisions",
       "Process Mining integration to identify automation opportunities from workflow data",
       "Mobile bot management for attended automation on field-worker devices",
@@ -16816,7 +16810,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Value limited to BMC Helix ITSM customers — no standalone market",
         "AI capabilities focused narrowly on ITSM rather than broader IT operations",
         "BMC's private equity ownership creates investment uncertainty",
-        "Smaller GenAI community vs. ServiceNow Now Assist or Microsoft Copilot",
+        "Smaller GenAI community vs. ServiceNow Otto or Microsoft Copilot",
       ],
       opportunities: [
         "Autonomous ITSM: AI approving routine changes without human review",
@@ -16825,7 +16819,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Enterprise AI agents integrated with Helix workflows for end-to-end automation",
       ],
       threats: [
-        "ServiceNow Now Assist with larger install base and broader AI capabilities",
+        "ServiceNow Otto with larger install base and broader AI capabilities",
         "Freshservice Freddy AI competing on price with modern UX",
         "Microsoft Copilot for ITSM displacing BMC in Microsoft-heavy organisations",
         "AI commoditisation reducing the value of ITSM-specific AI differentiation",
@@ -16882,7 +16876,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Partner ecosystem building vertical-specific agents on Agentforce platform",
       ],
       threats: [
-        "Microsoft Copilot Studio and ServiceNow Now Assist competing for same enterprise budget",
+        "Microsoft Copilot Studio and ServiceNow Otto competing for same enterprise budget",
         "AWS Bedrock Agents and Google Vertex AI Agents for technically sophisticated buyers",
         "OpenAI and Anthropic API direct access reducing need for Agentforce abstraction",
         "Salesforce pricing increases pushing customers to evaluate AI alternatives",
@@ -16984,7 +16978,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Automation Anywhere acquisition integration for autonomous workflow execution",
       ],
       weaknesses: [
-        "Smaller brand recognition than ServiceNow Now Assist or Microsoft Copilot",
+        "Smaller brand recognition than ServiceNow Otto or Microsoft Copilot",
         "Pricing premium for specialised domain AI versus general-purpose alternatives",
         "Implementation requires significant knowledge base population for full value",
         "Post-Automation Anywhere acquisition, standalone product roadmap less clear",
@@ -16996,7 +16990,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "SMB service desk automation where enterprise ITSM tools are too expensive",
       ],
       threats: [
-        "ServiceNow Now Assist with deeper ITSM integration and larger install base",
+        "ServiceNow Otto with deeper ITSM integration and larger install base",
         "Microsoft Copilot for Teams taking budget from standalone AI service desk tools",
         "Freshservice Freddy AI competing on price with modern UX",
         "General-purpose LLMs (GPT-4, Claude) reducing perceived need for specialised AI",
@@ -17053,7 +17047,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Enterprise AI agent convergence with back-office automation",
       ],
       threats: [
-        "ServiceNow Now Assist, Freshservice Freddy, and Aisera competing with integrated ITSM",
+        "ServiceNow Otto, Freshservice Freddy, and Aisera competing with integrated ITSM",
         "Microsoft Copilot Studio for Teams replacing standalone conversational AI",
         "GPT-4-based platforms with more recent model training outperforming older NLP",
         "Leena AI and Moveworks offering similar employee experience AI at lower cost",
@@ -17485,14 +17479,14 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Cloud-native deployment option to compete in hybrid-cloud SIEM evaluations",
     ],
   },
-  "secops/arcsight": {
-    competitiveEdge: "ArcSight (OpenText) is the institutional SIEM of record for large regulated enterprises — its proven correlation engine, compliance reporting depth, and massive existing deployment base make rip-and-replace nearly impossible despite modern UX limitations.",
+  "secops/opentext-esm": {
+    competitiveEdge: "Long-proven SIEM for large regulated companies, with deep compliance reporting; previously sold as ArcSight.",
     swot: {
       strengths: [
         "Proven at petabyte-scale event correlation across global enterprise deployments",
         "Industry-deepest compliance content for PCI-DSS, HIPAA, SOX, NERC-CIP",
         "Flexible CEF (Common Event Format) is widely adopted for log standardization",
-        "ArcSight Intelligence (UEBA) adds behavioral analytics to the legacy SIEM core",
+        "Behavior analytics add-on (UEBA) builds on the core SIEM",
         "Strong government and defense installed base with decades of reference deployments",
       ],
       weaknesses: [
@@ -17502,7 +17496,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "OpenText acquisition reduced R&D investment and product velocity",
       ],
       opportunities: [
-        "Cloud-native ArcSight replatform to compete in hybrid cloud SIEM evaluations",
+        "A newer cloud version, ESM Next Generation, for hybrid environments",
         "OpenText's compliance portfolio cross-sell to existing large enterprise customers",
         "Federal and defense expansion leveraging proven government deployment track record",
         "Managed SIEM services to extend value for customers lacking analyst capacity",
@@ -17531,13 +17525,13 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       topUseCases: [
         "Enterprise SIEM for compliance-heavy industries requiring deep regulatory reporting",
         "Government and defense SIEM at agencies with classified and sensitive data requirements",
-        "Legacy SIEM modernization projects where ArcSight serves as data of record during transition",
+        "Legacy SIEM modernization projects where it serves as data of record during transition",
       ],
     },
     futureAreas: [
-      "Cloud-native ArcSight SaaS replatform to halt attrition to Microsoft Sentinel and Splunk",
+      "Moving customers to ESM Next Generation",
       "AI/ML investigation layer to modernize analyst experience without architectural rip-and-replace",
-      "OpenText compliance portfolio integration deepening ArcSight's compliance differentiation",
+      "OpenText compliance portfolio integration for stronger compliance reporting",
       "MSSP enablement program to extend reach through managed security channel",
     ],
   },
@@ -18328,13 +18322,13 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Security operations convergence integrating infrastructure telemetry with SecOps tools",
     ],
   },
-  "aiops/chronosphere": {
-    competitiveEdge: "Chronosphere is the only observability platform purpose-built for cost control — its control plane lets engineering organizations manage telemetry pipeline budgets in real time, preventing observability costs from growing unbounded as cloud-native deployments scale, solving the problem every Datadog customer eventually faces.",
+  "aiops/cortex-xcor": {
+    competitiveEdge: "Controls observability costs by deciding what data to keep; Chronosphere's platform, now with an AI SRE agent.",
     swot: {
       strengths: [
         "Telemetry pipeline control plane enables granular budget management for metrics, traces, logs",
         "Prometheus-native architecture eliminates vendor lock-in while adding enterprise cost controls",
-        "Chronosphere Control Plane provides real-time cost attribution by team, service, or feature",
+        "Its control plane provides real-time cost attribution by team, service, or feature",
         "Cloud-native platform scales to petabyte-scale telemetry without sampling or aggregation trade-offs",
         "Usage-based cost management reduces observability spend 30–60% vs. uncontrolled Datadog consumption",
       ],
@@ -18342,26 +18336,26 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Narrower feature set than full-platform competitors like Datadog or Dynatrace",
         "Primarily appeals to organizations already experiencing observability cost problems — narrow initial wedge",
         "Requires OpenTelemetry or Prometheus instrumentation — legacy monitoring formats need conversion",
-        "Limited APM and user experience monitoring vs. full-platform vendors",
+        "User experience monitoring is new, added with the 2026 Embrace acquisition",
       ],
       opportunities: [
         "Observability cost management becoming a CFO-level concern as cloud-native telemetry explodes",
-        "OpenTelemetry standard adoption creating a natural on-ramp for Chronosphere's open architecture",
+        "OpenTelemetry standard adoption creating a natural on-ramp for Cortex XCOR's open architecture",
         "Large enterprise expansion as engineering organizations mature from growth to efficiency mode",
         "FinOps-adjacent positioning as observability spend becomes a managed cloud cost category",
       ],
       threats: [
-        "Datadog introducing internal cost management features reducing Chronosphere's differentiation",
+        "Datadog introducing internal cost management features that narrow its advantage",
         "Grafana Cloud and Elastic adding Prometheus-compatible platforms at lower cost",
         "OpenTelemetry ecosystem growth enabling custom telemetry pipelines without commercial platforms",
-        "Budget pressure at customers — observability cost control solved by reducing ingestion vs. buying Chronosphere",
+        "Budget pressure at customers — observability cost control solved by reducing ingestion vs. buying Cortex XCOR",
       ],
     },
     userLikes: [
       "Cost attribution by team finally creates accountability for observability spend",
       "Prometheus-native means no instrumentation rework — existing metrics pipelines connect immediately",
       "Usage reduction tools cut Datadog bills by 40–60% without losing critical signal",
-      "Engineering leadership adoption — platform engineers champion Chronosphere vs. traditional IT-driven tools",
+      "Engineering leadership adoption — platform engineers champion Cortex XCOR vs. traditional IT-driven tools",
     ],
     userComplaints: [
       "Limited APM depth — tracing and profiling capabilities require supplementary tools",
@@ -18463,7 +18457,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "OpenTelemetry ecosystem growth creating standard telemetry pipelines into Observe",
       ],
       threats: [
-        "Chronosphere and Honeycomb competing in cloud-native observability with similar cost philosophies",
+        "Cortex XCOR and Honeycomb competing in cloud-native observability with similar cost philosophies",
         "Snowflake building native observability analytics reducing the need for Observe layer",
         "Grafana Cloud and Elastic offering similar long-retention observability at competitive prices",
         "Budget pressure at data-savvy organizations building custom Snowflake observability pipelines",
@@ -18577,7 +18571,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       threats: [
         "Spot.io (NetApp), CloudHealth, and Apptio competing in cloud cost optimization",
         "Cloud-native right-sizing tools (AWS Compute Optimizer, Azure Advisor) providing free basic optimization",
-        "Datadog Cost Management and Chronosphere addressing cloud cost at the observability layer",
+        "Datadog Cost Management and Cortex XCOR addressing cloud cost at the observability layer",
         "IBM parent company risk — strategic alignment shifts may reduce Turbonomic product investment",
       ],
     },
@@ -19095,7 +19089,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Support quality is consistently praised — UK-based team with responsive ticket resolution",
     ],
     userComplaints: [
-      "AI features are basic compared to Freshservice Freddy AI or ServiceNow Now Assist",
+      "AI features are basic compared to Freshservice Freddy AI or ServiceNow Otto",
       "Integration library requires custom development for some common tools outside ITSM ecosystem",
       "Reporting requires custom query building — canned reports don't cover all management use cases",
     ],
@@ -20728,14 +20722,14 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Geopolitical intelligence expansion as enterprise risk teams prioritize nation-state threat awareness",
     ],
   },
-  "secops/cyberark": {
-    competitiveEdge: "CyberArk is the privileged access management market leader — its Privilege Cloud platform secures the credentials and sessions that attackers target most in 80% of breaches, and its recent expansion into AI identity security positions it as the foundational layer for zero-trust programs that must control human, machine, and AI agent identities.",
+  "secops/idira": {
+    competitiveEdge: "The leader in protecting privileged accounts, now covering people, machines and AI agents.",
     swot: {
       strengths: [
         "PAM market leader with the largest enterprise privileged access management installed base",
         "AI-powered Identity Security Intelligence reduces over-privileged access risk proactively",
         "Secrets Manager and machine identity management covers DevOps and cloud workload credentials",
-        "CyberArk Identity unifies PAM, SSO, MFA, and lifecycle management in one platform",
+        "The platform unifies PAM, SSO, MFA, and lifecycle management in one platform",
         "Proven in the most regulated industries — banking, government, and healthcare reference base",
       ],
       weaknesses: [
@@ -20747,7 +20741,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       opportunities: [
         "AI agent identity security — securing the credentials and permissions of autonomous AI agents",
         "Cloud infrastructure entitlement management (CIEM) as cloud native credentials proliferate",
-        "Zero-trust acceleration as CyberArk positions PAM as the foundational zero-trust control",
+        "Zero-trust acceleration as Idira positions PAM as the foundational zero-trust control",
         "Machine identity management for DevOps secrets, API keys, and service accounts at scale",
       ],
       threats: [
@@ -20761,12 +20755,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "Depth of PAM controls is unmatched — session recording, keystroke logging, and just-in-time access",
       "Machine identity and secrets management quality is best-in-class for DevOps credential security",
       "Compliance audit capabilities provide irrefutable evidence for PCI-DSS and SOX requirements",
-      "CyberArk Identity unification reduces vendor count for organizations consolidating IAM",
+      "The platform unification reduces vendor count for organizations consolidating IAM",
     ],
     userComplaints: [
-      "Deployment complexity requires dedicated CyberArk-certified administrators",
+      "Deployment complexity requires dedicated specially trained administrators",
       "End-user experience for requesting privileged access is friction-heavy without customization",
-      "Cost is very significant — full CyberArk deployment is a multimillion-dollar investment",
+      "Cost is very significant — a full deployment is a multimillion-dollar investment",
     ],
     customerProfile: {
       segments: ["Enterprise", "Fortune 500"],
@@ -20781,7 +20775,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "AI agent identity security managing the credentials and permissions of autonomous AI systems",
       "Cloud entitlement management expansion for CIEM across AWS, Azure, and GCP",
       "Autonomous privilege remediation AI identifying and removing over-privileged access automatically",
-      "CyberArk platform consolidation as a full identity security platform beyond PAM",
+      "Growing into a full identity security platform beyond PAM",
     ],
   },
   "secops/beyondtrust": {
@@ -22180,22 +22174,58 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     futureAreas: ["Deeper connector and integration ecosystem", "Vertical accelerators for finance and supply chain", "Expanded agent orchestration across processes", "Self-service tuning of refinement engine"],
   },
-  "agentops/emergence-ai": {
-    competitiveEdge: "Vendor-agnostic meta-agent orchestrator where agents autonomously build and coordinate other agents",
-    swot: {
-      strengths: ["Meta-agent 'agents that build agents' approach automates agent creation itself", "Orchestrates across modern and legacy systems, not a single stack", "Vendor-neutral design interoperates with rival agents and frameworks", "Founding team from IBM Research, Google Brain, AI2, Amazon, Meta", "Well-funded (~$97M Series C) for enterprise platform buildout"],
-      weaknesses: ["Young company (founded 2024) with short enterprise track record", "Orchestration category is crowded and rapidly commoditizing", "Conceptual 'meta-agent' value can be hard for buyers to evaluate", "Limited public proof points on production-scale deployments"],
-      opportunities: ["Become neutral orchestration layer as enterprises run multi-vendor agents", "Data-pipeline automation (CRAFT) expands beyond pure orchestration", "Partner with framework and model providers needing coordination", "Capture enterprises wary of single-vendor agent lock-in"],
-      threats: ["Hyperscalers and OpenAI/Anthropic shipping native orchestration", "Open-source agent frameworks (LangGraph, CrewAI) eroding differentiation", "Standardization (MCP, A2A) could commoditize the orchestration layer", "Enterprises consolidating on incumbent platform vendors"],
+  "agentops/primo": {
+    "competitiveEdge": "Devices, software and access in one IT platform, with AI agents that act and ask before anything risky.",
+    "swot": {
+      "strengths": [
+        "Says more than 400 companies in 10 countries run their IT on it",
+        "Manages Mac, Windows, Linux, iOS and Android devices in one place",
+        "AI agents are included in every plan while the feature is new",
+        "Risky actions, such as wiping a device, need a person to approve them",
+        "Connects to 200+ tools, including more than 60 HR systems"
+      ],
+      "weaknesses": [
+        "Built for companies of 50 to 1,000 people, not large enterprises",
+        "No published prices",
+        "Small company: its latest funding round was $8M",
+        "Customer data is hosted in France only, as far as it states"
+      ],
+      "opportunities": [
+        "Expanding from Europe into the United States",
+        "Companies replacing separate device, software and access tools",
+        "IT service providers that manage many small companies"
+      ],
+      "threats": [
+        "Iru, Rippling and JumpCloud offer similar all-in-one IT platforms",
+        "AI service desks such as Serval have raised far more money",
+        "Microsoft Intune comes with many Microsoft 365 plans"
+      ]
     },
-    userLikes: ["Coordinates heterogeneous agents without forcing one ecosystem", "Reduces manual effort of designing and wiring individual agents", "Handles workflows spanning legacy and modern software", "Strong research pedigree inspires technical confidence"],
-    userComplaints: ["Early-stage platform with evolving features and docs", "Abstract meta-agent model needs hands-on time to grasp", "Production maturity and reference customers still limited"],
-    customerProfile: {
-      segments: ["Enterprise", "Data and platform teams"],
-      typicalBuyer: "Head of AI / platform engineering or automation architect",
-      topUseCases: ["Orchestrating multi-agent enterprise workflows", "Automating end-to-end data pipelines", "Bridging legacy and modern systems with agents"],
+    "userLikes": [
+      "Rated 4.5 out of 5 on G2, from seven reviews",
+      "Reviewers find it easier to use than other device management tools",
+      "Reviewers praise responsive support"
+    ],
+    "userComplaints": [
+      "Too few reviews to show common complaints; ask for customer references"
+    ],
+    "customerProfile": {
+      "segments": [
+        "Companies with 50 to 1,000 employees",
+        "European startups and scale-ups",
+        "IT service providers"
+      ],
+      "typicalBuyer": "IT manager, or a CTO without an IT team",
+      "topUseCases": [
+        "Setting up and securing employee devices",
+        "Adding and removing access when people join or leave",
+        "Answering routine IT requests in Slack"
+      ]
     },
-    futureAreas: ["Standards-based interop (A2A, MCP)", "Governance and observability for agent fleets", "Vertical orchestration templates", "Self-improving agent generation"],
+    "futureAreas": [
+      "AI agents that handle more IT tasks from start to finish",
+      "Expansion across Europe and the United States"
+    ]
   },
   "agentops/stack-ai": {
     competitiveEdge: "No-code agent builder now backing Asana's AI Studio, adding cross-system execution for human-agent teams",
