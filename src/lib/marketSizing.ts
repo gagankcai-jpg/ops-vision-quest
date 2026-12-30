@@ -11,6 +11,18 @@ export function parseBillions(v: string | number | undefined): number {
   return parseFloat(v.replace(/[$B,]/g, "")) || 0;
 }
 
+/* Figures are shown in the currency the company published. These rough rates (Dec 2026) only place
+   pounds and euros on the map and in sort order; they are never displayed. */
+const USD_PER: Record<string, number> = { $: 1, "€": 1.07, "£": 1.28 };
+
+/** First money amount in a string, in US$ billions: "€65.6M Rev (2025)" → 0.07 */
+export function parseMoney(s: string): number {
+  const m = s.match(/([$€£])(\d+(?:\.\d+)?)\s*([TBM])/i);
+  if (!m) return 0;
+  const scale = { T: 1000, B: 1, M: 0.001 }[m[3].toUpperCase() as "T" | "B" | "M"];
+  return parseFloat(m[2]) * scale * USD_PER[m[1]];
+}
+
 export function formatBillions(n: number): string {
   if (n >= 1000) return `$${(n / 1000).toFixed(1)}T`;
   return `$${n % 1 === 0 ? n.toFixed(0) : n.toFixed(1)}B`;

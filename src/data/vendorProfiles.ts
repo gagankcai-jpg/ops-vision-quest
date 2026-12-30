@@ -5943,7 +5943,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Private, early-stage company; limited visibility into long-term viability and capital runway.",
-        "Smaller revenue base (~$5M ARR) implies limited enterprise support and R&D resources.",
+        "Small company with limited enterprise support and R&D resources",
         "Must compete with well-funded, incumbent APM vendors and observability platforms."
       ],
       "opportunities": [
@@ -6044,7 +6044,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Vendor-agnostic instrumentation minimizes lock-in; appeals to multi-cloud teams avoiding single-platform dependency"
       ],
       "weaknesses": [
-        "Early-stage revenue ($5M ARR) limits R&D and feature velocity vs. established incumbents",
+        "Early-stage company, so R&D and new features move slower than at larger rivals",
         "Limited brand recognition outside developer communities; customer acquisition still primarily word-of-mouth",
         "Smaller support and services organization; enterprise SLA/uptime guarantees may lag leaders"
       ],
@@ -6304,7 +6304,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Developer-centric positioning sidesteps direct competition with large observability/monitoring incumbents."
       ],
       "weaknesses": [
-        "Small revenue base ($5M ARR) limits R&D and go-to-market resources against well-funded competitors.",
+        "Smaller company, so R&D and sales resources are thinner than at large rivals",
         "Narrow focus on developer portals may limit cross-functional adoption (ops, platform teams).",
         "Early-stage startup with limited brand recognition; customer concentration risk likely high."
       ],
@@ -6357,7 +6357,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "weaknesses": [
         "Requires SLO maturity and cultural buy-in; harder sell in organizations without incident/reliability culture.",
         "Limited to SLO abstraction layer; doesn't replace underlying observability stack, limiting stickiness.",
-        "$10M ARR base constrains product depth and customer success; less competitive on large-enterprise deals."
+        "Small company with a narrow product; less competitive on large-enterprise deals"
       ],
       "opportunities": [
         "Integrate with incident management platforms and on-call tools to close reliability-to-ops loop.",
@@ -6407,7 +6407,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Narrowly focused on synthetic monitoring; doesn't address logs, metrics, or traces—incomplete stack.",
-        "Small revenue base ($5M ARR) limits R&D in advanced features (e.g., sophisticated ML alerting).",
+        "Small company, with less R&D for advanced features such as ML alerting",
         "Requires development discipline; organizations with legacy ops mindset may struggle to adopt."
       ],
       "opportunities": [
@@ -6458,7 +6458,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Single-purpose alert management; limited to notification and routing, doesn't address root-cause analysis.",
-        "Small revenue base ($5M ARR) and regional stronghold limit resources for global go-to-market.",
+        "Small company with a regional base, which limits global sales",
         "Competes against well-funded, broader platforms (PagerDuty, Opsgenie) with larger customer bases."
       ],
       "opportunities": [
@@ -6504,8 +6504,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Addresses growing pain point (data quality) in data-driven enterprises; strong product-market fit signals.",
-        "Vendor-agnostic approach works across Snowflake, BigQuery, Databricks, Redshift; reduces switching costs.",
-        "Highest revenue in cohort ($15M ARR) enables deeper R&D and customer success capabilities."
+        "Vendor-agnostic approach works across Snowflake, BigQuery, Databricks, Redshift; reduces switching costs."
       ],
       "weaknesses": [
         "Data observability is niche market; adoption rate depends on data maturity of target customers.",
@@ -6560,7 +6559,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Narrow focus on data quality; doesn't address data lineage, governance, or pipeline orchestration.",
-        "Moderate revenue base ($10M ARR) limits feature breadth and customer success resources.",
+        "Smaller company, which limits feature breadth and customer success resources",
         "AI model quality depends on data patterns; may struggle with sparse, seasonal, or novel data distributions."
       ],
       "opportunities": [
@@ -6759,7 +6758,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Focused AIOps pipeline position fills niche between generic observability and IT automation platforms",
-        "Early traction at $10M ARR in emerging segment indicates strong product-market fit",
         "Tailored for IT ops workflows reduces need for custom ETL and data normalization"
       ],
       "weaknesses": [
@@ -6918,7 +6916,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Focused freshness positioning fills clear gap; simpler to implement than broad data observability platforms",
-        "Strong early traction at $10M ARR indicates product-market fit in high-growth segment",
         "Lightweight approach enables rapid deployment without extensive metadata ingestion"
       ],
       "weaknesses": [
@@ -7632,16 +7629,16 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "itom/cimpl": {
-    "competitiveEdge": "Unified telecom and IT spend visibility helping enterprises optimize mobile, voice, and cloud expenses under Tangoe's $30B+ managed customer base.",
+    "competitiveEdge": "One place to see and manage telecom, mobile and cloud spending, sold as software or as a managed service.",
     "swot": {
       "strengths": [
-        "Tangoe's incumbent position managing $30B+ IT spend across 1,000+ enterprises provides credibility",
+        "Part of Upland Software, which has owned it since 2019 and sells it with other IT tools",
         "Covers telecom/mobile/voice — a vertical most ITAM and FinOps players ignore",
-        "Strong growth (+25% YoY) in enterprise expense optimization segment"
+        "Connects to carriers and finance systems through 250+ integration points"
       ],
       "weaknesses": [
         "Positioned narrowly on expense management; lacks broader ITSM/ITAM capabilities",
-        "Reliance on Tangoe parent creates integration friction vs standalone SaaS vendors",
+        "One product in Upland's large portfolio, so it competes internally for investment",
         "Limited visibility into usage patterns within applications (SaaS spend) vs telecom costs"
       ],
       "opportunities": [
@@ -7657,7 +7654,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     },
     "userLikes": [
       "Single platform for mobile, voice, and cloud spend eliminates manual spreadsheet reconciliation",
-      "Tangoe's mature customer support and compliance expertise reduces integration risk",
+      "Customer support and compliance knowledge reduce integration risk",
       "Meaningful cost savings from automated contract renegotiation visible within the first months"
     ],
     "userComplaints": [
@@ -7741,7 +7738,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Digital employee experience platform eliminating helpdesk tickets through real-time endpoint monitoring and autonomous remediation at scale.",
     "swot": {
       "strengths": [
-        "Substantial revenue ($100M ARR) and steady growth (+20% YoY) demonstrate mature market traction",
+        "€65.6M revenue in 2025, inside a much larger parent, TeamViewer",
         "Unique positioning on autonomous endpoint remediation reduces IT ticket volume by 40–60%",
         "Tachyon technology (real-time endpoint monitoring) is technically differentiated vs legacy ITAM tools"
       ],
@@ -7791,12 +7788,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     ]
   },
   "itom/lumos": {
-    "competitiveEdge": "Rapid access governance and provisioning automation helping IT teams reduce SaaS and app access complexity at 100%+ YoY growth.",
+    "competitiveEdge": "Access governance and automatic provisioning that help IT teams control SaaS and app access.",
     "swot": {
       "strengths": [
-        "Exceptional growth (+100% YoY) signals strong product-market fit and high customer demand",
         "Focused positioning on access governance and provisioning automation simplifies complex IAM workflows",
-        "Early-stage revenue ($15M ARR) with venture backing enables aggressive feature and go-to-market investment"
+        "Venture-backed, with funding for product and sales investment"
       ],
       "weaknesses": [
         "Narrow positioning on access governance lacks adjacent ITSM, asset, or spend management capabilities",
@@ -7847,7 +7843,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "YC-backed, cloud-native incident alerting platform purpose-built for speed, targeting fast-moving IT teams tired of legacy on-call overhead.",
     "swot": {
       "strengths": [
-        "Exceptional growth (+120% YoY) and YC backing signal strong market demand and capital runway",
+        "Backed by Y Combinator",
         "Modern SaaS-first architecture enables faster feature iteration and easier integrations",
         "Positioned directly against PagerDuty market incumbent, capturing price-sensitive mid-market"
       ],
@@ -7899,7 +7895,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Broad asset coverage (hardware, software, SaaS, cloud) solves real IT operations pain point",
-        "Moderate growth (+40% YoY) and ARR scale ($30M estimated) indicate market traction and stability",
         "Unified platform eliminates data silos that plague traditional point-solution IT management"
       ],
       "weaknesses": [
@@ -7950,7 +7945,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "AI-driven escalation risk prediction reduces customer churn and improves support team efficiency",
-        "Strong growth (+60% YoY) and ARR scale ($20M estimated) validate market demand for support intelligence",
         "Unique focus on extracting product insights from support signals creates differentiation vs. generic ticketing"
       ],
       "weaknesses": [
@@ -8000,7 +7994,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "SysTrack digital experience analytics provides AI-powered visibility into employee device health and IT friction—unlocking proactive IT remediation at scale.",
     "swot": {
       "strengths": [
-        "Largest estimated ARR ($50M) and moderate growth (+25% YoY) indicate market maturity and financial stability",
         "AI-powered DEX analytics fill real visibility gap in employee experience monitoring and IT friction",
         "Strong focus on proactive IT remediation creates defensible positioning vs. reactive helpdesk tools"
       ],
@@ -8051,7 +8044,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Benchmark-driven SaaS procurement platform that automates vendor negotiation and cost reduction.",
     "swot": {
       "strengths": [
-        "Strong revenue growth (+40% YoY) and $1B+ valuation indicate strong market fit.",
         "Proprietary benchmark pricing data creates competitive moat.",
         "Measurable ROI (20-30% cost savings) drives adoption."
       ],
@@ -8104,12 +8096,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-powered omni-channel help desk unifying ticket automation and self-service.",
     "swot": {
       "strengths": [
-        "Strong growth (+35% YoY) and omni-channel positioning address modern IT.",
+        "Handles email, chat and phone requests in one help desk",
         "AI ticket automation reduces manual routing and classification.",
         "Self-service portal reduces support cost and improves user satisfaction."
       ],
       "weaknesses": [
-        "Modest revenue ($20M ARR) limits R&D for advanced AI and automation.",
+        "Mid-size company ($20M ARR in 2025) with less R&D for advanced AI and automation",
         "Omni-channel requires integration complexity with email, chat, phone systems.",
         "Limited advanced ITSM features vs dedicated enterprise platforms."
       ],
@@ -8157,12 +8149,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Service catalog and ownership platform for internal IT and platform engineering teams.",
     "swot": {
       "strengths": [
-        "Exceptional growth (+80% YoY) reflects strong demand for service visibility.",
         "Service ownership model aligns with DevOps and platform engineering shift.",
         "Internal IT tool positioning differentiates from customer-facing ITSM."
       ],
       "weaknesses": [
-        "Small revenue ($10M ARR) limits feature expansion and market reach.",
+        "Small company, which limits feature expansion and market reach",
         "Narrow focus (service catalog) vs full ITSM or platform platforms.",
         "Organizational adoption requires cultural shift to service ownership."
       ],
@@ -8422,7 +8413,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Low-code MSP automation platform enables managed service providers to build complex workflows across 150+ integrations without custom development, accelerating service delivery and margins.",
     "swot": {
       "strengths": [
-        "Exceptional revenue growth and 200% YoY expansion validate strong product-market fit within MSP segment.",
         "Broad integration library (150+ tools) reduces engineering effort and time-to-automation.",
         "Low-code paradigm lowers barrier to entry for non-technical MSP technicians."
       ],
@@ -8476,7 +8466,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Targeted at high-friction MSP use case where automation ROI is fastest",
-        "Strong growth trajectory (+100% YoY) indicates product-market fit in niche",
         "Reduces technician labor cost directly—measurable unit economics"
       ],
       "weaknesses": [
@@ -8578,11 +8567,10 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "ITSM-first positioning addresses real integration gaps in legacy incident workflows",
-        "Clear revenue model and stable growth (+25% YoY) demonstrate sustainable traction",
         "Solves a specific pain point (escalation complexity) that most ITSM tools neglect"
       ],
       "weaknesses": [
-        "Modest growth rate and ~$5M ARR indicate niche market—limited scale potential",
+        "Small vendor in a niche market, with limited scale",
         "Narrow focus on escalation/on-call means limited upsell and expansion opportunities",
         "Low brand recognition compared to incident management specialists"
       ],
@@ -8629,7 +8617,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Slack integration eliminates context switching—incident workflows live where ops teams already work",
-        "Strong growth (+100% YoY) and clear revenue signal indicate strong product-market fit",
         "Purpose-built for modern incident response culture (blameless postmortems, runbooks)"
       ],
       "weaknesses": [
@@ -8732,7 +8719,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Mobile-first architecture addresses real pain point—IT ops increasingly remote and distributed",
-        "Clear MSP positioning and strong revenue (+30% YoY) indicate established market traction",
+        "Clear focus on managed service providers, now inside Kaseya 365",
         "End-to-end capability (monitoring, control, patching) reduces tool sprawl"
       ],
       "weaknesses": [
@@ -8784,8 +8771,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "AI-native architecture optimized for MSP workflows and high-velocity ticket handling.",
-        "Single unified platform reduces tool switching and integration complexity for service teams.",
-        "Strong growth trajectory (+80% YoY) indicates strong product-market fit with target segment."
+        "Single unified platform reduces tool switching and integration complexity for service teams."
       ],
       "weaknesses": [
         "Early-stage startup with limited brand recognition vs. ServiceNow, Jira Service Management incumbents.",
@@ -8835,7 +8821,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Deep M365 native integration; single pane of glass for licensing, security, and operations governance.",
-        "Healthy growth (+40% YoY) and $25M ARR suggest strong product adoption in enterprise segment.",
         "Reduces license sprawl and compliance risk — direct revenue impact for cost-conscious IT."
       ],
       "weaknesses": [
@@ -8885,7 +8870,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Identifies and governs shadow SaaS in M365 environments—filling blind spot uncovered by traditional CMDB or identity tools.",
     "swot": {
       "strengths": [
-        "First-mover advantage in SaaS discovery and governance; strong growth (+80% YoY) validates demand.",
+        "Early mover in SaaS discovery and governance for MSPs",
         "Solves a critical blind spot: shadow IT costs enterprises billions; Augmentt offers quantified ROI.",
         "Native M365 integration enables rapid discovery without heavyweight agent deployment."
       ],
@@ -8936,7 +8921,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "AI-native help desk that learns continuously from resolved tickets and documentation, delivering instant auto-resolution at scale.",
     "swot": {
       "strengths": [
-        "Exceptional growth (+100% YoY) and AI-first architecture position it as emerging leader in AI help desk.",
+        "Built around AI from the start",
         "Continuous learning from resolved tickets and docs reduces manual updates to knowledge base.",
         "High ticket deflection potential directly reduces IT cost per ticket and improves SLA compliance."
       ],
@@ -8994,7 +8979,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "weaknesses": [
         "Limited global brand recognition outside Europe constrains expansion into North America and Asia-Pacific.",
         "Smaller engineering team likely limits feature velocity and integration breadth versus market leaders.",
-        "Estimated $10M revenue indicates constrained R&D budget for emerging AI/automation capabilities."
+        "Small company with a limited R&D budget for AI and automation"
       ],
       "opportunities": [
         "EU Digital Sovereignty mandate driving IT procurement away from US-based vendors; regional advantage.",
@@ -9198,7 +9183,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Integrated PSA+RMM+support eliminates point-tool friction for small MSPs.",
-        "Rapid 40% YoY growth signals strong product-market fit in target segment.",
         "Lower total cost of ownership vs. standalone licenses for lean teams."
       ],
       "weaknesses": [
@@ -9462,7 +9446,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Fills autonomous RI/SP optimization niche vacated by competitor acquisition; market consolidation strengthens differentiation.",
-        "Impressive 60% YoY growth and 40-60% cost reduction claims indicate strong product-market fit in emerging FinOps segment.",
+        "Claims 40–60% cloud cost reductions for customers",
         "Low implementation friction — autonomous operation eliminates training and internal change management typical of traditional FinOps tools."
       ],
       "weaknesses": [
@@ -9515,13 +9499,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Multi-cloud & SaaS cost intelligence in single pane of glass vs fragmented point solutions.",
-        "Virtual tagging layer eliminates costly infrastructure changes and resource naming convention dependencies.",
-        "Strong growth trajectory (100% YoY) signals product-market fit in rapidly expanding FinOps category."
+        "Virtual tagging layer eliminates costly infrastructure changes and resource naming convention dependencies."
       ],
       "weaknesses": [
         "Limited brand awareness and sales footprint compared to established cloud providers' native cost tools.",
         "Early-stage company (startup classification) with smaller support and customer success organization.",
-        "Estimated $15M ARR suggests constrained R&D and product velocity vs well-funded incumbents."
+        "Smaller company, so R&D is limited next to well-funded incumbents"
       ],
       "opportunities": [
         "Kubernetes and containerized infrastructure cost governance remains immature—strong expansion vector.",
@@ -9568,12 +9551,11 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Embedded BigQuery analysis eliminates data export and latency; direct cost attribution at query/project level.",
-        "GCP-first positioning captures enterprises in Google cloud-dominant environments with minimal competitive friction.",
-        "High growth rate (+80% YoY) and early startup trajectory enable rapid iteration on customer-specific cost allocation models."
+        "GCP-first positioning captures enterprises in Google cloud-dominant environments with minimal competitive friction."
       ],
       "weaknesses": [
         "Single-cloud focus (GCP) limits addressability versus multi-cloud FinOps platforms covering AWS/Azure.",
-        "Early-stage revenue ($10M ARR) signals limited scale and support depth compared to established ITAM incumbents.",
+        "Early-stage company, with limited scale and support next to established vendors",
         "Lacks breadth of enterprise integrations (ticketing, provisioning, governance) that mature FinOps suites offer."
       ],
       "opportunities": [
@@ -9679,7 +9661,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Compliance-ready: Built for regulated sectors with audit-trail and security controls."
       ],
       "weaknesses": [
-        "Smaller player (~$30M ARR) competing against ServiceNow, IBM, and Atlassian at vastly larger scale and R&D budgets.",
+        "Smaller player competing with ServiceNow, IBM and Atlassian, which have far larger R&D budgets",
         "Limited CMDB depth; integration ecosystem still maturing relative to incumbents.",
         "Geographic concentration: Netherlands-based; APAC/EMEA focus; limited US brand awareness.",
         "Mid-market entry: Lacks enterprise-scale case studies of global 10K+ employee deployments."
@@ -9794,7 +9776,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Minimal mindshare outside APAC; brand recognition near zero in North America/EMEA markets.",
         "No AI-driven analytics or automation—falling behind BMC, ServiceNow on predictive capabilities.",
         "Limited API ecosystem and third-party integrations compared to enterprise-grade ITSM leaders.",
-        "Small revenue base ($20M) constrains R&D; slow to adopt cloud-native architecture trends."
+        "Smaller vendor with limited R&D; slow to adopt cloud-native architecture"
       ],
       "opportunities": [
         "Asia-Pacific digital transformation wave; APAC government digital resilience budgets 2026–2028.",
@@ -9956,7 +9938,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Positioned as an AI-ready CMDB foundation aligned with the agentic IT automation trend"
       ],
       "weaknesses": [
-        "Small company ($20M ARR) vs. sprawling vendors (Atlassian, ServiceNow, IBM); limited R&D depth relative to ITOM giants",
+        "Small company next to Atlassian, ServiceNow and IBM, with limited R&D depth",
         "CMDB-first positioning crowds Virima into niche vs. horizontal ITSM players with broader incident/change/asset bundling",
         "Lacks embedded cost optimization/FinOps visibility; cloud-focused buyers drift to Densify, Prosper, or CloudHealth",
         "SMB/mid-market GTM; enterprise deals require partner channels (Atlassian reseller ecosystem fragmented)"
@@ -10013,7 +9995,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "weaknesses": [
         "Limited enterprise scale; sized for 2-25 technicians / 100-5K endpoints; weak against ServiceNow, Jira.",
         "Niche positioning leaves it vulnerable to both pure-asset tools (Lansweeper) and pure-ITSM tools.",
-        "Estimated $10M revenue suggests limited investment in AI, analytics, or advanced automation.",
+        "Small company with limited investment in AI, analytics and advanced automation",
         "Low brand visibility outside regulated verticals; discovery lag vs. well-funded competitors."
       ],
       "opportunities": [
@@ -10061,15 +10043,14 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Converged ops consolidation: merges ITSM, network, and AIOps—reducing tool sprawl vs. point-solution stacks",
-        "Fast growth: +50% YoY indicates strong market fit and land-and-expand traction in mid-market IT ops",
-        "Lean cost structure: private, ~$10M ARR suggests low CAC and efficient operations relative to leaders",
+        "Parent EverestIMS grew revenue 18% in the first half of its 2026–27 year",
         "Cloud-native positioning: aligns with modern ops shift toward cloud infrastructure and agile monitoring"
       ],
       "weaknesses": [
         "Limited brand recognition: niche player vs. Gartner Magic Quadrant incumbents (ServiceNow, BMC, Splunk) in ITSM/ITOM",
         "Smaller customer base and community: fewer reference wins and user advocates vs. leaders, higher switching risk",
         "Integration debt: converged platform adds complexity; breadth may sacrifice depth in any single domain",
-        "Enterprise sales gaps: $10M ARR suggests weak presence in Fortune 500; slower enterprise AE playbook maturity"
+        "Small parent company (about $7M revenue), with little presence among the largest enterprises"
       ],
       "opportunities": [
         "FinOps + cloud cost integration: extend platform into cloud billing/chargeback for cloud-first enterprises",
@@ -10081,7 +10062,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Consolidation by mega-vendors: ServiceNow, Splunk, Datadog all acquiring smaller converged-ops startups—acquisition risk or competitive margin pressure",
         "Open-source alternatives: Prometheus + Grafana + CMDB ecosystems commoditize ITOM; harder to differentiate on monitoring alone",
         "Hyperscaler native offerings: AWS Systems Manager, Azure Monitor bundling ops tooling reduces TAM for independent vendors",
-        "Economic downturn + IT budget cuts: $10M ARR + private status makes growth vulnerable if cloud ops spending decelerates"
+        "Small scale leaves it exposed if IT budgets or cloud operations spending are cut"
       ]
     },
     "userLikes": [
@@ -10975,7 +10956,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Automated offboarding and user lifecycle workflows save IT teams significant manual effort",
         "SaaS discovery and shadow IT detection across the entire application portfolio",
         "Policy enforcement for data access, DLP, and license compliance in SaaS apps",
-        "Established player in SaaS management with $60M+ ARR and strong retention",
+        "Established player in SaaS management, now part of CoreStack",
       ],
       weaknesses: [
         "Narrow platform focus: primarily Google Workspace and M365 — limited value for other ecosystems",
@@ -11036,7 +11017,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "License optimization recommendations with clear ROI: typical customer saves 20–30% on SaaS spend",
         "Access review automation dramatically speeds up SOC 2 / ISO 27001 compliance audits",
         "Integration marketplace with 800+ SaaS app connectors for granular usage data",
-        "Strong +80% YoY growth signals product-market fit in the SaaS management space",
       ],
       weaknesses: [
         "Limited workflow automation depth compared to BetterCloud for M365/GWS-centric teams",
@@ -11093,7 +11073,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     swot: {
       strengths: [
         "800+ integrations create the most comprehensive asset inventory available without additional agents",
-        "$2.6B valuation and $100M+ ARR with +70% YoY growth signal strong enterprise traction",
+        "$200M+ ARR (2026), doubled in two years, and a $2.6B valuation",
         "Policy enforcement engine automatically triggers remediation actions when assets fall out of compliance",
         "SaaS Management (formerly Umbrella) extends visibility from devices to cloud apps",
         "Loved by security and IT teams together — rare cross-team adoption success",
@@ -11156,7 +11136,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Real-time SaaS discovery with automated cost optimization triggers",
         "Clean, modern UX that both IT admins and finance teams can use without training",
         "Competitive pricing compared to BetterCloud and Zluri for similar use cases",
-        "+60% YoY growth signals strong mid-market product-market fit",
       ],
       weaknesses: [
         "Smaller integration library than BetterCloud or Zluri — coverage gaps for niche enterprise apps",
@@ -12791,7 +12770,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "High-cardinality-native architecture handles billions of time series without performance degradation",
         "SRE-centric design: SLO management, error budgets, and incident workflows built-in natively",
         "Unified platform (metrics + logs + traces) at significantly lower cost than Datadog at scale",
-        "Strong growth momentum (+120% YoY) and active community among SRE practitioners",
+        "Active community among SRE practitioners",
         "OpenTelemetry-native: no vendor lock-in at the instrumentation layer",
       ],
       weaknesses: [
@@ -19601,7 +19580,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Autonomous optimization: ML engine automatically rightsizes, reschedules, and rebalances Kubernetes workloads 24/7",
         "Proven ROI: customers report 50–70% average Kubernetes cost reduction — backed by auditable optimization reports",
         "Multi-cloud support: AWS EKS, Azure AKS, Google GKE, and Karpenter-native environments all covered",
-        "Series B $108M (2024) provides strong runway; $100M+ ARR demonstrates enterprise market validation",
+        "Raised a $108M round and was valued at over $1B in January 2026",
         "2026 GPU optimization launch extends value proposition to AI/ML workload cost management",
       ],
       weaknesses: [
@@ -19657,7 +19636,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     swot: {
       strengths: [
         "Cost Intelligence architecture: maps 100% of cloud spend to products, features, and teams via virtual tagging — no re-tagging required",
-        "$42M ARR (March 2026, +33% YoY) with $14B+ cloud spend under management — strong product-market fit validation",
+        "About $42M ARR (Sacra estimate, March 2026) with $14B+ cloud spend under management",
         "Agentic FinOps capabilities: AI assistant for automated anomaly detection and cost attribution launched Dec 2025",
         "FOCUS standard support: ingests costs from any provider (AWS, Azure, GCP, Snowflake, Datadog) into unified model",
         "Engineering team adoption: cost shown in context of engineering workflows (deployments, incidents, feature flags)",
@@ -26628,7 +26607,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Broad OS coverage including Linux and Unix servers alongside desktops",
         "Single lightweight agent scales to very large, distributed estates",
         "Strong patch and compliance automation heritage from IBM era",
-        "Backed by HCLSoftware with $1.05B ARR across its portfolio"
+        "Backed by HCLSoftware, which reported $1.13B ARR across its portfolio (Sep 2026)"
       ],
       "weaknesses": [
         "Console and relevance language have a steep learning curve",

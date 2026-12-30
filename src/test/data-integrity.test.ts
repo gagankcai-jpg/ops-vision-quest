@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import { allCategories } from "@/data";
 import { vendorProfiles } from "@/data/vendorProfiles";
 import baseline from "../../scripts/data-baseline.json";
+import { parseMoney } from "@/lib/marketSizing";
 
 // TS-level mirror of scripts/check-data-invariants.js (which parses the .ts source with
 // regex at build time). This runs against the *imported* data objects, so it also catches
@@ -112,4 +113,12 @@ describe("market insights (use cases, trends, opportunities)", () => {
       expect(i.text.length, i.id).toBeLessThanOrEqual(215);
     }
   });
+});
+
+it("reads dollars, euros and pounds for sorting and the map", () => {
+  expect(parseMoney("$2.1B Rev")).toBeCloseTo(2.1);
+  expect(parseMoney("Est. $42M ARR")).toBeCloseTo(0.042);
+  expect(parseMoney("£120M ARR (all Halo)")).toBeCloseTo(0.1536);
+  expect(parseMoney("€100M+ ARR")).toBeCloseTo(0.107);
+  expect(parseMoney("—")).toBe(0);
 });

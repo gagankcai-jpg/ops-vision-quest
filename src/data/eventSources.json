@@ -154,5 +154,33 @@
     "text": "Infoblox announced that it had completed its purchase of Kentik",
     "url": "https://www.infoblox.com/news/news-events/press-releases/infoblox-completes-kentik-acquisition-to-bring-together-authoritative-dns-asset-visibility-and-real-time-network-intelligence/",
     "site_event": "Aug 2026: Infoblox completed its purchase; Kentik joins its DNS/DDI platform"
+  },
+  {
+    "vendor": "itom/bettercloud",
+    "date": "2026-03-31",
+    "text": "CoreStack announced its acquisition of BetterCloud",
+    "url": "https://www.bettercloud.com/monitor/corestack-acquires-bettercloud/",
+    "site_event": "Mar 2026: Acquired by cloud management firm CoreStack; terms not disclosed"
+  },
+  {
+    "vendor": "itom/torii",
+    "date": "2026-11-04",
+    "text": "Freshworks said it had closed its purchase of Torii in October",
+    "url": "https://diginomica.com/node/31426",
+    "site_event": "Oct 2026: Freshworks completed its purchase, adding AI spend control to Freshservice"
+  },
+  {
+    "vendor": "itom/electric-ai",
+    "date": "2026-08-25",
+    "text": "The CEO said Electric had spun off and sold a division that contained nearly all of its revenue",
+    "url": "https://www.electric.ai/blog/message-from-the-ceo-relaunching-electric",
+    "site_event": "Aug 2026: Relaunched after selling the division that made nearly all its revenue"
+  },
+  {
+    "vendor": "itom/pulseway",
+    "date": "2025-05-16",
+    "text": "Kaseya and Pulseway announced that they had joined forces, with Pulseway part of Kaseya",
+    "url": "https://www.kaseya.com/press-release/kaseya-and-pulseway-unite-to-drive-innovation-for-it-professionals",
+    "site_event": "May 2025: Kaseya and Pulseway combined; Pulseway joined the Kaseya 365 platform"
   }
 ]

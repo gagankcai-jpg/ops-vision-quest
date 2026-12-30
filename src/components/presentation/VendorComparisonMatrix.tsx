@@ -47,28 +47,17 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Slider } from "@/components/ui/slider";
 import { allCategories } from "@/data/marketData";
+import { parseMoney } from "@/lib/marketSizing";
 
 // ── Parsers ──────────────────────────────────────────────────────────────────
 function parseMarketCapNum(s?: string): number {
   if (!s || s === "—" || s.startsWith("Pre-") || s.startsWith("Early") || s === "Open Source") return 0;
-  const m = s.match(/\$(\d+(?:\.\d+)?)\s*([TBM])/i);
-  if (!m) return 0;
-  const v = parseFloat(m[1]);
-  const u = m[2].toUpperCase();
-  if (u === "T") return v * 1000;
-  if (u === "M") return v / 1000;
-  return v; // B
+  return parseMoney(s);
 }
 
 function parseRevenueNum(s?: string): number {
   if (!s || s === "—" || s.startsWith("Pre-") || s.startsWith("Early")) return 0;
-  const m = s.match(/\$(\d+(?:\.\d+)?)\s*([TBM])/i);
-  if (!m) return 0;
-  const v = parseFloat(m[1]);
-  const u = m[2].toUpperCase();
-  if (u === "T") return v * 1000;
-  if (u === "M") return v / 1000;
-  return v;
+  return parseMoney(s);
 }
 
 function parseGrowthNum(s?: string): number {
