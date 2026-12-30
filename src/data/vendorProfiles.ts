@@ -505,7 +505,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Universal AI employee agent handling IT, HR, and finance workflows across organizational silos.",
     "swot": {
       "strengths": [
-        "Large valuation ($1.1B) indicates strong investor conviction and capital runway",
+        "Raised a $77M Series B in September 2026, $140M in total",
         "Raised a $77M Series B in September 2026, for $140M in total",
         "Cross-functional positioning (IT+HR+Finance) opens multiple revenue streams and use cases"
       ],
@@ -815,7 +815,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "competitiveEdge": "Hybrid NLP + workflow orchestration + self-service platform optimizes employee and customer journeys through conversational automation at scale.",
     "swot": {
       "strengths": [
-        "Mature revenue base (Est. $30M ARR) provides financial stability for R&D investment",
         "Dual-focus (employee IT and customer service) enables cross-selling and revenue diversification",
         "Established workflow orchestration reduces dependency on third-party automation partners"
       ],
@@ -972,7 +971,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Integration potential with major ITSM platforms (ServiceNow, Atlassian, BMC) for agent assist."
       ],
       "weaknesses": [
-        "Early-stage revenue ($10M ARR) limits R&D investment against well-funded competitors.",
+        "Small company with less R&D investment than well-funded competitors",
         "Private company with unclear pathway to growth beyond IT helpdesk vertical.",
         "Dependent on third-party integrations rather than native workflow automation capabilities."
       ],
@@ -1024,7 +1023,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Limited scope: deflection chatbot only, lacks integration with incident, change, or CMDB automation.",
-        "Early-stage revenue ($5M ARR) constrains ability to compete on breadth or enterprise features.",
+        "Small company, which limits breadth and enterprise features",
         "Dependent on accurate training data; conversation design and knowledge base maintenance burdensome."
       ],
       "opportunities": [
@@ -26987,7 +26986,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "Says it passed $400M ARR in about two and a half years",
-        "Raised $1.75B in November 2026 at a $30B valuation",
+        "Announced a $1.75B raise at a $30B valuation in November 2026",
         "Outcome-based pricing ties cost to resolved work",
         "4.5 on G2 from 48 reviews in one snapshot"
       ],

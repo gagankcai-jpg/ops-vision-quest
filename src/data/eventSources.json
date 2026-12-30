@@ -196,5 +196,26 @@
     "text": "Diwakar Nigam, founder, chairman and managing director of Newgen, died on December 26, 2026",
     "url": "https://www.peoplematters.in/news/leadership/newgen-software-technologies-founder-and-cmd-diwakar-nigam-dies-54166",
     "site_event": "Dec 2026: Founder, chairman and managing director Diwakar Nigam died on December 26"
+  },
+  {
+    "vendor": "agentops/sierra",
+    "date": "2026-11-23",
+    "text": "Sierra announced that it was raising $1.75 billion at a $30 billion valuation, led by Greenoaks and Lightspeed",
+    "url": "https://sierra.ai/blog/series-f-30b",
+    "site_event": "Nov 2026: Announced a $1.75B raise at $30B valuation (Greenoaks, Lightspeed)"
+  },
+  {
+    "vendor": "agentops/kognitos",
+    "date": "2026-10-21",
+    "text": "Kognitos introduced 61 AI Employee roles, available in preview to its customers",
+    "url": "https://www.kognitos.com/news/kognitos-launches-ai-employees-context-graphs-finance-banking/",
+    "site_event": "Oct 2026: Previewed 61 AI Employee roles for finance and banking"
+  },
+  {
+    "vendor": "agentops/amelia",
+    "date": "2026-11-05",
+    "text": "SoundHound, the owner of Amelia, reported third-quarter revenue of $62.4M, up 48.5%",
+    "url": "https://finviz.com/news/417613/soundhound-ai-reports-record-q3-revenue-and-guides-to-sustained-adjusted-ebitda-profitability-within-2h-2027",
+    "site_event": "Nov 2026: Parent SoundHound posted Q3 revenue of $62.4M, +48.5%"
   }
 ]
