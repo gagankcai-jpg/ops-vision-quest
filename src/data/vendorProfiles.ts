@@ -1753,7 +1753,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Limited to accounts payable workflow; cannot address broader process automation beyond finance.",
-        "Small revenue base ($20M ARR) constrains R&D and brand presence against larger incumbents.",
+        "Smaller company, so R&D and brand presence are limited next to larger incumbents",
         "Sweden-based geography may complicate go-to-market in North America and Asia-Pacific regions."
       ],
       "opportunities": [
@@ -1799,7 +1799,6 @@ export const vendorProfiles: Record<string, VendorProfile> = {
     "swot": {
       "strengths": [
         "AI-driven approach delivers higher accuracy and reduced exception rates in invoice processing.",
-        "Higher revenue traction ($60M ARR) and proven scaling ability vs. pure-play AP startups.",
         "Focus on manual work reduction aligns with labor cost pressures in finance operations."
       ],
       "weaknesses": [
@@ -2111,13 +2110,12 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "strengths": [
         "Collaborative approval interface reduces bottlenecks — shows real-time status and escalations",
         "AI-powered invoice reading and coding reduces manual keying and matching errors",
-        "Strong positioning in mid-market ($100M–$1B revenue) with CFO/controller buy-in",
-        "Proven scaling path — $60M ARR growth validates market need and product-market fit"
+        "Strong positioning in mid-market ($100M–$1B revenue) with CFO/controller buy-in"
       ],
       "weaknesses": [
         "Not positioned for large enterprise deployments vs. integrated ERP solutions or Workday Financials",
         "Dependence on third-party OCR/IDP vendors may lag competitors with in-house document AI",
-        "Premium pricing ($60M ARR on estimated 400–600 customers) limits downmarket SMB expansion"
+        "Premium pricing limits expansion to smaller businesses"
       ],
       "opportunities": [
         "Integrate process mining to discover AP bottlenecks before automation",
@@ -2165,7 +2163,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "Integrated platform (signNow + document generation + workflows) reduces tool sprawl",
         "Strong SMB positioning via affordable pricing and ease of use without coding",
         "E-signature brand equity (signNow acquisition) provides unique competitive moat in document workflows",
-        "Proven scale at $100M ARR and $1.3B valuation shows market traction"
+        "$200M revenue across its products (CEO, July 2026)"
       ],
       "weaknesses": [
         "Smaller enterprise footprint vs. Nintex and Appian — less depth in complex case management",
@@ -2327,7 +2325,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       "weaknesses": [
         "Early-stage market positioning limited to enterprise awareness",
         "Competing against both RPA incumbents and cloud-native process platforms",
-        "Narrow revenue base ($15M ARR) limits sales/support scaling"
+        "Small company, which limits how fast sales and support can grow"
       ],
       "opportunities": [
         "Expanding into legacy-heavy verticals (finance, insurance, telecommunications)",
@@ -2377,7 +2375,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
       ],
       "weaknesses": [
         "Narrowly positioned in accounting only — limits cross-functional use cases",
-        "Smaller revenue base ($10M ARR) constrains R&D and platform expansion",
+        "Smaller company, which limits R&D and platform expansion",
         "Competing against large accounting software incumbents (Intuit, Sage)"
       ],
       "opportunities": [
@@ -11252,7 +11250,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
   },
 
   "rpa/microsoft-power-automate": {
-    competitiveEdge: "Microsoft Power Automate's 50%+ YoY growth is driven by one unfair advantage: it ships inside Microsoft 365 subscriptions that 400 million users already have — making it the first RPA tool most enterprises deploy without a separate purchasing decision.",
+    competitiveEdge: "Ships inside Microsoft 365, so many companies already have it before they choose an automation tool.",
     swot: {
       strengths: [
         "Bundled in M365 — zero additional cost for most enterprises already on Microsoft",
@@ -11562,7 +11560,7 @@ export const vendorProfiles: Record<string, VendorProfile> = {
         "400+ integrations with both consumer SaaS and enterprise APIs including custom HTTP nodes",
         "Code-first extensibility: JavaScript/Python nodes for developers who need unlimited flexibility",
         "n8n Cloud offering for teams who want managed SaaS without self-hosting complexity",
-        "+150% YoY growth demonstrates strong developer and technical team adoption",
+        "Passed $100M ARR (CEO, November 2026), with strong adoption by technical teams",
       ],
       weaknesses: [
         "Requires technical expertise to get full value — less accessible for non-technical business users",

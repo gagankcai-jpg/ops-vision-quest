@@ -182,5 +182,19 @@
     "text": "Kaseya and Pulseway announced that they had joined forces, with Pulseway part of Kaseya",
     "url": "https://www.kaseya.com/press-release/kaseya-and-pulseway-unite-to-drive-innovation-for-it-professionals",
     "site_event": "May 2025: Kaseya and Pulseway combined; Pulseway joined the Kaseya 365 platform"
+  },
+  {
+    "vendor": "rpa/boomi",
+    "date": "2026-07-28",
+    "text": "Boomi has completed its acquisition of Lunar.dev, maker of an AI gateway",
+    "url": "https://www.techzine.com/news/devops/143228/boomi-completes-acquisition-of-ai-gateway-lunar-dev/",
+    "site_event": "Jul 2026: Completed purchase of Lunar.dev, an AI gateway for agent connectivity"
+  },
+  {
+    "vendor": "rpa/newgen-software",
+    "date": "2026-12-26",
+    "text": "Diwakar Nigam, founder, chairman and managing director of Newgen, died on December 26, 2026",
+    "url": "https://www.peoplematters.in/news/leadership/newgen-software-technologies-founder-and-cmd-diwakar-nigam-dies-54166",
+    "site_event": "Dec 2026: Founder, chairman and managing director Diwakar Nigam died on December 26"
   }
 ]
