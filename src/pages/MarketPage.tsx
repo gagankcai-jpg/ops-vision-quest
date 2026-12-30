@@ -23,7 +23,7 @@ const MARKET_JSONLD: Record<string, object> = {
   aiops: {
     "@context": "https://schema.org", "@type": "Dataset",
     "name": "AIOps & Observability Market 2025–2030",
-    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $100B by 2030 at 22% CAGR.",
+    "description": "Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $53B by 2030 at 13.6% CAGR.",
     "url": `${BASE_URL}/market/aiops`,
     "creator": ORG, "provider": ORG, "license": DATA_TERMS_URL,
   },

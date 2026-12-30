@@ -3,14 +3,13 @@ import { BarChart3 } from "lucide-react";
 // Scope: Combined AIOps platforms + Observability — AI-powered anomaly detection,
 // APM, distributed tracing, log analytics, ML-driven infrastructure monitoring,
 // and commercial observability platforms (logs/metrics/traces).
-// Source: Grand View Research AIOps Platform Report 2025 ($14.6B, $36.1B at 15.2% CAGR)
-//         — already absorbs observability vendors (Datadog, Dynatrace, New Relic).
-//         Gartner MQ for Observability Platforms 2025: standalone observability reaching
-//         $14.2B by 2028; Mordor Intelligence Observability ($2.9B 2025 at 15.6% CAGR).
-//         Combined non-overlapping: AIOps $14.6B + observability increment ~$3.5-4B
-//         not already in GVR's AIOps scope = $18.5B (2024) → $52B (2030) at ~19% CAGR.
-//         Cisco-Splunk $28B (2024); Gartner: explainable AI will drive LLM observability
-//         investments to 50% of total observability spend by 2028.
+// Sizing (Dec 2026) = AIOps platforms + observability tools, rounded to $28B (2025) → $53B (2030):
+//   AIOps: Grand View Research, $17.8B 2025, $21.2B 2026, 11.4% CAGR to 2033 → ~$32.7B in 2030.
+//   Observability, two sources:
+//     MarketsandMarkets (Jul 2026), $10.47B 2025, $11.71B 2026, 12.1% CAGR → ~$18.5B; total $28B → $51B
+//     Precedence Research (Sep 2026), $11.8B 2025, $13.4B 2026, 15.44% CAGR → ~$23.8B; total $30B → $57B
+//   Both observability reports count some AIOps tools, so the sum carries a modest overlap.
+// The earlier $36B → $100B (Jun 2026) could not be traced to a source and was replaced.
 export const aiopsData = {
   id: "aiops",
   title: "AIOps & Observability",
@@ -18,26 +17,26 @@ export const aiopsData = {
   icon: BarChart3,
   color: "hsl(199 89% 48%)",
   colorClass: "text-primary",
-  tam2025: "$36.0B",
-  tam2030: "$100B",
-  cagr: "22.0%",
+  tam2025: "$28.0B",
+  tam2030: "$53B",
+  cagr: "13.6%",
   tamScope: "AIOps platforms, AI SRE agents, and commercial observability (APM, log analytics, distributed tracing, infrastructure monitoring, telemetry/observability pipelines). Excludes open-source-only tooling and ITSM-embedded monitoring.",
   sources: [
-    "Grand View Research — AIOps Platform Market Report (2025)",
-    "Gartner MQ: Observability Platforms (Jul 2025)",
-    "Mordor Intelligence — Observability Market (2025)",
-    "MarketsandMarkets — AIOps Platform Market (2024)",
+    "Grand View Research — AIOps Platform Market (2026–2033)",
+    "MarketsandMarkets — Observability Tools & Platforms Market (Jul 2026)",
+    "Precedence Research — Observability Tools and Platforms Market (Sep 2026)",
+    "Gartner MQ: Observability Platforms (Jul 2026)",
     "Gartner — Hype Cycle for AI in IT Operations (Jul 2026), via The Register",
     "Gartner — Top AI Trends for IT Operations 2027 (Oct 2026), via DQ India",
     "CNCF — OpenTelemetry Graduation (May 2026)",
   ],
   chartData: [
-    { year: "2025", value: 36.0 },
-    { year: "2026", value: 44.2 },
-    { year: "2027", value: 54.2 },
-    { year: "2028", value: 66.5 },
-    { year: "2029", value: 81.5 },
-    { year: "2030", value: 100.0 },
+    { year: "2025", value: 28.0 },
+    { year: "2026", value: 31.8 },
+    { year: "2027", value: 36.1 },
+    { year: "2028", value: 41.1 },
+    { year: "2029", value: 46.6 },
+    { year: "2030", value: 53.0 },
   ],
   vendors: [
     { name: "Datadog", type: "leader" as const, marketCap: "$57B", revenue: "$4.52B Rev (FY26E)", growth: "+35% YoY", highlight: "Cloud-Native Leader", description: "Unified monitoring, APM, and security for cloud environments", recentEvent: "Nov 2026: Q3 rev $1.20B +35%; FY guide raised to $4.515–4.525B; 4,860 $100K+ customers" },

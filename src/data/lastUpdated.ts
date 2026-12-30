@@ -9,6 +9,7 @@ export const DATA_SOURCES = [
   "Grand View Research",
   "Mordor Intelligence",
   "MarketsandMarkets",
+  "Precedence Research",
   "BCC Research",
   "FinOps Foundation — State of FinOps 2026",
   "Flexera — State of ITAM 2026",

@@ -65,7 +65,7 @@ for (const id of Object.keys(MARKET_META)) {
   };
 }
 // JSON-LD descriptions differ slightly from meta descriptions — restore the exact ones.
-MARKET_JSONLD.aiops.description    = 'Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $100B by 2030 at 22% CAGR.';
+MARKET_JSONLD.aiops.description    = 'Market sizing, CAGR projections, and vendor profiles for 100+ AIOps and observability vendors. TAM reaches $53B by 2030 at 13.6% CAGR.';
 MARKET_JSONLD.itom.description     = 'Market sizing, CAGR projections, and vendor profiles for 100+ ITSM, ITAM, and Cloud FinOps vendors. TAM reaches $94B by 2030 at 13% CAGR.';
 MARKET_JSONLD.rpa.description      = 'Market sizing, CAGR projections, and vendor profiles for 100 intelligent automation and process intelligence vendors (RPA, process & task mining, orchestration, document AI). TAM reaches $49.7B by 2030 at 25.4% CAGR.';
 MARKET_JSONLD.agentops.description = 'Market sizing, CAGR projections, and vendor profiles for 100+ agentic IT operations vendors. TAM reaches $8B by 2030 at 45% CAGR — the fastest-growing autonomous IT segment.';

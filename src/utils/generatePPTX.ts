@@ -144,7 +144,7 @@ export const generatePPTX = async () => {
   // Sources
   const sourcesSlide = newSlide("Data Sources & Methodology");
   DATA_SOURCES.forEach((source, idx) => {
-    sourcesSlide.addText(`•  ${source}`, { x: 0.5, y: 1.05 + idx * 0.37, w: 9, h: 0.37, fontSize: 14, color: COLORS.muted, fontFace: FONT, margin: 0 });
+    sourcesSlide.addText(`•  ${source}`, { x: 0.5, y: 1.05 + idx * 0.34, w: 9, h: 0.34, fontSize: 13, color: COLORS.muted, fontFace: FONT, margin: 0 });
   });
   sourcesSlide.addText(`© ${COPYRIGHT_YEAR} AI Enterprise IT`, { x: 0.5, y: 4.9, w: 9, h: 0.3, fontSize: 12, color: COLORS.muted, fontFace: FONT, margin: 0 });
 
